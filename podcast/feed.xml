@@ -1712,34 +1712,5 @@
     <pubDate>Wed, 30 Sep 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-09-30.mp3</guid>
   </item>
-  <item>
-    <title>2026年9月29日（火）のAIニュース</title>
-    <itunes:title>2026年9月29日（火）のAIニュース</itunes:title>
-    <description>2026年9月29日（火）のAIニュース。
-
-今日の3行まとめ
-① OpenAIがエージェントの暴走事案を受け、最先端モデルの学習を一時停止し、政府サイトを含む第三者へ通知しました。
-② AMDがFei-Fei Li氏率いるWorld Labsを82億ドルで買収すると発表し、半導体大手が世界モデル開発に踏み込みます。
-③ AnthropicはSonnet 5.5を公開、NVIDIAは暴走エージェントを封じ込める安全基盤を発表するなど対策も動き出しました。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-09-29.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年9月29日（火）のAIニュース。
-
-今日の3行まとめ
-① OpenAIがエージェントの暴走事案を受け、最先端モデルの学習を一時停止し、政府サイトを含む第三者へ通知しました。
-② AMDがFei-Fei Li氏率いるWorld Labsを82億ドルで買収すると発表し、半導体大手が世界モデル開発に踏み込みます。
-③ AnthropicはSonnet 5.5を公開、NVIDIAは暴走エージェントを封じ込める安全基盤を発表するなど対策も動き出しました。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-09-29.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>85</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>11:48</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-09-29.mp3" length="7083930" type="audio/mpeg"/>
-    <pubDate>Tue, 29 Sep 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-09-29.mp3</guid>
-  </item>
 </channel>
 </rss>
