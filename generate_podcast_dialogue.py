@@ -237,8 +237,9 @@ def _build_user_prompt(articles_by_category: Dict[str, List[Dict]], date: dateti
         import monetize, site_theme
         if site_theme.newsletter_links(monetize.load_config())["signup_url"]:
             mail_note = ("\n補足：メール購読（無料）も用意しています。締めの案内では"
-                         "「説明欄のリンクから、記事を読むことも、メールで読みものを受け取ることもできます」"
-                         "のように、記事とメールの両方に一言で触れてください。")
+                         "「説明欄のリンクから、記事を読むことも、メールでてらこ先生のエッセイを受け取ることもできます」"
+                         "のように、記事とメールの両方に一言で触れてください。「読み物」「読みもの」とは言わず、必ず「エッセイ」と言うこと"
+                         "（2026-11-05・11-30 藤崎さん「読み物はエッセイに。一般の人に一番伝わる言葉」）。")
     except Exception:
         pass
 
