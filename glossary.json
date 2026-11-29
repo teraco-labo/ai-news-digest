@@ -15134,6 +15134,86 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "rocket-india",
+      "term": "Rocket",
+      "reading": "ロケット",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIを使ってアプリを作れるサービスを提供していた、インドの新興企業です。投資家からの資金が予定どおり集まらず、事業を終えることになりました。",
+      "detail": "LovableやReplitと同じ、AIでアプリ開発を手軽にする分野で競っていました。AccelとSalesforce Venturesから出資を受けていましたが、予定していた資金調達ラウンドを投資家に取りやめられました。手元資金が数か月分しか残らなかったことが事業終了の理由とされています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "salesforce-ventures",
+      "term": "Salesforce Ventures",
+      "reading": "セールスフォース・ベンチャーズ",
+      "aliases": [],
+      "category": "企業",
+      "short": "企業向けソフトウェア大手のSalesforceが持つ投資部門です。成長が見込める新しい会社にお金を出しています。",
+      "detail": "事業会社が自分の資金で新興企業に投資する、いわゆるコーポレートベンチャーキャピタルの一つです。今回のニュースでは、インドのAIアプリ開発スタートアップRocketに出資していたことが報じられました。大手の投資部門が付いていても、新興企業の存続が保証されるわけではないことを示す例になりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "runway-startup",
+      "term": "ランウェイ（資金が尽きるまでの期間）",
+      "reading": "ランウェイ",
+      "aliases": [
+        "runway",
+        "資金繰りの残り期間"
+      ],
+      "category": "ビジネス",
+      "short": "会社が今ある手元のお金だけで、あとどれくらい事業を続けられるかを表す言葉です。飛行機が飛び立つまでの滑走路にたとえています。",
+      "detail": "赤字で成長を目指すスタートアップにとっては、次の資金調達までの猶予を示す大切な指標です。ランウェイが短くなると、資金調達を急いだり、人員を減らしたりといった判断を迫られます。Rocketは予定していた資金調達を取りやめられ、ランウェイが数か月分しか残らなかったことから事業終了を決めました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "vlm",
+      "term": "VLM",
+      "reading": "ブイエルエム",
+      "aliases": [
+        "視覚言語モデル",
+        "Vision-Language Model"
+      ],
+      "category": "モデル",
+      "short": "画像と文章の両方を理解して扱えるAIモデルのことです。写真を見せて質問すると、内容を説明してくれるような使い方ができます。",
+      "detail": "Vision-Language Modelの略で、画像を読み取る仕組みと言語モデルを組み合わせたものです。マルチモーダルなAIの代表的な形の一つです。今回は、このVLMにバックドアを仕込む手法を示した研究「TrojanMaxxing」が話題になりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "trojanmaxxing",
+      "term": "TrojanMaxxing",
+      "reading": "トロイマクシング",
+      "aliases": [],
+      "category": "安全性",
+      "short": "AIモデルに隠れた仕掛けを一度で埋め込む手法を示した研究の名前です。画像と文章を扱うAIモデルが対象です。",
+      "detail": "タイトルによると、VLMの重みを直接プログラミングするように書き換え、バックドアを一度で仕込む手法を扱っています。Hacker Newsで154ポイントを集めて注目されました。配布されているモデルに細工が入りうるという点で、モデルの入手元を確かめることの大切さに関わる研究です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "weight-space",
+      "term": "重み空間",
+      "reading": "おもみくうかん",
+      "aliases": [
+        "weight space"
+      ],
+      "category": "基礎",
+      "short": "AIモデルの中にある大量の数値をまとめて、一つの広い空間として考える見方です。数値を動かすと、モデルの振る舞いが変わります。",
+      "detail": "モデルの重みはそれぞれ一つの数値で、それらをまとめて扱う考え方を重み空間と呼びます。普通は学習によって重みを少しずつ調整しますが、TrojanMaxxingは重みを直接書き換えて特定の振る舞いを組み込む手法を示したとされています。学習を経ずにモデルの振る舞いを変えられるとすれば、安全性の検証の仕方にも影響します。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
