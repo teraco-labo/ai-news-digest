@@ -352,6 +352,7 @@
     "_note_line_url": "2026-11-05 X の中の画面では lin.ee の「LINEアプリで開く」が押せない（藤崎さん）。X・Threads からは案内ページ line.html へ飛ばす（中のボタンは lin.ee/9c4pI82 のまま）",
     "line_cta": "毎日のAIニュースは、こちらで読めます（無料）",
     "line_url": "https://teracosensei.substack.com/s/ai",
-    "auto_post": true
+    "auto_post": true,
+    "_note_x_pause": "2026-11-30 21:18 藤崎さん「止める」：X への自動投稿は 2026-12-25 まで止める（止めているのは定時タスク sns-ai-news-x-threads の手順書。auto_post はプログラムから読まれていない印なので、これを変えても止まらない）。Threads は続ける。12/26 以降の再開は藤崎さんに聞く"
   }
 }
