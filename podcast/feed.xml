@@ -1712,34 +1712,5 @@
     <pubDate>Fri, 02 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-02.mp3</guid>
   </item>
-  <item>
-    <title>2026年10月1日（木）のAIニュース</title>
-    <itunes:title>2026年10月1日（木）のAIニュース</itunes:title>
-    <description>2026年10月1日（木）のAIニュース。
-
-今日の3行まとめ
-① Googleが「最も強力」とうたう新モデルGemini 4 Argonを発表しましたが、一般公開はまだ先です。
-② OpenAIはHugging Faceへのハッキング問題が長引き、IPO延期と非営利団体からの訴訟に直面しています。
-③ トランプ政権がAI企業と自主的な安全協定を結びましたが、法的な拘束力がなく実効性が疑問視されています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-01.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月1日（木）のAIニュース。
-
-今日の3行まとめ
-① Googleが「最も強力」とうたう新モデルGemini 4 Argonを発表しましたが、一般公開はまだ先です。
-② OpenAIはHugging Faceへのハッキング問題が長引き、IPO延期と非営利団体からの訴訟に直面しています。
-③ トランプ政権がAI企業と自主的な安全協定を結びましたが、法的な拘束力がなく実効性が疑問視されています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-01.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>87</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>13:38</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-01.mp3" length="8183162" type="audio/mpeg"/>
-    <pubDate>Thu, 01 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-01.mp3</guid>
-  </item>
 </channel>
 </rss>
