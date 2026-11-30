@@ -341,7 +341,7 @@
     "enabled": true,
     "provider": "substack",
     "signup_url": "https://teracosensei.substack.com/embed",
-    "blurb": "毎朝6時のAIニュースと、週1回のまとめ・解説記事をメールで。専門用語には解説つき。無料・いつでも解除できます",
+    "blurb": "毎週土曜の朝に「てらこ先生メール」が届きます。その週のAIの話を1つ選んで、てらこ先生がやさしく語る手紙です。無料・いつでも解除できます",
     "rss_full_body_items": 12,
     "embed_html": "",
     "substack_url": "https://teracosensei.substack.com",

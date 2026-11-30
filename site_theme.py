@@ -310,7 +310,7 @@ def subscribe_cta(config: dict) -> str:
         return ""
     return ('    <div class="hero-actions"><a class="btn btn-primary" href="'
             + _html.escape(signup) + '" target="_blank" rel="noopener">'
-            "毎朝メールで読みたい方はこちら（無料）</a></div>\n")
+            "毎週土曜の「てらこ先生メール」を受け取る（無料）</a></div>\n")
 
 
 def footer_brand(config: dict) -> str:
