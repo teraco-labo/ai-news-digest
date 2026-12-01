@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "entries": [
     {
       "id": "20260826-33a3d0",
@@ -3271,6 +3271,31 @@
         "title": "次に作る長尺動画チャンネルのコンセプト。",
         "ref": "https://ihayato.substack.com/p/d94",
         "published": "2026-11-29"
+      },
+      "visibility": "private",
+      "trial": {
+        "status": "",
+        "note": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "20261202-3de4f6",
+      "date": "2026-12-02",
+      "title": "（知見なし）",
+      "summary": "教材『明鏡』の12月の受付の告知だけのメール。今後の判断に効く知見は含まれていなかったので、読み直さないための印として記録する。",
+      "takeaways": [],
+      "apply": [],
+      "tags": [
+        "対象外"
+      ],
+      "confidence": "opinion",
+      "source": {
+        "type": "email",
+        "name": "イケハヤ",
+        "title": "作るのはAIで超簡単。でも、売るのは超難しい。（明鏡12月受付）",
+        "ref": "gmail:1a22f2809001302f",
+        "published": "2026-12-01"
       },
       "visibility": "private",
       "trial": {
