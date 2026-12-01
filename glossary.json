@@ -15473,6 +15473,251 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "ergo",
+      "term": "Ergo",
+      "reading": "エルゴ",
+      "aliases": [],
+      "category": "モデル",
+      "short": "Amazonが自社で作って公開したAIモデルです。中身を誰でもダウンロードして使えるのが特徴です。",
+      "detail": "AWSが社内で開発した初のオープンウェイトモデルで、Amazonは「これまでで最も高性能」だと主張しています。中国製ではない米国製のオープンウェイトモデルという位置づけです。企業がプロンプトやデータを外部のモデル開発元に渡さずに済むようにする狙いがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "starmind",
+      "term": "Starmind",
+      "reading": "スターマインド",
+      "aliases": [],
+      "category": "インフラ",
+      "short": "SpaceXが計画しているデータセンターの名前です。AIを動かすための大量の電気を必要とします。",
+      "detail": "SpaceXは、Starmindの電力をまかなうためにBloomの燃料電池を1万3,000基以上購入する計画です。大気汚染規制が計画の障害になる可能性が指摘されています。AIデータセンターの電力確保と環境規制がぶつかる事例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bloom-fuel-cell",
+      "term": "Bloom（燃料電池）",
+      "reading": "ブルーム",
+      "aliases": [
+        "Bloom Energy"
+      ],
+      "category": "企業",
+      "short": "燃料電池を作っている会社、またはその製品です。発電所に頼らず、その場で電気を作れます。",
+      "detail": "SpaceXがデータセンターStarmindの電源として、Bloomの燃料電池を1万3,000基以上購入する計画を立てています。AIデータセンターは大量の電力を使うため、送電網とは別に自前で発電する手段が求められています。ただし設備の規模によっては、大気汚染規制の対象になりえます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "fuel-cell",
+      "term": "燃料電池",
+      "reading": "ねんりょうでんち",
+      "aliases": [
+        "fuel cell"
+      ],
+      "category": "インフラ",
+      "short": "燃料を化学反応させて電気を作る装置です。電池という名前ですが、ためるのではなく作る仕組みです。",
+      "detail": "送電網につながなくても、その場で電力を生み出せます。AIデータセンターの電力需要が急増するなか、送電網への接続を待たずに電気を確保する手段として使われ始めています。数が多くなると排出の規制が問題になることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "major-source",
+      "term": "主要排出源規制",
+      "reading": "しゅようはいしゅつげんきせい",
+      "aliases": [
+        "major source"
+      ],
+      "category": "規制",
+      "short": "空気を汚す物質をたくさん出す施設に、より厳しいルールをかける仕組みです。大きな施設ほど手続きや対策が重くなります。",
+      "detail": "米国の大気汚染規制では、排出量が多い施設は「主要排出源」として扱われ、厳しい許認可が必要になります。SpaceXは燃料電池を大量に使うデータセンターで、この扱いを避けようとしていると報じられています。規制の対象になれば、計画が遅れたり止まったりする可能性があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "lattice-cryptography",
+      "term": "格子暗号",
+      "reading": "こうしあんごう",
+      "aliases": [
+        "lattice cryptography",
+        "格子ベース暗号"
+      ],
+      "category": "基礎",
+      "short": "点が規則正しく並んだ「格子」という数学の形を使った暗号です。量子コンピュータでも破りにくいと考えられています。",
+      "detail": "量子コンピュータの登場に備えた次世代の暗号（耐量子暗号）の有力な方式です。Anthropicがこの格子に関する量子アルゴリズムの研究成果を公表し、話題になりました。ただし今回のアルゴリズムは実用的ではないとされ、すぐに暗号が破られるわけではありません。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "quantum-algorithm",
+      "term": "量子アルゴリズム",
+      "reading": "りょうしアルゴリズム",
+      "aliases": [],
+      "category": "基礎",
+      "short": "量子コンピュータで動かすことを前提にした計算の手順です。普通のコンピュータでは時間がかかりすぎる問題を、速く解ける場合があります。",
+      "detail": "暗号の分野では、量子アルゴリズムで解けてしまう暗号は将来安全でなくなると考えられます。Anthropicの今回の研究は、格子に関する問題を量子アルゴリズムでより速く解く方法を示したものです。暗号の安全性を見積もる前提に関わるため、実用性が低くても研究者の注目を集めています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "soket-ai",
+      "term": "Soket AI",
+      "reading": "ソケットAI",
+      "aliases": [
+        "Soket"
+      ],
+      "category": "企業",
+      "short": "インドのAIスタートアップです。自分たちで大規模なAIモデルを作ろうとしています。",
+      "detail": "インド側が主導するラウンドで2,700万ドルを調達しました。ベンチャーキャピタルは同社のモデル開発の構想に慎重だったといいます。2億ドル超の追加調達を協議中で、2027年に1兆パラメータ級のモデル開発を目指しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "aries-global",
+      "term": "Aries Global",
+      "reading": "アリーズ・グローバル",
+      "aliases": [
+        "Aries"
+      ],
+      "category": "企業",
+      "short": "すでにあるソフトウェア会社を買い取り、AIで作り変えるスタートアップです。買収した会社の仕事を効率化して価値を高めます。",
+      "detail": "General Catalystから、株式を渡さない形で5億ドルを調達しました。この資金で、これまでより規模の大きな買収に取り組む計画です。AIを使って既存企業を改造する「AIロールアップ」の代表例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "general-catalyst",
+      "term": "General Catalyst",
+      "reading": "ジェネラル・カタリスト",
+      "aliases": [],
+      "category": "ビジネス",
+      "short": "米国の大手投資会社です。成長しそうな会社にお金を出しています。",
+      "detail": "Aries Globalに5億ドルを、株式を受け取らないノンダイリューティブ型で提供しました。AIを使って既存の企業を作り変える投資手法に資金を投じています。AI分野の資金の流れを見るうえで名前がよく出る投資会社です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "rollup",
+      "term": "ロールアップ（AIロールアップ）",
+      "reading": "ロールアップ",
+      "aliases": [
+        "AI rollup"
+      ],
+      "category": "ビジネス",
+      "short": "同じような会社をいくつも買い集めて、まとめて大きくする手法です。AIロールアップでは、買った会社の仕事をAIで効率化します。",
+      "detail": "Aries Globalは、既存のソフトウェア企業を買収してAIで作り変えるAIロールアップ型のスタートアップです。AIで業務コストを下げれば、同じ売上でも利益を増やせるという考え方に基づいています。大型の資金を集めて、より大きな買収に挑む動きが出ています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "non-dilutive",
+      "term": "ノンダイリューティブ（非希薄化）資金",
+      "reading": "ノンダイリューティブ",
+      "aliases": [
+        "nondilutive funding",
+        "非希薄化"
+      ],
+      "category": "ビジネス",
+      "short": "会社の株を渡さずに受け取るお金のことです。今の株主の持ち分が減りません。",
+      "detail": "通常の資金調達では、新しい株を発行するため既存株主の持ち分が薄まります（希薄化）。ノンダイリューティブ型ではそれが起きないため、創業者が経営の主導権を保ちやすくなります。Aries GlobalはGeneral Catalystからこの形で5億ドルを得ました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "valve",
+      "term": "Valve",
+      "reading": "バルブ",
+      "aliases": [],
+      "category": "企業",
+      "short": "パソコン向けのゲーム配信サービス「Steam」を運営する米国の会社です。世界中のゲームを販売しています。",
+      "detail": "Steamに登録されるゲームの審査を行っています。2月に予定していたイベント「Steam Next Fest」を、ゲームの大幅な増加で審査が追いつかないとして中止しました。AIで量産されたゲームの流入が背景にあるとされます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "steam-next-fest",
+      "term": "Steam Next Fest",
+      "reading": "スチーム・ネクスト・フェス",
+      "aliases": [],
+      "category": "メディア",
+      "short": "Steamで開かれる、発売前のゲームの体験版を遊べるイベントです。新作を知ってもらう場になっています。",
+      "detail": "Valveは2月の開催を中止しました。審査の工程が「最近のゲームの大幅な増加」に追いつかないことが理由です。AIで作られた低品質なゲームの急増が、プラットフォームの運営に影響した例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "publisher",
+      "term": "パブリッシャー（ウェブ媒体）",
+      "reading": "パブリッシャー",
+      "aliases": [
+        "publisher",
+        "発行元"
+      ],
+      "category": "メディア",
+      "short": "記事などを作ってネットで公開している新聞社や出版社、ニュースサイトのことです。",
+      "detail": "検索エンジンからの読者の流入に収入を頼っているパブリッシャーが多くあります。AIが検索結果で直接答えを示すようになり、サイトへの流入が減っています。Googleはパブリッシャー向けにAI検索経由の流入を分析できる機能などを拡充しました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "data-exhaust",
+      "term": "エグゾースト（企業データの排気）",
+      "reading": "エグゾースト",
+      "aliases": [
+        "exhaust",
+        "データの排気"
+      ],
+      "category": "ビジネス",
+      "short": "企業がAIを使うときに出てしまう、質問文や社内データなどのことです。車の排気ガスのように、使うと自然に外へ出ていくものというたとえです。",
+      "detail": "外部のAIサービスを使うと、プロンプトや業務データがモデルの開発元に渡ります。Amazonは、オープンウェイトモデル「Ergo」を自社環境で動かせば、こうしたデータを外に出さずに済むと説明しています。企業の情報管理の観点から重要な考え方です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "proprietary",
+      "term": "プロプライエタリ",
+      "reading": "プロプライエタリ",
+      "aliases": [
+        "proprietary",
+        "独自仕様"
+      ],
+      "category": "基礎",
+      "short": "作った会社だけが中身を持ち、外に公開していない製品のことです。使うにはその会社のサービスを通す必要があります。",
+      "detail": "AIでは、OpenAIなどが提供する中身非公開のモデルがこれにあたります。対になるのが、中身を公開するオープンウェイトモデルです。Amazonは、企業がプロプライエタリなモデルの開発元にデータを渡さずに済む選択肢としてErgoを打ち出しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "hearing",
+      "term": "審理",
+      "reading": "しんり",
+      "aliases": [
+        "ヒアリング（法廷）"
+      ],
+      "category": "規制",
+      "short": "裁判所で、裁判官が双方の言い分を聞いて事件を調べる手続きのことです。",
+      "detail": "米国の判事は、審理中にリアルタイムでAIに頼り切って受け答えしていた弁護士に注意を与えました。弁護士は指摘を受けた後も、審理の最後までAIを使い続けたといいます。法廷でのAI利用のあり方が問われる事例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }

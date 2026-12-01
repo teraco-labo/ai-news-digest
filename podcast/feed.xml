@@ -1712,34 +1712,5 @@
     <pubDate>Sat, 03 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-03.mp3?v=iroha</guid>
   </item>
-  <item>
-    <title>2026年10月2日（金）のAIニュース</title>
-    <itunes:title>2026年10月2日（金）のAIニュース</itunes:title>
-    <description>2026年10月2日（金）のAIニュース。
-
-今日の3行まとめ
-① FTCがOpenAIやAnthropicなど複数のAI企業を製品リスクで調査していると報じられ、規制当局の監視が強まっています。
-② GoogleのAI検索を相手取った反トラスト訴訟が棄却され、AI検索の影響を問う側は別の論点を探す必要に迫られます。
-③ トランプ大統領がベネズエラでの作戦前にGrokへ意見を求めたと報じられ、AIと政治判断の距離が問われています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-02.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月2日（金）のAIニュース。
-
-今日の3行まとめ
-① FTCがOpenAIやAnthropicなど複数のAI企業を製品リスクで調査していると報じられ、規制当局の監視が強まっています。
-② GoogleのAI検索を相手取った反トラスト訴訟が棄却され、AI検索の影響を問う側は別の論点を探す必要に迫られます。
-③ トランプ大統領がベネズエラでの作戦前にGrokへ意見を求めたと報じられ、AIと政治判断の距離が問われています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-02.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>88</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>14:13</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-02.mp3" length="8535554" type="audio/mpeg"/>
-    <pubDate>Fri, 02 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-02.mp3</guid>
-  </item>
 </channel>
 </rss>
