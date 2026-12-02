@@ -15718,6 +15718,157 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "on-premises",
+      "term": "オンプレミス",
+      "reading": "オンプレミス",
+      "aliases": [
+        "on-premises",
+        "オンプレ"
+      ],
+      "category": "インフラ",
+      "short": "会社が自分の建物やデータセンターの中にコンピューターを置いて動かすやり方です。ネット上の外部サービスを借りるやり方と対比して使われます。",
+      "detail": "データを社外に出さずに済むため、金融や公共など情報管理が厳しい業界で好まれます。今回、AWSはClaudeを顧客のデータセンター内で動かせるようにし、オンプレミスでの利用に道を開きました。クラウドで提供されてきた生成AIをオンプレミスでも使えるようにすることは、企業での導入を広げる手段の一つになっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "fully-managed",
+      "term": "フルマネージド",
+      "reading": "フルマネージド",
+      "aliases": [
+        "fully managed"
+      ],
+      "category": "インフラ",
+      "short": "システムの運用や管理をサービス提供会社がまるごと引き受ける形のことです。使う側は面倒な管理をせずに済みます。",
+      "detail": "AWSのAI Factoriesは、顧客のデータセンターに置きながら運用はAWSが担うフルマネージド型のインフラとして紹介されています。自社で設備を持ちたいものの専門の運用要員は確保しにくい企業にとって、手間を減らせる選択肢になります。今回、そのAI FactoriesでClaudeを選べるようになりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "chatgpt-plus",
+      "term": "ChatGPT Plus",
+      "reading": "チャットジーピーティー プラス",
+      "aliases": [],
+      "category": "使い方",
+      "short": "ChatGPTの有料プランの一つです。無料版より多くの機能を使えます。",
+      "detail": "OpenAIはAIエージェントのDotsをChatGPT Plusの利用者にも提供し始めました。どの料金プランで新機能を開放するかは、AI企業が新しい機能をどこまで広く普及させるかを左右します。Plusに機能が入ると、有料利用者の多くがその機能に触れられるようになります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ora",
+      "term": "Ora",
+      "reading": "オラ",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIエージェントがウェブを使いやすくなるようにする仕組みを作っているスタートアップです。創業から半年で大きな資金を集めました。",
+      "detail": "OraはSequoia、Index、Bessemerなどから7500万ドルを調達し、評価額は創業6か月で4億3500万ドルに達しました。Google、Anthropic、OpenAIとAIエージェントの研究で協力しています。人間向けに作られたウェブをAIが扱える形に整える分野の代表的な企業として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "index-ventures",
+      "term": "Index Ventures",
+      "reading": "インデックス・ベンチャーズ",
+      "aliases": [
+        "Index"
+      ],
+      "category": "企業",
+      "short": "成長が期待されるスタートアップにお金を出す投資会社です。今回はAI関連の新興企業に出資しました。",
+      "detail": "Index Venturesは、SequoiaやBessemerとともにOraの7500万ドルの資金調達に出資しました。著名なベンチャーキャピタルが名を連ねると、その分野への市場の期待を測る目安になります。AIエージェント向けのインフラ分野に有力な投資家の資金が流れていることを示す事例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "reliance",
+      "term": "Reliance",
+      "reading": "リライアンス",
+      "aliases": [
+        "リライアンス"
+      ],
+      "category": "企業",
+      "short": "インドの大きな企業グループです。通信会社のJioもこのグループに入っています。",
+      "detail": "JioとAccentureの合弁事業では、Relianceが手がける各事業を使ってAI製品を開発・検証します。幅広い事業を持つグループの現場を実験の場にできる点が、この合弁の強みとされています。インドの企業グループが米国の企業向けAI市場に挑む足がかりになります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "joint-venture",
+      "term": "合弁事業",
+      "reading": "ごうべんじぎょう",
+      "aliases": [
+        "ジョイントベンチャー",
+        "合弁"
+      ],
+      "category": "ビジネス",
+      "short": "複数の会社がお金や得意分野を持ち寄って、一緒に新しい事業を始めることです。リスクと利益を分け合います。",
+      "detail": "JioとAccentureは4億8000万ドル規模の合弁事業で、米国の企業向けAI市場に参入します。一方が開発の場を、もう一方が販売網を出すように、互いの強みを補い合う形でよく使われます。単独では入りにくい市場に進むときの手段として、AI分野でも広く使われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "satellite-constellation",
+      "term": "コンステレーション（衛星群）",
+      "reading": "コンステレーション",
+      "aliases": [
+        "constellation",
+        "衛星コンステレーション"
+      ],
+      "category": "インフラ",
+      "short": "たくさんの人工衛星を連携させて、一つのシステムとして動かす仕組みです。もとは「星座」という意味の英語です。",
+      "detail": "SpaceXとNVIDIAは、Elon Musk氏が構想するStarmindという衛星群に載せるチップの構成を公表しました。SpaceXは毎年190億ドル相当のチップを宇宙に打ち上げる計画です。衛星群の上でAIの計算を行う構想は、地上のデータセンターが抱える制約を補う手段として語られています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "cellgemma",
+      "term": "CellGemma",
+      "reading": "セルジェマ",
+      "aliases": [],
+      "category": "モデル",
+      "short": "細胞がどう反応するかを予測するAIモデルです。がんの研究を速めることを目指しています。",
+      "detail": "CellGemmaは細胞の反応を予測することで、がん研究を加速させることを狙っています。名前からGemmaシリーズの系譜にあるモデルだとわかります。実験の前に結果の見当をつけられれば、研究の手間と費用を減らせる可能性があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "algorithm",
+      "term": "アルゴリズム",
+      "reading": "アルゴリズム",
+      "aliases": [
+        "algorithm"
+      ],
+      "category": "基礎",
+      "short": "問題を解くための手順を、決まった順番で書き表したものです。料理のレシピのように、何をどの順でするかを定めます。",
+      "detail": "Anthropicの暗号論文では新しいアルゴリズムが示されましたが、実用にはほど遠いと評価されています。研究の世界では、すぐには使えない手順でも理論上の可能性を示すことに価値がある場合があります。ニュースでは、手順の新しさと実際に使えるかどうかを分けて読むことが大切です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "privacy-policy",
+      "term": "プライバシーポリシー",
+      "reading": "プライバシーポリシー",
+      "aliases": [
+        "個人情報保護方針"
+      ],
+      "category": "規制",
+      "short": "サービスが利用者の個人情報をどう集め、どう使うかを定めたルールです。利用者との約束にあたります。",
+      "detail": "Character.AIのデータ売却では、42州の司法長官が、買い手にはこのチャットボットのプライバシーポリシーを守る義務がないと主張しています。会社が破産して資産が売られると、利用者との約束が引き継がれない恐れがあります。AIとの会話データが誰の手に渡るのかという問題につながる論点です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }

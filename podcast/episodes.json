@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "2026年12月3日（木）のAIニュース",
+    "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-03.mp3",
+    "guid": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-03.mp3",
+    "size": 4404289,
+    "duration": 440,
+    "episode_num": 149
+  },
+  {
     "date": "2026-12-02",
     "title": "2026年12月2日（水）のAIニュース",
     "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-02.mp3",
@@ -529,14 +538,5 @@
     "duration": 781,
     "episode_num": 90,
     "guid": "https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-04.mp3?v=iroha"
-  },
-  {
-    "date": "2026-10-03",
-    "title": "2026年10月3日（土）のAIニュース",
-    "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-03.mp3",
-    "size": 7570591,
-    "duration": 756,
-    "episode_num": 89,
-    "guid": "https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-03.mp3?v=iroha"
   }
 ]
