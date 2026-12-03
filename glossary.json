@@ -15869,6 +15869,233 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "elizabeth-warren",
+      "term": "Elizabeth Warren",
+      "reading": "エリザベス・ウォーレン",
+      "aliases": [
+        "ウォーレン議員"
+      ],
+      "category": "人物",
+      "short": "アメリカの上院議員で、民主党に所属しています。大企業に厳しい姿勢で知られる政治家です。",
+      "detail": "マサチューセッツ州選出の上院議員です。巨大テック企業や金融機関への規制強化を長年訴えてきました。今回の公聴会では、NVIDIAの中国向け販売やトランプ政権との関係を、国家安全保障と政治腐敗の問題として追及しました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bernie-sanders",
+      "term": "Bernie Sanders",
+      "reading": "バーニー・サンダース",
+      "aliases": [
+        "サンダース議員"
+      ],
+      "category": "人物",
+      "short": "アメリカのベテラン上院議員です。働く人の暮らしを守る政策を強く訴えてきました。",
+      "detail": "大統領選の予備選にも出馬した、米国の左派を代表する政治家です。今回はAIを「国家非常事態」と呼び、人類の破局を防ぐよう議会に行動を求めました。影響力の大きい議員の強い言葉なので、AI規制の議論を後押しする可能性があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "minimax",
+      "term": "MiniMax",
+      "reading": "ミニマックス",
+      "aliases": [],
+      "category": "企業",
+      "short": "中国のAI企業です。文章や画像を扱うAIを開発しています。",
+      "detail": "中国の新興AI企業の一つで、大規模言語モデルを公開しています。新しいモデルを出すたびに、海外の開発者コミュニティでも性能が話題になります。中国勢のAIモデルが国際的に存在感を増していることを示す企業の一つです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "minimax-m4",
+      "term": "MiniMax M4",
+      "reading": "ミニマックス エムフォー",
+      "aliases": [],
+      "category": "モデル",
+      "short": "中国のMiniMaxが発表した新しいAIモデルです。開発者のあいだで注目を集めています。",
+      "detail": "MiniMaxの主力モデルの新しい世代です。発表はHacker Newsで300を超えるポイントを集めました。米国の主要モデルと比べてどこまで使えるかが、今後の評価のポイントになります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "goldman-sachs",
+      "term": "Goldman Sachs",
+      "reading": "ゴールドマン・サックス",
+      "aliases": [
+        "ゴールドマン"
+      ],
+      "category": "企業",
+      "short": "アメリカの大手金融機関です。企業のお金集めや投資の手助けをしています。",
+      "detail": "世界有数の投資銀行で、経済や市場に関する調査レポートが広く参照されています。今回は、AIが米国の雇用を奪い始めた最初の兆候が見えていると指摘しました。大手金融機関の分析なので、投資家や政策担当者の見方にも影響します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "wordpress",
+      "term": "WordPress",
+      "reading": "ワードプレス",
+      "aliases": [],
+      "category": "使い方",
+      "short": "ホームページやブログを作るための無料の仕組みです。世界中のたくさんのサイトで使われています。",
+      "detail": "オープンソースのサイト作成ソフトで、運営を中心的に支えているのがAutomatticです。対応ツールや拡張機能が豊富で、個人ブログから企業サイトまで幅広く使われています。AIによるデザイン支援が加われば、専門知識が無くてもサイトを作りやすくなります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "dew-browser",
+      "term": "Dew",
+      "reading": "デュー",
+      "aliases": [
+        "Dewブラウザ"
+      ],
+      "category": "使い方",
+      "short": "新しく登場したインターネット閲覧用のアプリです。AIに作業を手伝わせる機能があります。",
+      "detail": "人気ブラウザArcの代わりとして作られ、AIエージェントを組み込んでいます。現在はMac版のみで、LinuxとWindowsへの対応も予定されています。ブラウザ上の作業をAIに任せる「エージェント型ブラウザ」の一つです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "arc-browser",
+      "term": "Arc",
+      "reading": "アーク",
+      "aliases": [
+        "Arcブラウザ"
+      ],
+      "category": "使い方",
+      "short": "デザインや使い勝手に工夫をこらしたインターネット閲覧用のアプリです。熱心なファンが多いことで知られます。",
+      "detail": "タブの整理の仕方などが独特なブラウザとして人気を集めました。今回のDewは、その代わりになることをうたって登場しています。新しいブラウザが「Arcの代わり」と紹介されるほど、Arcは一つの基準になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "miles-design-tool",
+      "term": "Miles",
+      "reading": "マイルズ",
+      "aliases": [],
+      "category": "使い方",
+      "short": "WordPressのサイトをAIの助けでデザインするための道具です。Automatticが買収しました。",
+      "detail": "Andy Peatling氏が作ったAIデザインツールです。Automatticは組織再編のさなかにこれを買収しました。WordPressにAIによるデザイン機能を取り込む狙いがあるとみられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "andy-peatling",
+      "term": "Andy Peatling",
+      "reading": "アンディ・ピートリング",
+      "aliases": [],
+      "category": "人物",
+      "short": "WordPress向けの道具を作ってきた開発者です。作ったものが2度Automatticに買収されています。",
+      "detail": "AIデザインツールMilesの作者です。以前に立ち上げたBuddyPressもAutomatticに買収されました。WordPressの周辺で実績を重ねてきた人物で、Automatticとのつながりが深い開発者です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "buddypress",
+      "term": "BuddyPress",
+      "reading": "バディープレス",
+      "aliases": [],
+      "category": "使い方",
+      "short": "WordPressのサイトに、会員どうしの交流機能を加える仕組みです。以前Automatticに買収されました。",
+      "detail": "Andy Peatling氏が以前手がけたもので、Automatticに買収されています。今回のMiles買収とあわせて、同氏とAutomatticの関係を示す例として挙げられています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gpu-rental-price",
+      "term": "GPUレンタル価格",
+      "reading": "ジーピーユーレンタルかかく",
+      "aliases": [
+        "GPUの借り賃"
+      ],
+      "category": "インフラ",
+      "short": "AIの計算に使う高性能な部品を、時間単位で借りるときの値段です。AIの人気を測る目安になります。",
+      "detail": "AI開発の多くは、GPUを自前で買わずにクラウド経由で借りて行われます。需要が強ければ価格は高止まりし、需要が冷えれば下がるため、AI市場の温度計として注目されています。現在は横ばいで、AI需要が崩れていないことを示しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "national-emergency",
+      "term": "国家非常事態",
+      "reading": "こっかひじょうじたい",
+      "aliases": [
+        "national emergency"
+      ],
+      "category": "規制",
+      "short": "国全体で急いで対応しなければならない、とても危ない状態のことです。政治家が強い危機感を示すときにも使われます。",
+      "detail": "米国では、大統領が宣言すると特別な権限が使えるようになる制度上の言葉でもあります。今回のサンダース議員の発言は正式な宣言ではなく、それほど深刻だという訴えとして使われています。AIを安全保障や災害並みの問題としてとらえる見方を象徴する言葉です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "conflict-of-interest",
+      "term": "利益相反",
+      "reading": "りえきそうはん",
+      "aliases": [
+        "癒着"
+      ],
+      "category": "規制",
+      "short": "ある立場の人が、自分や身内の得になる判断をしてしまうおそれがある状態です。公平さが疑われる原因になります。",
+      "detail": "企業と政治家・政府の関係が近すぎると、政策が特定の企業に有利に決められているのではと疑われます。今回はNVIDIAとトランプ政権のつながりが、こうした観点から追及されました。規制や輸出許可の判断が公正に行われているかが問われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "un-human-rights-complaint",
+      "term": "人権救済の申し立て（国連）",
+      "reading": "",
+      "aliases": [
+        "国連への人権申し立て"
+      ],
+      "category": "規制",
+      "short": "人権が侵害されていると、国際連合に訴えて対応を求めることです。法律で罰する仕組みではありませんが、世界に問題を知らせる力があります。",
+      "detail": "今回はOpenAIの温室効果ガス排出量が、気候変動を通じて人々の権利を脅かすとして訴えられました。申し立てには、2030年までに中規模の国1か国分の排出量に達しうるという試算が含まれています。AIの環境負荷を人権の問題として扱った点で注目されます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "job-displacement",
+      "term": "雇用の代替",
+      "reading": "こようのだいたい",
+      "aliases": [
+        "AIによる失業",
+        "job displacement"
+      ],
+      "category": "ビジネス",
+      "short": "人がしていた仕事を機械やAIが代わりに担うようになることです。仕事が減る人が出るおそれがあります。",
+      "detail": "AIの普及とともに長く議論されてきたテーマですが、これまでは予測が中心でした。ゴールドマン・サックスは、米国でその最初の兆候が実際に見え始めていると指摘しています。どの職種から影響が出るかは、働き方や教育の方針にも関わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "reorganization",
+      "term": "組織再編",
+      "reading": "そしきさいへん",
+      "aliases": [
+        "リオーガニゼーション"
+      ],
+      "category": "ビジネス",
+      "short": "会社が部署や人の配置を大きく組み替えることです。事業の方向転換に合わせて行われます。",
+      "detail": "人員削減や事業の絞り込みを伴うことも多い手続きです。Automatticは組織再編を進めながら、AIデザインツールの買収にも踏み切りました。限られた資源をAI分野に振り向けようとする姿勢の表れとも読めます。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }

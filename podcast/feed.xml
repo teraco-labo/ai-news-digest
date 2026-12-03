@@ -1712,34 +1712,5 @@
     <pubDate>Mon, 05 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-05.mp3</guid>
   </item>
-  <item>
-    <title>2026年10月4日（日）のAIニュース</title>
-    <itunes:title>2026年10月4日（日）のAIニュース</itunes:title>
-    <description>2026年10月4日（日）のAIニュース。
-
-今日の3行まとめ
-① OpenAIの安全性部門の社員が「社風が壊れている」と訴えて辞職し、AI企業の内部統治に改めて注目が集まっています。
-② MetaはAIエージェントMuseのコードを無償で公開し、テレビや家電にまで載せてもらう戦略に踏み出しました。
-③ AI需要によるメモリ高騰で古い端末まで値上げされる一方、ドイツ独自のLLMやAI生成コード禁止の動きも話題です。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-04.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月4日（日）のAIニュース。
-
-今日の3行まとめ
-① OpenAIの安全性部門の社員が「社風が壊れている」と訴えて辞職し、AI企業の内部統治に改めて注目が集まっています。
-② MetaはAIエージェントMuseのコードを無償で公開し、テレビや家電にまで載せてもらう戦略に踏み出しました。
-③ AI需要によるメモリ高騰で古い端末まで値上げされる一方、ドイツ独自のLLMやAI生成コード禁止の動きも話題です。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-04.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>90</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>13:01</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-04.mp3" length="7814575" type="audio/mpeg"/>
-    <pubDate>Sun, 04 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://teraco-labo.github.io/ai-news-digest/podcast/ai-news-2026-10-04.mp3?v=iroha</guid>
-  </item>
 </channel>
 </rss>
