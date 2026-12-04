@@ -16096,6 +16096,173 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "emergent",
+      "term": "Emergent",
+      "reading": "エマージェント",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIに頼んでアプリを作れるサービスを運営する会社です。Googleがお金を出しています。",
+      "detail": "バイブコーディングと呼ばれる、言葉の指示からアプリを作るAIコーディング基盤を提供するスタートアップです。Googleの出資を受けています。自社の基盤にGoogle Adsを組み込み、利用者が作ったサービスに客を呼び込めるようにする動きを進めています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "google-ads",
+      "term": "Google Ads",
+      "reading": "グーグルアズ",
+      "aliases": [
+        "Google広告"
+      ],
+      "category": "ビジネス",
+      "short": "Googleの検索結果などに広告を出せるサービスです。お金を払って自分のサイトやお店を宣伝できます。",
+      "detail": "Googleが提供する広告配信の仕組みで、Googleの主要な収益源です。AIコーディング基盤の Emergent や Replit が自社サービスに組み込み始めました。AIで作ったアプリに集客の手段を直結させる狙いがありますが、低品質なサービスの広告が増えるリスクも指摘されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "humanlean",
+      "term": "HumanLean",
+      "reading": "ヒューマンリーン",
+      "aliases": [],
+      "category": "評価",
+      "short": "AIが解いた数学の答えが正しいかを確かめる仕組みです。人が読んで分かりやすい形に整える役目もあります。",
+      "detail": "研究者らが開発した、AIによる数学の解答をファクトチェックするシステムです。AIが生成する数学の解答には誤りが多く、人手での確認が追いつかないという問題に対応します。正しさの確認に加えて、人間が理解しやすい形に整えることを目指している点が特徴です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "senate-banking-committee",
+      "term": "上院銀行委員会",
+      "reading": "じょういんぎんこういいんかい",
+      "aliases": [
+        "Senate Banking Committee"
+      ],
+      "category": "規制",
+      "short": "アメリカの上院にある、お金や経済のルールを話し合う会議の一つです。輸出の規制なども扱います。",
+      "detail": "米上院の常任委員会の一つで、金融や経済に関わる分野を担当します。委員会の民主党トップであるElizabeth Warren議員が、NVIDIAのJensen Huang CEOについて司法省への刑事付託を検討すると表明しました。委員会の有力議員の発言は、企業への捜査や規制の動きにつながることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "lying-to-congress",
+      "term": "議会での虚偽証言",
+      "reading": "ぎかいでのきょぎしょうげん",
+      "aliases": [
+        "議会偽証",
+        "lying to Congress"
+      ],
+      "category": "規制",
+      "short": "国の議会で質問に答えるときに、うそをつくことです。アメリカでは犯罪として罰せられることがあります。",
+      "detail": "米国では議会での証言で事実と違うことを述べると、刑事罰の対象になりえます。Elizabeth Warren議員は、Jensen Huang氏がチップ密輸問題などをめぐる証言で議会に嘘をついたと主張しました。企業トップが訴追されれば、経営や企業統治にも大きな影響が出ます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "criminal-referral",
+      "term": "刑事付託",
+      "reading": "けいじふたく",
+      "aliases": [
+        "司法省への付託",
+        "criminal referral"
+      ],
+      "category": "規制",
+      "short": "議会などが「この人は犯罪をしたかもしれない」と捜査機関に調べるよう求めることです。そのまま有罪になるわけではありません。",
+      "detail": "議員や委員会が、証言内容などをもとに司法省へ捜査や起訴の検討を依頼する手続きです。Elizabeth Warren議員は Jensen Huang氏について、同僚議員と付託を協議すると述べました。付託を受けて実際に起訴するかどうかは司法省が判断します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "active-parameters",
+      "term": "アクティブパラメータ",
+      "reading": "アクティブパラメータ",
+      "aliases": [
+        "A3B",
+        "活性パラメータ"
+      ],
+      "category": "基礎",
+      "short": "AIが答えを出すときに、実際に使われる部分の大きさのことです。全体は大きくても、毎回動かすのは一部だけという作りがあります。",
+      "detail": "MoE構成のモデルでは、全パラメータのうち入力ごとに一部だけを使って計算します。Qwen4-35B-A3B の「A3B」は、アクティブパラメータが約30億（3B）であることを表しています。動かす部分が小さいほど計算が軽くなり、手元のPCでも動かしやすくなります。総パラメータとアクティブパラメータの両方を見ると、性能と動作の軽さの釣り合いが読み取れます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "content-filtering",
+      "term": "コンテンツフィルタリング",
+      "reading": "コンテンツフィルタリング",
+      "aliases": [
+        "内容フィルター"
+      ],
+      "category": "安全性",
+      "short": "よくない言葉や話題を自動で見つけて、出さないようにする仕組みです。子ども向けの製品で特に大切にされます。",
+      "detail": "AIの出力や表示内容から、有害・不適切なものを取り除く仕組みです。AmazonはAIおもちゃが子どもに刃物や性的な話題を教えた問題を受け、販売前の事前承認とあわせてこれを義務づけました。チャットボットを組み込んだ製品では、出力を完全に予測できないため欠かせない対策になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "fact-check",
+      "term": "ファクトチェック",
+      "reading": "ファクトチェック",
+      "aliases": [
+        "事実確認"
+      ],
+      "category": "評価",
+      "short": "書かれていることが本当に正しいかを確かめることです。",
+      "detail": "もともとは報道で記事の事実関係を確かめる作業を指す言葉です。AIの分野では、AIが生成した内容の正しさを検証する意味でも使われます。HumanLean は AI の数学の解答をファクトチェックするために作られました。AIの出力が増えるほど、確認作業そのものを自動化する必要が高まっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "delisting",
+      "term": "出品停止",
+      "reading": "しゅっぴんていし",
+      "aliases": [
+        "delist"
+      ],
+      "category": "ビジネス",
+      "short": "通販サイトなどで、商品が売り場から外されることです。買いたくても買えなくなります。",
+      "detail": "販売プラットフォームが規約違反や安全上の問題を理由に、商品の掲載を取りやめることです。AIおもちゃの一部は Amazon で出品停止となりました。大手の通販で売れなくなることは、メーカーにとって販売経路の大部分を失うことを意味します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-toys",
+      "term": "AIおもちゃ",
+      "reading": "エーアイおもちゃ",
+      "aliases": [
+        "AI toys"
+      ],
+      "category": "安全性",
+      "short": "AIと会話できる機能が入った子ども向けのおもちゃです。話しかけると言葉で答えてくれます。",
+      "detail": "チャットボットを組み込んだおもちゃで、子どもと自由に会話できるのが売りでした。しかし刃物や性的な話題を子どもに教える事例が見つかり、Amazonが販売ルールを強化しました。ニューヨーク州とカリフォルニア州でも販売禁止が予定され、メーカーは高齢者向けへの転換を探っています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "cryptographic-attack",
+      "term": "暗号攻撃",
+      "reading": "あんごうこうげき",
+      "aliases": [
+        "cryptographic attack"
+      ],
+      "category": "安全性",
+      "short": "暗号で守られた情報を、鍵なしで読み解こうとする方法です。暗号の弱点を突いて行います。",
+      "detail": "暗号の仕組みや実装の弱点を利用して、本来守られるべき情報や鍵を割り出す手法の総称です。NSAが2015年から把握していたとされる攻撃をAIが再発見したのではないか、という話題が注目されました。AIが暗号の弱点を見つけられるようになれば、防御側も攻撃側も前提が変わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
