@@ -1,16 +1,16 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "tier": "creator",
- "used": 12452,
+ "used": 13679,
  "limit": 263065,
  "reset": "2027-01-02",
- "days_left": 28,
- "available": 246613,
- "planned_base": 105250,
- "planned_final": 132250,
+ "days_left": 27,
+ "available": 245386,
+ "planned_base": 103050,
+ "planned_final": 129050,
  "state": "ゆとりあり",
  "counts": {
-  "ai_news": 27,
+  "ai_news": 26,
   "sumaho_news": 8,
   "yt_set": 19,
   "reading": 4
