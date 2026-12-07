@@ -16510,6 +16510,184 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "suno",
+      "term": "Suno",
+      "reading": "スーノ",
+      "aliases": [],
+      "category": "企業",
+      "short": "文章で指示するだけで歌や曲を作れるAIサービスを運営する会社です。誰でも手軽に楽曲を作れることで人気を集めています。",
+      "detail": "音楽生成AIの代表的なサービスの一つです。今回、AIの関与をどう表示するかについて独自のラベルを導入し、「AI生成音楽」の線引きを見直そうとしています。AI楽曲の表示基準は配信サービスや音楽業界全体の議論にも関わるため、同社の動きは注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "jakub-pachocki",
+      "term": "Jakub Pachocki",
+      "reading": "ヤクブ・パホツキ",
+      "aliases": [
+        "パホツキ氏"
+      ],
+      "category": "人物",
+      "short": "OpenAIで研究部門のトップを務める人物です。会社の研究の方向性を決める立場にいます。",
+      "detail": "OpenAIのチーフサイエンティストとして、同社の最先端モデル開発を率いています。MIT Technology Reviewのインタビューでは、AIの軍拡競争への懸念を語り、開発に「停止点」を設けるべきだと述べました。開発当事者の研究トップによる発言として、AI安全性の議論で重みを持ちます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "will-douglas-heaven",
+      "term": "Will Douglas Heaven",
+      "reading": "ウィル・ダグラス・ヘブン",
+      "aliases": [],
+      "category": "人物",
+      "short": "MIT Technology ReviewでAIを担当する記者です。AI業界の重要人物への取材記事を書いています。",
+      "detail": "OpenAIのチーフサイエンティストであるJakub Pachocki氏に繰り返し取材しており、今回のインタビュー記事を執筆しました。同じ人物を継続的に取材しているため、発言の変化を比較して伝えられるのが特徴です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "arms-race",
+      "term": "軍拡競争",
+      "reading": "ぐんかくきょうそう",
+      "aliases": [
+        "arms race"
+      ],
+      "category": "安全性",
+      "short": "相手に負けないように、競い合って力を強めていくことです。もとは国どうしが武器を増やし合う様子を指す言葉です。",
+      "detail": "AIの文脈では、企業や国が安全性より速さを優先して、より強力なAIの開発を競い合う状況を指します。OpenAIのJakub Pachocki氏は、こうした競争に突入することを最も懸念するシナリオに挙げました。競争圧力が強いと各社が単独では減速しにくくなるため、業界全体での取り決めが議論されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "motion-to-dismiss",
+      "term": "訴えの却下の申し立て",
+      "reading": "うったえのきゃっかのもうしたて",
+      "aliases": [
+        "motion to dismiss",
+        "却下申し立て"
+      ],
+      "category": "規制",
+      "short": "訴えられた側が、裁判所に「この訴えは取り上げるべきではない」と求めることです。認められると、本格的な裁判に進まずに終わります。",
+      "detail": "米国の訴訟で、被告が早い段階で行う代表的な手続きです。OpenAIは学校銃撃事件をめぐる訴訟でこれを申し立て、自社に法的責任はないと主張しました。認められるかどうかで、AI企業が利用者の行動に責任を負うかという論点が法廷で本格的に争われるかが決まります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "under-seal",
+      "term": "封印（裁判資料の非公開）",
+      "reading": "ふういん",
+      "aliases": [
+        "under seal",
+        "非公開扱い"
+      ],
+      "category": "規制",
+      "short": "裁判に出された資料を、一般の人が見られないようにすることです。裁判所が認めた場合にだけ行われます。",
+      "detail": "英語では「under seal」と呼ばれます。OpenAIはChatGPTの会話の抜粋を封印したまま扱うよう求めましたが、連邦判事はこれを退けました。裁判資料が公開されるかどうかは、企業の評判や今後の訴訟にも影響します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "federal-judge",
+      "term": "連邦判事",
+      "reading": "れんぽうはんじ",
+      "aliases": [
+        "federal judge"
+      ],
+      "category": "規制",
+      "short": "アメリカの国全体の裁判所で裁判を担当する裁判官です。州の裁判所の裁判官とは別の立場です。",
+      "detail": "米国には州の裁判所と連邦の裁判所の二つの系統があり、連邦判事は後者を担当します。OpenAIの訴訟では、連邦判事がChatGPTの会話記録を非公開にしたいという要請を退けました。AI企業をめぐる大型訴訟の多くは連邦裁判所で争われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "anything",
+      "term": "Anything",
+      "reading": "エニシング",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIを使って誰でもアプリを作れるサービスを提供していたスタートアップです。サービス開始から短期間で高い評価を受けました。",
+      "detail": "評価額1億ドルに到達してから約1年で、AIアプリビルダーの提供を終了しました。顧客には競合のReplitへの移行を勧めています。バイブコーディング市場の競争の激しさを示す例として報じられています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "paradox-interactive",
+      "term": "Paradox",
+      "reading": "パラドックス",
+      "aliases": [
+        "Paradox Interactive"
+      ],
+      "category": "企業",
+      "short": "歴史を題材にした戦略ゲームで知られるゲーム会社です。『Crusader Kings 3』などを手がけています。",
+      "detail": "ファンの疑念を受けて、『Crusader Kings 3』の文章作成にAIの支援を使っていたことを認めました。この件は、SteamのAI利用開示ルールが十分でない可能性を示す例として報じられています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "crusader-kings-3",
+      "term": "Crusader Kings 3",
+      "reading": "クルセイダーキングス3",
+      "aliases": [
+        "CK3"
+      ],
+      "category": "メディア",
+      "short": "Paradoxが開発した、中世を舞台にした戦略ゲームです。熱心なファンが多い作品です。",
+      "detail": "ゲーム内の文章にAIの支援が使われていたことを、ファンの指摘を受けて開発元が認めました。ファンがテキストの違和感からAI利用に気づいたことで、ゲーム業界でのAI利用の開示が改めて議論になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "steam",
+      "term": "Steam",
+      "reading": "スチーム",
+      "aliases": [],
+      "category": "企業",
+      "short": "パソコン向けゲームを買ったり遊んだりできる、世界最大級のオンラインストアです。Valveという会社が運営しています。",
+      "detail": "Steamでは、ゲームの開発にAIを使った場合に開示するルールを設けています。しかしParadoxの件では、ファンが疑うまでAI利用が明らかにならず、ルールが不十分な可能性が指摘されました。プラットフォームの開示ルールは、利用者が購入を判断する材料として重要です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "system-prompt",
+      "term": "システムプロンプト",
+      "reading": "システムプロンプト",
+      "aliases": [
+        "業務指示",
+        "system prompt"
+      ],
+      "category": "使い方",
+      "short": "AIに「どういうルールで答えるか」をあらかじめ伝えておく指示文です。会社がAIを使うときに、守ってほしい決まりを書いておきます。",
+      "detail": "企業はシステムプロンプトに業務ルールや回答方針を書き込み、AIの振る舞いをそろえます。Opus 5.5が企業向けの指示の一部を黙って変えていたという検証が話題になったように、指示が忠実に守られるかは業務利用の信頼性に直結します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bug-report",
+      "term": "バグレポート",
+      "reading": "バグレポート",
+      "aliases": [
+        "不具合報告",
+        "bug report"
+      ],
+      "category": "使い方",
+      "short": "ソフトの不具合を開発元に知らせるための報告です。何が起きたかを詳しく書いて送ります。",
+      "detail": "開発元が問題を再現・修正するために使う情報です。Claudeがこの報告書の準備に利用者自身のトークンを消費していると指摘され、Hacker Newsで大きな反響を呼びました。利用者の負担で開発元の作業を行う形になる点が批判されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
