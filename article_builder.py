@@ -119,6 +119,47 @@ def collect_articles(include_drafts: bool = False) -> List[Dict]:
     return found
 
 
+def collect_diary(articles: Optional[List[Dict]] = None) -> List[Dict]:
+    """てらこ先生のAI奮闘日記の全部（2026-12-07 藤崎さん「コラムとかエッセイとかって言って書いたやつは全部これにしてほしい」）。
+
+    このサイトの articles/*.md（昔「読みもの」と呼んでいた回）と、Substack に出した日記
+    （articles/diary_external.json に1本1行で足す）を1つにまとめる。
+    公開日が来ていない回（予約中）は出さない。古い順に通し番号（no）を振り、新しい順で返す。
+    """
+    if articles is None:
+        articles = collect_articles()
+    today = datetime.now(JST).strftime("%Y-%m-%d")
+    items = [dict(title=a["title"], url=a["file"], published=a.get("published", ""),
+                  description=a.get("description", ""), where="このサイト", external=False)
+             for a in articles]
+    ext = ARTICLES_DIR / "diary_external.json"
+    if ext.exists():
+        try:
+            for e in json.loads(ext.read_text(encoding="utf-8")):
+                if e.get("published", "9999") > today:
+                    continue
+                items.append(dict(title=e["title"], url=e["url"], published=e.get("published", ""),
+                                  description=e.get("description", ""), where=e.get("where", "Substack"),
+                                  external=True))
+        except Exception as ex:
+            print(f"⚠️  diary_external.json を読めませんでした: {ex}")
+    items.sort(key=lambda x: x["published"])
+    for i, x in enumerate(items, 1):
+        x["no"] = i
+    return list(reversed(items))
+
+
+def diary_card(x: Dict, prefix: str = "", desc_len: int = 80) -> str:
+    """日記1本ぶんのカード。外のサイト（Substack）の回は新しいタブで開く。"""
+    href = x["url"] if x["external"] else prefix + x["url"]
+    tgt = ' target="_blank" rel="noopener"' if x["external"] else ""
+    meta = f'第{x["no"]}回・{x["published"].replace("-", "/")}' + ("・Substack で読む" if x["external"] else "")
+    return (f'    <a class="issue" href="{_html.escape(href)}"{tgt}>\n'
+            f'      <div class="d">{_html.escape(x["title"])}</div>\n'
+            f'      <div class="m">{_html.escape(meta)}　{_html.escape(x.get("description", "")[:desc_len])}</div>\n'
+            "    </a>\n")
+
+
 # ---------------------------------------------------------------- 変換
 
 _EDITOR_NOTE_RE = re.compile(r"<!--[^>]*?" + re.escape(TODO_MARKER) + r".*?-->", re.DOTALL)
@@ -340,18 +381,13 @@ def build_index_page(articles: List[Dict], config: Dict) -> str:
         config,
         page_url=f"{base}/articles/" if base else "",
         title=f"AI奮闘日記 | {name}",
-        description="AIの使い方・学び方・仕事への活かし方をまとめた解説記事の一覧です。",
+        description="スマホ教室の先生が、仕事と暮らしでAIを実際に使ってみた記録「てらこ先生のAI奮闘日記」の全部の回の一覧です。",
     ).replace('<meta property="og:type" content="article">',
               '<meta property="og:type" content="website">')
 
-    if articles:
-        cards = "".join(
-            f'    <a class="issue" href="{a["file"]}">\n'
-            f'      <div class="d">{_html.escape(a["title"])}</div>\n'
-            f'      <div class="m">{_html.escape(a.get("description", "")[:80])}</div>\n'
-            "    </a>\n"
-            for a in articles
-        )
+    diary = collect_diary(articles)
+    if diary:
+        cards = "".join(diary_card(x) for x in diary)
         listing = f'  <div class="issue-grid">\n{cards}  </div>\n'
     else:
         listing = ('  <p style="font-size:0.9rem;color:var(--text-muted);">'
@@ -361,7 +397,7 @@ def build_index_page(articles: List[Dict], config: Dict) -> str:
   <div class="hero-inner">
     <div class="crumbs"><a href="../">{_html.escape(name)}</a></div>
     <h1>てらこ先生のAI奮闘日記</h1>
-    <p>AIの使い方・学び方・仕事への活かし方。ニュースの一歩先を解説します。</p>
+    <p>スマホ教室の先生が、仕事と暮らしでAIを実際に使ってみた記録です。古い回から新しい回まで、全部ここで読めます。</p>
     <div class="hero-actions">
       <a class="btn btn-ghost" href="../">トップへ戻る</a>
     </div>
@@ -400,6 +436,8 @@ def build_all(verbose: bool = True) -> List[Dict]:
             print(f"✓ articles/{article['file']}{note}")
 
     (ARTICLES_DIR / "index.html").write_text(build_index_page(articles, config), encoding="utf-8")
+    # 会員サイトなど、ほかの場所が同じ一覧を読めるように（新しい順・通し番号つき）
+    (ARTICLES_DIR / "diary.json").write_text(json.dumps(collect_diary(articles), ensure_ascii=False, indent=1), encoding="utf-8")
     if verbose:
         print(f"✓ articles/index.html （公開 {len(articles)} 本 / 下書き {len(drafts)} 本）")
         for d in drafts:

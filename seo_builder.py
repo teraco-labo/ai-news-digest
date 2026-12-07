@@ -139,16 +139,13 @@ def build_home(issues: List[Dict], articles: List[Dict], config: Dict) -> str:
 
     # 読み物
     reads = ""
-    if articles:
-        cards = "".join(
-            f'    <a class="issue" href="articles/{a["file"]}">\n'
-            f'      <div class="d">{_html.escape(a["title"])}</div>\n'
-            f'      <div class="m">{_html.escape(a.get("description", "")[:70])}</div>\n'
-            "    </a>\n"
-            for a in articles[:4]
-        )
+    diary = article_builder.collect_diary(articles)
+    if diary:
+        cards = "".join(article_builder.diary_card(x, prefix="articles/", desc_len=60) for x in diary[:4])
         reads = ('  <div class="section-label">AI奮闘日記</div>\n'
-                 f'  <div class="issue-grid">\n{cards}  </div>\n')
+                 f'  <div class="issue-grid">\n{cards}  </div>\n'
+                 '  <p style="margin-top:1rem;font-size:0.85rem;"><a href="articles/" style="color:var(--accent);font-weight:600;">'
+                 f'AI奮闘日記を全部見る（{len(diary)}回）→</a></p>\n')
 
     # バックナンバー（直近8号）
     recent = ""
