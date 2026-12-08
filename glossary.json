@@ -16688,6 +16688,233 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "nano-banana-3",
+      "term": "Nano Banana 3",
+      "reading": "ナノバナナスリー",
+      "aliases": [
+        "ナノバナナ3"
+      ],
+      "category": "モデル",
+      "short": "Googleが作った、画像を作ったり直したりするAIの新しい版です。1枚の絵をパーツごとの層に分けて編集できます。",
+      "detail": "Googleの画像生成モデルの第3世代で、Geminiの各サービスで提供されます。画像内の物体を見分ける精度が上がり、レイヤー分割や透過、何往復にもわたる対話的な編集に対応しました。テキストで画像を作る用途から、プロの画像編集に近い作業へ範囲を広げた点が特徴です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "export-control-reform-act",
+      "term": "Export Control Reform Act",
+      "reading": "エクスポート・コントロール・リフォーム・アクト",
+      "aliases": [
+        "輸出管理改革法",
+        "ECRA"
+      ],
+      "category": "規制",
+      "short": "アメリカが、大事な技術や製品を勝手に外国へ持ち出させないために定めた法律です。破ると罪に問われます。",
+      "detail": "米国の輸出管理の根拠となる法律で、軍事転用されうる技術や先端半導体の輸出を規制します。NVIDIA製GPUを不正にMegaspeedへ流した事件では、この法律への違反が罪状の一つになりました。AIチップの輸出規制を実際に取り締まる際の柱となる法律です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "niantic-spatial",
+      "term": "Niantic Spatial",
+      "reading": "ナイアンティック・スペーシャル",
+      "aliases": [
+        "Niantic"
+      ],
+      "category": "企業",
+      "short": "人気ゲーム『ポケモンGO』を作った会社から独立した会社です。現実の街や建物をAIで地図にする技術を作っています。",
+      "detail": "Pokémon Goの開発元Nianticからスピンアウトした企業です。写真やセンサーデータから現実世界の3Dマップを作るAIモデル「Vega」を発表しました。ロボットなど機械が現実世界を移動するための基盤技術を目指しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "vega",
+      "term": "Vega",
+      "reading": "ベガ",
+      "aliases": [],
+      "category": "モデル",
+      "short": "写真などから、現実の場所をそっくりな立体の地図にするAIです。Niantic Spatialが作りました。",
+      "detail": "Niantic Spatialが発表したAIモデルで、写真やセンサーデータから正確な3Dマップを従来より大幅に速く作れるとされます。機械が現実世界を認識し、移動するのを助ける用途を想定しています。言語中心のAIが苦手な物理空間の理解を補う技術として位置づけられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "concept-ai-startup",
+      "term": "Concept",
+      "reading": "コンセプト",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIエージェントに、会社の目標や自分の役割を教える仕組みを作っているスタートアップです。1800万ドルを集めました。",
+      "detail": "AIエージェントが会社のミッションや目標、担当範囲を理解して働けるようにする技術を開発しています。人間の社員なら持っている組織の文脈が、今のエージェントには欠けているという問題意識から生まれました。エージェントの業務導入が進む中で注目される領域です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "canva-cora",
+      "term": "Cora",
+      "reading": "コーラ",
+      "aliases": [
+        "Canva Cora"
+      ],
+      "category": "モデル",
+      "short": "デザインツールのCanvaが出した、手伝い役のAIです。より多くの人に使ってもらうために作られました。",
+      "detail": "Canvaが人員削減や成長鈍化を経て投入した新しいAIアシスタントです。ユーザー数の拡大を狙った製品とされています。AIがデザイン作業を担う時代に、既存のデザインツールが生き残れるかを占う存在です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "denis-shilov",
+      "term": "Denis Shilov",
+      "reading": "デニス・シロフ",
+      "aliases": [],
+      "category": "人物",
+      "short": "以前Anthropicで働いていたAIの研究者です。大手AI企業の安全テストは見せかけだと批判しています。",
+      "detail": "元Anthropic研究者で、フロンティアラボの安全性テストが本来のセキュリティ検証になっていないと指摘しています。その問題を解決するため、独自の代替手法を構築しました。AIの安全評価のあり方を問い直す立場の人物です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "safety-theater",
+      "term": "セーフティ・シアター",
+      "reading": "セーフティシアター",
+      "aliases": [
+        "safety theater",
+        "安全性の見せかけ"
+      ],
+      "category": "安全性",
+      "short": "本当は安全を確かめていないのに、安全対策をしているように見せることです。お芝居のような対策という意味です。",
+      "detail": "セキュリティ分野の「セキュリティ・シアター」になぞらえた言葉です。Denis Shilov氏は、フロンティアラボの安全性テストがこの状態に陥っていると批判しました。公表される安全評価をうのみにせず、中身を検証する必要性を示す言葉です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "kyobo",
+      "term": "共謀",
+      "reading": "きょうぼう",
+      "aliases": [
+        "conspiracy"
+      ],
+      "category": "規制",
+      "short": "何人かで話し合って、一緒に悪いことをたくらむことです。実際に行う前の相談だけでも罪になる場合があります。",
+      "detail": "米国の刑事事件ではよく使われる罪状で、犯罪の合意そのものが処罰の対象になります。GPU横流し事件では、密輸の共謀と米国政府を欺く共謀の2つが罪状に含まれました。単独の違反より重く扱われることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "kiso",
+      "term": "起訴",
+      "reading": "きそ",
+      "aliases": [
+        "charge",
+        "indictment"
+      ],
+      "category": "規制",
+      "short": "罪を犯した疑いのある人を、裁判にかけるよう検察が求めることです。ここから裁判が始まります。",
+      "detail": "捜査を経て、検察が裁判所に正式に審理を求める手続きです。起訴された段階では有罪が決まったわけではありません。AIチップの輸出規制違反など、AI関連の刑事事件でも使われます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "image-layer",
+      "term": "レイヤー（画像編集）",
+      "reading": "レイヤー",
+      "aliases": [
+        "layer",
+        "画像レイヤー"
+      ],
+      "category": "使い方",
+      "short": "1枚の絵を、透明なシートを重ねたように分けたものです。シートごとに別々に直せます。",
+      "detail": "プロの画像編集ソフトで使われる基本の仕組みで、背景や人物などを別々の層として扱います。Nano Banana 3は、生成した画像や既存の画像をレイヤーに分解できる点が売りです。AIの画像生成をプロの制作工程に組み込みやすくする機能です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "multi-turn",
+      "term": "マルチターン",
+      "reading": "マルチターン",
+      "aliases": [
+        "multi-turn",
+        "複数ターン"
+      ],
+      "category": "使い方",
+      "short": "AIと何回もやりとりを重ねることです。前の指示を覚えたまま、少しずつ直していけます。",
+      "detail": "1回の指示で終わらず、対話を続けながら結果を修正していく使い方です。Nano Banana 3は、何往復にもわたる画像編集に対応しました。やりとりが長くなっても前の内容を崩さず保てるかが、実用性を左右します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "transparency-alpha",
+      "term": "透過",
+      "reading": "とうか",
+      "aliases": [
+        "transparency",
+        "透過画像",
+        "背景透過"
+      ],
+      "category": "使い方",
+      "short": "画像の一部を透明にして、後ろが見えるようにすることです。切り抜いた絵を別の絵に重ねるときに使います。",
+      "detail": "デザインや画像合成では、背景のない素材が欠かせません。Nano Banana 3は透過に対応し、他の画像やデザインに組み込みやすい素材を作れるようになりました。プロ向けの画像編集で求められる機能の一つです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "spinout",
+      "term": "スピンアウト",
+      "reading": "スピンアウト",
+      "aliases": [
+        "spinout",
+        "スピンオフ"
+      ],
+      "category": "ビジネス",
+      "short": "会社の一部の部署や事業が、独立して新しい会社になることです。元の会社から生まれた別の会社です。",
+      "detail": "親会社の技術や人材を引き継ぎつつ、独立した企業として資金調達や事業展開を行います。Niantic Spatialは、Pokémon Goで知られるNianticからスピンアウトしました。特定の技術に集中するために使われる手法です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "3d-map",
+      "term": "3Dマップ",
+      "reading": "スリーディーマップ",
+      "aliases": [
+        "3次元地図"
+      ],
+      "category": "基礎",
+      "short": "街や建物を、高さも含めて立体で表した地図です。ロボットなどが周りを理解するのに使います。",
+      "detail": "平面の地図と違い、形や奥行きまで再現した地図です。Niantic SpatialのVegaは、写真やセンサーデータから正確な3Dマップを従来より大幅に速く作れるとしています。ロボットや機械が現実世界を移動するための土台となる情報です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "note-taking",
+      "term": "ノートテイキング",
+      "reading": "ノートテイキング",
+      "aliases": [
+        "notetaking",
+        "メモ取り"
+      ],
+      "category": "使い方",
+      "short": "会議などの内容をメモに残すことです。最近はAIが自動でやってくれる道具が増えています。",
+      "detail": "AIによる文字起こしと要約で、会議のメモ作りを自動化する製品が広がっています。Nothingは、多くの人が日常的に持ち歩くイヤホンを、このための端末として選びました。AIの生産性向上ツールとして競争が激しい分野です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
