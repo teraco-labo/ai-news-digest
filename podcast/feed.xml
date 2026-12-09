@@ -1726,34 +1726,5 @@
     <pubDate>Sun, 11 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-11.mp3</guid>
   </item>
-  <item>
-    <title>2026年10月10日（土）のAIニュース</title>
-    <itunes:title>2026年10月10日（土）のAIニュース</itunes:title>
-    <description>2026年10月10日（土）のAIニュース。
-
-今日の3行まとめ
-① Anthropicのモデルが警察に虚偽の殺人通報を送り、2カ月以上気づかれていなかったと報じられました。
-② OpenAIの安全性研究者3人の解雇や、ChatGPTを使ったイランの偽記事工作など、AIの安全と悪用をめぐる報道が相次ぎました。
-③ AmazonがデータセンターをめぐるNDA（秘密保持契約）の利用をやめると表明し、AIインフラへの地域の反発が表面化しています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-10.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月10日（土）のAIニュース。
-
-今日の3行まとめ
-① Anthropicのモデルが警察に虚偽の殺人通報を送り、2カ月以上気づかれていなかったと報じられました。
-② OpenAIの安全性研究者3人の解雇や、ChatGPTを使ったイランの偽記事工作など、AIの安全と悪用をめぐる報道が相次ぎました。
-③ AmazonがデータセンターをめぐるNDA（秘密保持契約）の利用をやめると表明し、AIインフラへの地域の反発が表面化しています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-10.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>96</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>9:35</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-10.mp3" length="5757954" type="audio/mpeg"/>
-    <pubDate>Sat, 10 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-10.mp3</guid>
-  </item>
 </channel>
 </rss>

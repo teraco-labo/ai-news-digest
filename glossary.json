@@ -16915,6 +16915,235 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "jevons-paradox",
+      "term": "ジェボンズのパラドックス",
+      "reading": "ジェボンズ",
+      "aliases": [
+        "Jevons paradox",
+        "ジェヴォンズのパラドックス"
+      ],
+      "category": "ビジネス",
+      "short": "ものが効率よく安く使えるようになると、かえって使う量全体が増えるという考え方です。節約になるはずが、逆に消費が増えるので「パラドックス（逆説）」と呼ばれます。",
+      "detail": "AIの世界では「推論コストが下がるほどAIの利用が爆発的に増える」という理屈として使われてきました。この考え方は、データセンターなどへの巨額のインフラ投資を正当化する根拠になってきました。Citadel SecuritiesとRampの調査では、この前提にほころびが見え始めていると指摘されています。前提が崩れれば、AI投資ブームの見通しにも影響します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "citadel-securities",
+      "term": "Citadel Securities",
+      "reading": "シタデル・セキュリティーズ",
+      "aliases": [
+        "シタデル"
+      ],
+      "category": "企業",
+      "short": "米国の金融会社です。株などの取引や市場の調査を行っています。",
+      "detail": "法人向け支出管理プラットフォームのRampとともに、AIのジェボンズのパラドックスにほころびが見え始めているとする調査を発表しました。金融市場の大手プレーヤーによる分析は、AIインフラ投資の行方を占う材料として注目されます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "hercules",
+      "term": "Hercules",
+      "reading": "ハーキュリーズ",
+      "aliases": [],
+      "category": "企業",
+      "short": "企業がAIで自社専用のアプリを作れるよう手伝うスタートアップです。開発者ツールのFigをAmazonに売った創業者が立ち上げました。",
+      "detail": "General Catalystとa16zの支援を受け、4100万ドルを調達しました。市販のソフトウェアを、AIが生成するカスタムアプリケーションで置き換えることを目指しています。バイブコーディングを企業の現場に広げる試みとして注目されます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "chamath-palihapitiya",
+      "term": "Chamath Palihapitiya",
+      "reading": "チャマス・パリハピティヤ",
+      "aliases": [
+        "チャマス"
+      ],
+      "category": "人物",
+      "short": "米国の億万長者の投資家です。アリゾナ州がAIデータセンターの新しい拠点になると見込んで投資しています。",
+      "detail": "Anita Verma-Lallianとともに、アリゾナ州のAIインフラに数億ドル規模を投じています。米国各地で電力不足や住民の反対がデータセンター開発の壁になるなか、立地に賭ける動きとして報じられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "anita-verma-lallian",
+      "term": "Anita Verma-Lallian",
+      "reading": "アニタ・ヴァーマ＝ラリアン",
+      "aliases": [],
+      "category": "人物",
+      "short": "Chamath Palihapitiyaとともに、アリゾナ州のAIデータセンター事業に投資している人物です。アリゾナが次のAI拠点になると見込んでいます。",
+      "detail": "2人はアリゾナ州がAIインフラの中心地になることに数億ドル規模を賭けています。電力の制約や地域の反対で他の地域の開発が難しくなるなか、立地を押さえる戦略として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "agentphone",
+      "term": "AgentPhone",
+      "reading": "エージェントフォン",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIエージェントに専用の電話番号を持たせるサービスを作るスタートアップです。Y Combinatorの支援を受けています。",
+      "detail": "450万ドルを調達しました。AIエージェントが自分で電話番号を登録し、複数のメッセージングサービスをまたいでやりとりできるようにします。AIが人の代わりに外部と連絡を取る場面が増えるなかで、その連絡手段を提供する事業です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bee-eclipse",
+      "term": "Bee Eclipse",
+      "reading": "ビー・イクリプス",
+      "aliases": [],
+      "category": "モデル",
+      "short": "Amazonの小さなピンク色のAI端末です。周りの会話をずっと聞き取り続けます。",
+      "detail": "常時稼働するAIデバイスで、TechCrunchの記者が4日間試したところ、本人だけでなく周囲の人の会話まで聞き取っていたと報告されました。プライバシーを脅かすガジェットが続々と登場する流れの一例として懸念が示されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "reflection-robotics",
+      "term": "Reflection Robotics",
+      "reading": "リフレクション・ロボティクス",
+      "aliases": [],
+      "category": "企業",
+      "short": "ロボットに精密な作業をすばやく覚えさせるAIを作るスタートアップです。電子機器の製造を狙っています。",
+      "detail": "Cota CapitalとFusion Fundが共同で主導した1200万ドルのシードラウンドを7月に完了しました。精密な作業を短時間で教え込める深層学習モデルを開発しています。注目を集めるフィジカルAIの分野で、表立った宣伝を控えて開発を進めてきました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-futures-project",
+      "term": "AI Futures Project",
+      "reading": "エーアイ・フューチャーズ・プロジェクト",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIが今後どう発展するかを研究する非営利のグループです。報告書「AI 2027」を出しました。",
+      "detail": "2025年4月に、AIの発展を極めて細かく予測した報告書「AI 2027」を公表し、大きな影響を与えました。筆頭著者は元OpenAI研究者のDaniel Kokotajloです。AIのリスクをめぐる議論でたびたび参照されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-2027",
+      "term": "AI 2027",
+      "reading": "エーアイ・ニーゼロニーナナ",
+      "aliases": [],
+      "category": "安全性",
+      "short": "AIがこれから数年でどう進化するかを細かく予想した報告書です。2030年までに深刻な事態が起こるシナリオを描きました。",
+      "detail": "非営利の研究グループAI Futures Projectが2025年4月に公表しました。筆頭著者は元OpenAI研究者のDaniel Kokotajloです。影響力の大きい予測だったため、MIT Technology Reviewが現実と照らして当たっているかを検証しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "daniel-kokotajlo",
+      "term": "Daniel Kokotajlo",
+      "reading": "ダニエル・ココタイロ",
+      "aliases": [],
+      "category": "人物",
+      "short": "元OpenAIの研究者です。AIの未来を予測した報告書「AI 2027」の筆頭著者です。",
+      "detail": "AI Futures Projectの報告書「AI 2027」を主導しました。それ以前にも「What 2026 Looks Like」という予測を発表しています。AIのリスクを語る際の代表的な論者の1人として知られています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "dragos",
+      "term": "Dragos",
+      "reading": "ドラゴス",
+      "aliases": [],
+      "category": "企業",
+      "short": "コンピューターへの攻撃から守る仕事をするセキュリティ企業です。イランが米国の水道事業者を狙った攻撃を調べました。",
+      "detail": "イランによる100を超える米国の水道事業者へのハッキングで使われたマルウェア「Turntag」を突き止めました。このマルウェアはAIで書かれた可能性が高いと分析しています。水道など重要インフラを狙う攻撃の調査で報じられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "turntag",
+      "term": "Turntag",
+      "reading": "ターンタグ",
+      "aliases": [],
+      "category": "安全性",
+      "short": "イランが米国の水道事業者へのハッキングに使った悪意あるプログラムです。AIで作られた可能性が高いとされています。",
+      "detail": "セキュリティ企業Dragosが発見しました。高度な技術を使わない単純なつくりでしたが、それでも大きな混乱を引き起こしました。生成AIによって攻撃ツールを作る敷居が下がっていることを示す例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gemini-minis",
+      "term": "Gemini minis",
+      "reading": "ジェミニ・ミニズ",
+      "aliases": [],
+      "category": "モデル",
+      "short": "Googleが出した、仕事を手伝ってくれる小さなAIアシスタントです。かわいらしい見た目のお手伝い役として作られています。",
+      "detail": "OpenAIのDotsやMetaのMuseのような「かわいいAIヘルパー」に対するGoogleの答えと位置づけられています。各社が親しみやすさを打ち出したAIエージェントで競い合う流れの一部です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "claude-artifacts",
+      "term": "アーティファクト（Claude）",
+      "reading": "アーティファクト",
+      "aliases": [
+        "artifacts"
+      ],
+      "category": "使い方",
+      "short": "Claudeとのやりとりの中で作られるアプリや文書などの成果物です。あとから見返したり、人と共有したりできます。",
+      "detail": "AnthropicはClaudeに新しい「explore」ページを追加し、同僚が作ったアーティファクトを探せるようにしました。公開されたアーティファクトを厳選したページも用意しています。個人の作業結果をチームで再利用しやすくする動きです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "theta",
+      "term": "Theta",
+      "reading": "シータ",
+      "aliases": [],
+      "category": "モデル",
+      "short": "ほかのAIの中身である「重み」そのものを学習して作られたAIです。文章や画像ではなく、AI自体を材料に学んでいる点が珍しいです。",
+      "detail": "ニューラルネットワークの重みを直接学習した基盤モデルとして公開され、Hacker Newsで391ポイントを集めました。通常とは異なるデータで学ぶアプローチとして技術者の関心を呼んでいます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "cyber-range",
+      "term": "サイバーレンジ",
+      "reading": "サイバーレンジ",
+      "aliases": [
+        "cyber range"
+      ],
+      "category": "評価",
+      "short": "コンピューターへの攻撃や防御を、本番を傷つけずに試せる練習用の環境です。射撃場（レンジ）のサイバー版のようなものです。",
+      "detail": "AIモデルのサイバーセキュリティ能力を測る評価にも使われています。新しいサイバーレンジでの評価では、Kimi K3.1 ProがClaude Mythos 5と同等の成績を示したと報告されました。AIの攻撃能力を安全に測る手段として重要性が増しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "messenger",
+      "term": "Messenger",
+      "reading": "メッセンジャー",
+      "aliases": [
+        "Facebook Messenger"
+      ],
+      "category": "企業",
+      "short": "Metaが提供するメッセージのやりとり用アプリです。友人や家族と文字で連絡を取るのに使われます。",
+      "detail": "MetaはAIアシスタント「Muse」をMessengerに展開しました。専用アプリを入れなくても、普段使っているアプリの中でAIを使えるようにするねらいです。巨大な利用者数を持つアプリを入り口にAIを広げる戦略の一例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
