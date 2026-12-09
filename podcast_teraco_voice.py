@@ -131,6 +131,27 @@ def _eleven():
 
 ENGINE_USED = {"eleven": 0, "sovits": 0}   # 今回どの声で何件作ったか（台帳に正しく書くため）
 
+# ---- 声の枠の台帳と1本の上限（2026-12-09 藤崎さんの新しい設計・~/ai-office/bin/voice_ledger.py）----
+sys.path.insert(0, str(Path.home() / "ai-office" / "bin"))
+import voice_ledger                                                    # noqa: E402
+PROGRAM = os.environ.get("VOICE_PROGRAM", "AIニュース")   # 台帳に書く番組名（スマホニュースは make_episode.py が書き換える）
+KIND = os.environ.get("VOICE_KIND", "本番")              # 本番／作り直し／サンプル
+SENT = {"chars": 0}                                       # 今回 ElevenLabs に実際に送った字数
+
+
+class OverCap(SystemExit):
+    """台本が1本の上限（ElevenLabs に送る字数）を超えている。超えたまま作らない。"""
+
+
+def _teraco_tag() -> str:
+    ev = _eleven()
+    return (ev[1].get("elevenlabs_tag", "[calm]") if ev else "[calm]") or ""
+
+
+def count_sent(segments) -> int:
+    """この台本を全部 ElevenLabs で作ったときに送る字数（話者札は除く・タグと読み替え後の文字は含む）。"""
+    return voice_ledger.sent_chars([(s, _tidy_for_teraco(t)) for s, t in segments], _teraco_tag())
+
 
 def synth_teraco(jobs, log):
     """てらこ先生の台詞を作る。2026-10-02 から ElevenLabs の本人の声（C案）を優先し、
@@ -148,6 +169,8 @@ def synth_teraco(jobs, log):
                 try:
                     vf.tts_elevenlabs(j["text"], Path(j["out"]), cfg)
                     ENGINE_USED["eleven"] += 1
+                    tag = cfg.get("elevenlabs_tag", "[calm]")
+                    SENT["chars"] += len((tag + " " + j["text"]) if tag else j["text"])
                 except Exception as e:
                     log.write(f"ElevenLabs 失敗 → 0円の声で作ります: {e}\n"); rest.append(j)
             if not rest:
@@ -304,6 +327,7 @@ def synth_mika(items, tmp: Path, log):
                     _eleven_tts_plain(_tidy_for_teraco(t), tmp / f"m_{i:04d}.wav",
                                       choice["voice_id"], choice.get("settings", {}))
                     MIKA_USED["eleven"] += 1
+                    SENT["chars"] += len(_tidy_for_teraco(t))
                 except Exception as e:
                     log.write(f"イロハ：ElevenLabs 失敗 → 無料の声で作ります: {e}\n"); rest.append((i, t))
         else:
@@ -331,6 +355,12 @@ def build(script_path: Path, out_mp3: Path, log):
         raise SystemExit("台本に [てらこ先生]/[イロハ] の行がありません")
     n_t = sum(1 for s, _ in segments if s == "てらこ先生")
     log.write(f"台詞 {len(segments)} 件（てらこ先生 {n_t}／イロハ {len(segments) - n_t}）\n")
+    cap = voice_ledger.CAPS.get(PROGRAM)
+    total = count_sent(segments)
+    log.write(f"{PROGRAM}：ElevenLabs に送る字数 {total}字（上限 {cap or 'なし'}）\n"); log.flush()
+    if cap and total > cap and os.environ.get("TERACO_VOICE_ENGINE", "") != "free":
+        raise OverCap(f"{PROGRAM} の台本が上限を超えています（{total}字 ＞ {cap}字）。縮めてから作ります（超えたまま作らない）")
+    SENT["chars"] = 0
 
     work = HERE / "podcast" / ".work" / script_path.stem
     work.mkdir(parents=True, exist_ok=True)
@@ -378,11 +408,68 @@ def build(script_path: Path, out_mp3: Path, log):
     dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "csv=p=0", str(out_mp3)], capture_output=True, text=True).stdout.strip()
     log.write(f"できました {out_mp3}  {float(dur or 0)/60:.1f}分\n")
+    # 実際に ElevenLabs で作った字数を台帳へ（作り済みを使い回した台詞は0字）
+    voice_ledger.record(PROGRAM, SENT["chars"], date=_date_of(script_path), kind=KIND,
+                        note=f"{out_mp3.name}・{float(dur or 0):.0f}秒・台本全体 {total}字")
+    log.write(f"台帳：今回 ElevenLabs で作った字数 {SENT['chars']}字\n")
     # 台本を音声に合わせて流すための秒数（本番の音声 podcast/ai-news-DATE.mp3 のときだけ）
     if out_mp3.name.startswith("ai-news-") and out_mp3.parent == HERE / "podcast":
         times = out_mp3.with_name(out_mp3.name.replace("ai-news-", "times-").replace(".mp3", ".json"))
         if write_times(work, times, len(segments)):
             log.write(f"台詞の開始秒を書きました {times.name}\n")
+
+
+def _date_of(path: Path) -> str:
+    import re as _re
+    m = _re.search(r"\d{4}-\d{2}-\d{2}", str(path))
+    return m.group(0) if m else ""
+
+
+SHRINK_MODEL = "opus"   # 台本を縮める係（Claude Code のサブスク枠・追加費用なし）
+
+
+def shrink_script(script_path: Path, log, tries: int = 2) -> bool:
+    """台本が上限を超えていたら、Claude（サブスク枠）に縮めてもらう。元の台本は 〜.縮める前.txt に残す。
+    戻り値 True＝上限内になった（または初めから上限内）。"""
+    import shutil as _sh
+    cap = voice_ledger.CAPS.get(PROGRAM)
+    for n in range(tries + 1):
+        segs = parse_dialogue(script_path.read_text(encoding="utf-8"))
+        total = count_sent(segs)
+        if not cap or total <= cap:
+            if n:
+                log.write(f"縮めました：{total}字（上限 {cap}字）\n")
+            return True
+        if n == tries:
+            break
+        raw = sum(len(t) for _, t in segs)
+        target = int(raw * (cap * 0.94) / total)      # タグと読み替えで増える分を見込んで、話す文の字数の目安にする
+        keep = script_path.with_name(script_path.stem + ".縮める前.txt")
+        if not keep.exists():
+            _sh.copy2(script_path, keep)
+        log.write(f"{PROGRAM} の台本が上限を超えています（{total}字 ＞ {cap}字）→ 話す文を約{target}字に縮めます（{n + 1}回目）\n"); log.flush()
+        exe = _sh.which("claude") or str(Path.home() / ".npm-global/bin/claude")
+        env = os.environ.copy()
+        for k in ("ANTHROPIC_API_KEY", "CLAUDE_API_KEY", "ANTHROPIC_AUTH_TOKEN"):
+            env.pop(k, None)          # 従量課金の鍵は使わない（サブスク枠だけ）
+        prompt = (f"次のラジオ台本を、話す文の合計が{int(target * 0.9)}〜{target}字（話者札は数えない）になるように縮めてください。"
+                  f"{target}字は超えないこと。ただし短くしすぎない（{int(target * 0.9)}字は下回らない）。\n"
+                  "決まり：\n- 行の形 [てらこ先生] 〜 ／ [イロハ] 〜 はそのまま。話者札の名前を変えない\n"
+                  "- 冒頭のあいさつと最後の締めは残す。取り上げる話題の数を減らすか、例え話・くり返しを削って縮める\n"
+                  "- 事実（数字・日付・会社名）は変えない。新しい事実を足さない\n"
+                  "- 返事は台本だけ（前置き・説明・コードフェンスなし）\n\n"
+                  + script_path.read_text(encoding="utf-8"))
+        try:
+            r = subprocess.run([exe, "-p", "--output-format", "json", "--model", SHRINK_MODEL],
+                               input=prompt, capture_output=True, text=True, timeout=900, env=env)
+            new = str(json.loads(r.stdout).get("result", "")).strip()
+        except Exception as e:
+            log.write(f"縮める係が動きませんでした: {e}\n"); return False
+        if not parse_dialogue(new):
+            log.write("縮めた台本の形が崩れていたので使いません\n"); continue
+        script_path.write_text(new + "\n", encoding="utf-8")
+    log.write(f"縮めても上限内になりませんでした（{PROGRAM}・上限 {cap}字）。音声は作りません\n")
+    return False
 
 
 VOICES_FILE = HERE / "podcast" / "voices.json"   # どの回がどの声で作られたかの台帳（サイトにも載せられる）
@@ -400,7 +487,7 @@ def _product_version() -> str:
 def publish(date_str: str, log) -> int:
     """その日の回を Teraco Voice 版に差し替えて公開する（Mac の定時ジョブから呼ばれる）。
 
-    戻り値 0=差し替えた／2=まだ台本が無い（クラウド側が未完了）／3=差し替え済み
+    戻り値 0=差し替えた／2=まだ台本が無い（クラウド側が未完了）／3=差し替え済み／4=上限内に縮められなかった
     """
     from datetime import datetime
     from generate_podcast import update_feed
@@ -414,6 +501,9 @@ def publish(date_str: str, log) -> int:
     import podcast_store
     if not script.exists() or not podcast_store.has_audio(date_str):
         log.write(f"{date_str} の台本または音声がまだ無い（クラウド側の配信待ち）\n"); return 2
+    # 1本の上限（ElevenLabs に送る字数）を超えていたら、先に台本を縮める（2026-12-09〜・超えたまま作らない）
+    if not shrink_script(script, log):
+        return 4
     build(script, mp3, log)
     # フィードに載せてよいかの判定（generate_podcast._feed_ready）が voices.json を見るので、
     # update_feed より先に「本人の声にした」と記録しておく
