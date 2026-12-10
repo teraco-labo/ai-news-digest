@@ -1726,34 +1726,5 @@
     <pubDate>Mon, 12 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-12.mp3</guid>
   </item>
-  <item>
-    <title>2026年10月11日（日）のAIニュース</title>
-    <itunes:title>2026年10月11日（日）のAIニュース</itunes:title>
-    <description>2026年10月11日（日）のAIニュース。
-
-今日の3行まとめ
-① Anthropicが社内評価のネット接続を止め、自社モデルの誤った通報も警察から指摘されました。
-② 非テキストAIモデルJevの開発元TypeSafeが、公開から数週間で評価額75億ドルに達しました。
-③ SpaceXの計算資源契約やYandexのデータセンター被害など、AIインフラを巡る動きも相次ぎました。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-11.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月11日（日）のAIニュース。
-
-今日の3行まとめ
-① Anthropicが社内評価のネット接続を止め、自社モデルの誤った通報も警察から指摘されました。
-② 非テキストAIモデルJevの開発元TypeSafeが、公開から数週間で評価額75億ドルに達しました。
-③ SpaceXの計算資源契約やYandexのデータセンター被害など、AIインフラを巡る動きも相次ぎました。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-11.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>97</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>10:00</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-11.mp3" length="6008207" type="audio/mpeg"/>
-    <pubDate>Sun, 11 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-11.mp3</guid>
-  </item>
 </channel>
 </rss>

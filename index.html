@@ -356,11 +356,11 @@
 </div>
 
 <main>
-  <div class="today">2026年12月10日（木）のAIニュース　厳選 12 件</div>
+  <div class="today">2026年12月11日（金）のAIニュース　厳選 39 件</div>
 
 <div class="sx" id="listen">
   <div class="player" id="player">
-    <div class="p-head"><img src="podcast/cover.jpg" alt="" width="84" height="84"><div><div class="p-date">2026年12月10日（木）のAIニュース</div><div class="p-title">世界一わかりやすいAIニュース</div></div></div>
+    <div class="p-head"><img src="podcast/cover.jpg" alt="" width="84" height="84"><div><div class="p-date">2026年12月11日（金）のAIニュース</div><div class="p-title">世界一わかりやすいAIニュース</div></div></div>
     <div class="progress" id="progress" role="slider" aria-label="再生位置" tabindex="0"><div class="fill" id="fill"></div><div class="knob" id="knob"></div></div>
     <div class="time-row"><span id="cur">0:00</span><span id="dur">--:--</span></div>
     <div class="controls"><button type="button" class="ctl" data-skip="-30" aria-label="30秒もどる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><small>30</small></button><button type="button" class="ctl" data-skip="-10" aria-label="10秒もどる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><small>10</small></button><button class="ctl play" id="play" type="button" aria-label="音声で聴く"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><button type="button" class="ctl" data-skip="10" aria-label="10秒すすむ"><svg style="transform:scaleX(-1)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><small>10</small></button><button type="button" class="ctl" data-skip="30" aria-label="30秒すすむ"><svg style="transform:scaleX(-1)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><small>30</small></button></div>
@@ -370,7 +370,7 @@
     <a class="readbtn" href="#yomu" id="toread"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v2H4zm0 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4z"/></svg><span>文字で読む</span></a>
     <p class="kbd">キーボード：スペースで再生／停止、← → で10秒、J / L で30秒</p>
   </div>
-  <audio id="audio" src="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-10.mp3" preload="metadata"></audio>
+  <audio id="audio" src="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-11.mp3" preload="metadata"></audio>
   <div class="mini" id="mini" aria-hidden="true">
     <button type="button" class="m-play" id="mplay" aria-label="再生／一時停止"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
     <button type="button" class="m-back" data-skip="-10" aria-label="10秒もどる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span>10</span></button>
@@ -385,155 +385,390 @@
   </div>
 
 <span id="yomu"></span>
-  <div class="lead">
-    <div class="lead-label">今日の3行まとめ</div>
-    <ol>
-      <li>米国の水道事業者を狙ったイランの<span class="t" data-t="malware" tabindex="0" role="button" aria-label="マルウェアの説明を見る">マルウェア</span>が、AIで書かれた可能性を指摘されています。</li>
-      <li>AI<span class="t" data-t="investment-capital" tabindex="0" role="button" aria-label="投資の説明を見る">投資</span>を支えてきた<span class="t" data-t="jevons-paradox" tabindex="0" role="button" aria-label="ジェボンズのパラドックスの説明を見る">ジェボンズのパラドックス</span>に陰りが見えるとの調査が出ました。</li>
-      <li>Googleの「<span class="t" data-t="gemini-minis" tabindex="0" role="button" aria-label="Gemini minisの説明を見る">Gemini minis</span>」と<span class="t" data-t="meta-ai" tabindex="0" role="button" aria-label="Metaの説明を見る">Meta</span>の「<span class="t" data-t="muse" tabindex="0" role="button" aria-label="Museの説明を見る">Muse</span>」が、身近な場所でAIアシスタントを広げています。</li>
-    </ol>
-  </div>
 
   <div class="tier">注目のニュース</div>
   <div class="digest">
-    <article class="card business top">
+    <article class="card model top">
       <div class="card-top">
-        <span class="card-label business">ビジネス</span>
+        <span class="card-label model">モデル</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
       </div>
-      <div class="card-title-ja">AI投資を支えた「ジェボンズのパラドックス」に陰りか</div>
-      <div class="card-source">TechCrunch AI</div>
-      <div class="card-body"><span class="t" data-t="citadel-securities" tabindex="0" role="button" aria-label="Citadel Securitiesの説明を見る">Citadel Securities</span>と法人向け支出管理プラットフォームの<span class="t" data-t="ramp" tabindex="0" role="button" aria-label="Rampの説明を見る">Ramp</span>による新たな調査で、AIのジェボンズのパラドックスにほころびが見え始めていることが示されました。ジェボンズのパラドックスとは、技術が効率化して安くなるほど、かえって全体の利用量が増えるという考え方です。AIでは「<span class="t" data-t="inference-cost" tabindex="0" role="button" aria-label="推論コストの説明を見る">推論コスト</span>が下がるほど需要が膨らむ」という理屈として、<span class="t" data-t="datacenter" tabindex="0" role="button" aria-label="データセンターの説明を見る">データセンター</span>などへの巨額の<span class="t" data-t="infrastructure" tabindex="0" role="button" aria-label="インフラの説明を見る">インフラ</span>投資を正当化する根拠になってきました。この前提が揺らげば、AIインフラへの投資ブームの持続性そのものが問われることになります。</div>
-    </article>
-    <article class="card policy top">
-      <div class="card-top">
-        <span class="card-label policy">ポリシー</span>
-        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
-      </div>
-      <div class="card-title-ja">イランの米水道ハッキング、使われたマルウェアはAI製か</div>
-      <div class="card-source">Wired AI</div>
-      <div class="card-body">セキュリティ企業<span class="t" data-t="dragos" tabindex="0" role="button" aria-label="Dragosの説明を見る">Dragos</span>が、イランによる米国の水道事業者へのハッキングで使われたマルウェア「<span class="t" data-t="turntag" tabindex="0" role="button" aria-label="Turntagの説明を見る">Turntag</span>」を突き止めました。攻撃は100を超える水道事業者を標的にしたもので、Turntag自体は高度な技術を使わない単純なつくりでしたが、それでも大きな混乱を引き起こしました。Dragosは、このマルウェアがAIを使って書かれた可能性が高いとみています。<span class="t" data-t="generative-ai" tabindex="0" role="button" aria-label="生成AIの説明を見る">生成AI</span>によって攻撃用コードを作る敷居が下がり、技術力の高くない攻撃者でも重要インフラに実害を与えうることを示す事例です。</div>
-    </article>
-    <article class="card policy top">
-      <div class="card-top">
-        <span class="card-label policy">ポリシー</span>
-        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
-      </div>
-      <div class="card-title-ja"><span class="t" data-t="anthropic" tabindex="0" role="button" aria-label="Anthropicの説明を見る">Anthropic</span>、<span class="t" data-t="claude" tabindex="0" role="button" aria-label="Claudeの説明を見る">Claude</span>のセキュリティ突破への<span class="t" data-t="exploit" tabindex="0" role="button" aria-label="悪用の説明を見る">悪用</span>を阻止へ</div>
+      <div class="card-title-ja"><span class="t" data-t="gemini" tabindex="0" role="button" aria-label="ジェミニの説明を見る">ジェミニ</span>転写 1</div>
       <div class="card-source">Hacker News</div>
-      <div class="card-body">Anthropicが、Claudeがセキュリティシステムの突破に使われるのを防ぐ取り組みを進めていると報じられ、<span class="t" data-t="hacker-news" tabindex="0" role="button" aria-label="Hacker Newsの説明を見る">Hacker News</span>で162ポイントを集めました。AIモデルのコーディング能力やサイバー攻撃に関わる能力が高まるなかで、防御側の研究と攻撃への悪用をどう線引きするかは、各AI企業にとって喫緊の課題になっています。同じ日には、イランが水道事業者への攻撃にAI製とみられるマルウェアを使ったとする報道も出ており、AIのサイバー悪用への警戒感が一段と強まっています。</div>
+      <div class="card-body"><span class="t" data-t="hacker-news" tabindex="0" role="button" aria-label="Hacker Newsの説明を見る">Hacker News</span>で271ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research top">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
+      </div>
+      <div class="card-title-ja">フロンティア AI に対する連邦政府の監視を規定する法案 [pdf]</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで417ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research top">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
+      </div>
+      <div class="card-title-ja">オークランドが教室に空気清浄機を設置した後、子供たちの学校欠席が減りました</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで720ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research top">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div></div>
+      </div>
+      <div class="card-title-ja">AIはどれくらいの水と電気を使うのでしょうか？</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで258ポイント獲得。コミュニティで注目を集めている話題。</div>
     </article>
   </div>
 
   <div class="tier">ジャンル別のニュース（タップで開く）</div>
   <details class="genre model">
-    <summary><span class="genre-dot"></span>モデル<span class="cnt">1件</span></summary>
+    <summary><span class="genre-dot"></span>モデル<span class="cnt">7件</span></summary>
     <div class="genre-body">
     <article class="card model">
       <div class="card-top">
         <span class="card-label model">モデル</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja"><span class="t" data-t="kimi-k3-1" tabindex="0" role="button" aria-label="Kimi K3.1 Proの説明を見る">Kimi K3.1 Pro</span>、サイバー演習で<span class="t" data-t="mythos" tabindex="0" role="button" aria-label="Claude Mythosの説明を見る">Claude Mythos</span> 5に並ぶ成績</div>
+      <div class="card-title-ja">Chrome の Gemini は、保存された AI スキルを自動的に適用できるようになりました</div>
+      <div class="card-source">TechCrunch AI</div>
+      <div class="card-body">Chrome で自動的にスキルを適用したり、Gemini とチャットしてスキルを作成したり、指示と一緒に参照ファイルを追加したりできるようになりました。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">ダウンロード: AI 終末予測とガソリン スタンドの廃止</div>
+      <div class="card-source">MIT Tech Review</div>
+      <div class="card-body">これは、テクノロジーの世界で何が起こっているかを毎日提供する平日のニュースレター、<span class="t" data-t="mit-tech-review" tabindex="0" role="button" aria-label="The Downloadの説明を見る">The Download</span> の今日版です。 2030 年までに AI の破滅を予測する画期的なレポート。軌道に乗っているかどうかを確認しました。2025 年 4 月、<span class="t" data-t="ai-futures-project" tabindex="0" role="button" aria-label="AI Futures Projectの説明を見る">AI Futures Project</span> は、次のことを予測しようとした影響力のあるレポート「<span class="t" data-t="ai-2027" tabindex="0" role="button" aria-label="AI 2027の説明を見る">AI 2027</span>」を発表しました。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja"><span class="t" data-t="nvidia" tabindex="0" role="button" aria-label="Nvidiaの説明を見る">Nvidia</span> スキャンダルはチップメーカーのビジネス モデルを再構築中</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body"><span class="t" data-t="jensen-huang" tabindex="0" role="button" aria-label="ジェンスン・フアンの説明を見る">ジェンスン・フアン</span>氏は米国議員に対し、エヌビディアは特定の顧客に対する高度なAIシステムの完全販売を中止し、顧客の事業運営に対して前例のない監視を与えると語った。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">Amazon は 2027 年にモバイル AI ガジェットをリリースする予定です。顧客は「それを望んでいます」とパナイ氏は言います。</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body"><span class="t" data-t="panos-panay" tabindex="0" role="button" aria-label="Panos Panayの説明を見る">Panos Panay</span> は、スマート グラスとさまざまなフォーム ファクターを示唆しています。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">Gemini Notebook のアップグレードで<span class="t" data-t="hallucination" tabindex="0" role="button" aria-label="幻覚の説明を見る">幻覚</span>が 93% 減少すると約束</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">Google のモデル アップグレードにより、Gemini Notebook ではより速く、より良い答えが得られることが約束されています。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">下院の2つの法案は、KYCチェックと体重解放の禁止を伴う無差別体重AIをターゲットにしている</div>
       <div class="card-source">Hacker News</div>
-      <div class="card-body">新しい<span class="t" data-t="cyber-range" tabindex="0" role="button" aria-label="サイバーレンジの説明を見る">サイバーレンジ</span>（攻撃・防御の演習環境）での評価で、<span class="t" data-t="moonshot-ai" tabindex="0" role="button" aria-label="Moonshot AIの説明を見る">Moonshot AI</span>のKimi K3.1 Proが、AnthropicのClaude Mythos 5と同等の成績を示したと報告され、Hacker Newsで96ポイントを集めました。<span class="t" data-t="cybersecurity" tabindex="0" role="button" aria-label="サイバーセキュリティの説明を見る">サイバーセキュリティ</span>分野の能力で、中国発のモデルが米国のトップモデルに肩を並べたことを示す結果です。こうした能力はセキュリティの防御に役立つ一方で、悪用への懸念とも隣り合わせであり、各社の安全対策のあり方にも影響しそうです。</div>
+      <div class="card-body">Hacker Newsで129ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card model">
+      <div class="card-top">
+        <span class="card-label model">モデル</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja"><span class="t" data-t="anthropic" tabindex="0" role="button" aria-label="Anthropicの説明を見る">Anthropic</span> が<span class="t" data-t="claude" tabindex="0" role="button" aria-label="クロードの説明を見る">クロード</span> アーティファクト アプリ ストア Explore を発表</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで156ポイント獲得。コミュニティで注目を集めている話題。</div>
     </article>
     </div>
   </details>
   <details class="genre research">
-    <summary><span class="genre-dot"></span>研究<span class="cnt">2件</span></summary>
+    <summary><span class="genre-dot"></span>研究<span class="cnt">11件</span></summary>
     <div class="genre-body">
     <article class="card research">
       <div class="card-top">
         <span class="card-label research">研究</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">「<span class="t" data-t="ai-2027" tabindex="0" role="button" aria-label="AI 2027の説明を見る">AI 2027</span>」の予測は当たっているのか、MITTRが検証</div>
+      <div class="card-title-ja"><span class="t" data-t="ev" tabindex="0" role="button" aria-label="EVの説明を見る">EV</span>への移行が近づいています。ガソリンスタンドはどうなるのでしょうか？</div>
       <div class="card-source">MIT Tech Review</div>
-      <div class="card-body">2025年4月に非営利の研究グループ<span class="t" data-t="ai-futures-project" tabindex="0" role="button" aria-label="AI Futures Projectの説明を見る">AI Futures Project</span>が公表した影響力のある報告書「AI 2027」が、現実と照らしてどこまで当たっているかを、<span class="t" data-t="mit-tech-review" tabindex="0" role="button" aria-label="MIT Technology Reviewの説明を見る">MIT Technology Review</span>が検証しました。この報告書は、AIが今後数か月・数年でどう発展するかを極めて細かく予測し、2030年までの破局的なシナリオを描いたものです。筆頭著者の<span class="t" data-t="daniel-kokotajlo" tabindex="0" role="button" aria-label="Daniel Kokotajloの説明を見る">Daniel Kokotajlo</span>は元<span class="t" data-t="openai" tabindex="0" role="button" aria-label="OpenAIの説明を見る">OpenAI</span>の研究者で、以前にも「What 2026 Looks Like」という予測を発表しています。AIのリスク論の根拠としてたびたび引用されてきた予測の答え合わせとして注目されます。</div>
+      <div class="card-body">ほとんどのドライバーがEVに乗り換え、街中をガソリンで走るはぐれ者がほんの少数だけになった未来を想像してみてください。これらの抵抗勢力は依然として燃料を補給する必要があるが、現在営業しているすべてのガソリンスタンドが必要になるわけではない。研究者たちが新しい研究で発見したように、私たちはおそらく…</div>
     </article>
     <article class="card research">
       <div class="card-top">
         <span class="card-label research">研究</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">ニューラルネットの重みそのものを学習した<span class="t" data-t="foundation-model" tabindex="0" role="button" aria-label="基盤モデルの説明を見る">基盤モデル</span>「<span class="t" data-t="theta" tabindex="0" role="button" aria-label="Thetaの説明を見る">Theta</span>」</div>
+      <div class="card-title-ja">ラウンドテーブル: 何が機能し、何が変化し、2027 年の次は何になるのか</div>
+      <div class="card-source">MIT Tech Review</div>
+      <div class="card-body">セッションを聴くか、以下をご覧ください 2026 年が終わりに近づくにつれ、AI と気候技術全体で展開された最大のストーリーは何でしょうか?そして2027年には何が起こるのでしょうか？ <span class="t" data-t="mit" tabindex="0" role="button" aria-label="MITの説明を見る">MIT</span> テクノロジー レビューのエグゼクティブ エディターであるナイル ファースが、シニア気候レポーターのケイシー クラウンハートと AI レポーターのグレース ハキンスと対談し、その内容を分析します。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">ダンクとエッグが戻ってきたが、七王国の騎士 S2 ティーザーでは少し退屈</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">卵: 「遠征に行きましょう。城を包囲し、反逆者の領主を鎮圧しましょう!」</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja"><span class="t" data-t="microsoft" tabindex="0" role="button" aria-label="Microsoftの説明を見る">Microsoft</span>、Windows Searchに関する長年の苦情についに対応</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">Windows 11 のタスクバー検索は、WebView2 シェルとプレビュー ペインを容赦なく廃止しました。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">ウイルスが猛威を振るう中、米国の乳児には麻疹ワクチンの追加接種が必要になる可能性があると小児科医が語る</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">特定の状況では、生後 6 ～ 11 か月の乳児には「用量ゼロ」が推奨されます。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">サビーネ・ホッセンフェルダーのように、私はAIが私たちを殺すと言うためにお金を提供されました</div>
       <div class="card-source">Hacker News</div>
-      <div class="card-body"><span class="t" data-t="neural-network" tabindex="0" role="button" aria-label="ニューラルネットワークの説明を見る">ニューラルネットワーク</span>の重みを直接<span class="t" data-t="training-data" tabindex="0" role="button" aria-label="学習データの説明を見る">学習データ</span>にした基盤モデル「Theta」が公開され、Hacker Newsで391ポイントを集めました。通常のモデルが文章や画像から学ぶのに対し、Thetaは他のモデルの重みを対象にするという点で異色のアプローチです。モデルの中身そのものを読み解いたり扱ったりする研究につながる可能性があり、技術者コミュニティで強い関心を呼んでいます。</div>
+      <div class="card-body">Hacker Newsで97ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">49万人がAIに求めていることをAnthropicに語った</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで84ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">対象となるコーディング <span class="t" data-t="ai-agent" tabindex="0" role="button" aria-label="エージェントの説明を見る">エージェント</span>の <span class="t" data-t="google-ai-ultra" tabindex="0" role="button" aria-label="Google AI Ultraの説明を見る">Google AI Ultra</span> プラン</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで94ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">最後の退屈なスライド</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで87ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">x86-64 レベルがハードウェアと一致しません</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで94ポイント獲得。コミュニティで注目を集めている話題。</div>
+    </article>
+    <article class="card research">
+      <div class="card-top">
+        <span class="card-label research">研究</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">ロサンゼルスの目立たないところに隠された油井</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで112ポイント獲得。コミュニティで注目を集めている話題。</div>
     </article>
     </div>
   </details>
   <details class="genre business">
-    <summary><span class="genre-dot"></span>ビジネス<span class="cnt">2件</span></summary>
+    <summary><span class="genre-dot"></span>ビジネス<span class="cnt">11件</span></summary>
     <div class="genre-body">
     <article class="card business">
       <div class="card-top">
         <span class="card-label business">ビジネス</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">Figを売却した創業者、<span class="t" data-t="agentic-coding" tabindex="0" role="button" aria-label="バイブコーディングの説明を見る">バイブコーディング</span>企業で4100万ドル調達</div>
+      <div class="card-title-ja"><span class="t" data-t="instinct" tabindex="0" role="button" aria-label="Instinctの説明を見る">Instinct</span> は、RCS サポートにより AI エージェントを Google メッセージに導入します</div>
       <div class="card-source">TechCrunch AI</div>
-      <div class="card-body">開発者ツールのFigをAmazonに売却した創業者が、新会社<span class="t" data-t="hercules" tabindex="0" role="button" aria-label="Herculesの説明を見る">Hercules</span>で4100万ドルを調達しました。出資者には<span class="t" data-t="general-catalyst" tabindex="0" role="button" aria-label="General Catalystの説明を見る">General Catalyst</span>と<span class="t" data-t="a16z" tabindex="0" role="button" aria-label="a16zの説明を見る">a16z</span>が名を連ねています。Herculesは、企業が市販のソフトウェアを使う代わりに、AIで生成した自社専用のアプリケーションに置き換えられるよう支援することを目指しています。個人の趣味的な用途から広がったバイブコーディングを、企業の業務システムにまで持ち込もうとする試みで、既存のSaaS市場にとっては脅威になりえます。</div>
+      <div class="card-body">AI アシスタントは、Google とのパートナーシップを通じてその範囲を拡大しており、ユーザーは新しいアプリをダウンロードする必要がなく、RCS 経由で AI アシスタントと対話できるようになります。</div>
     </article>
     <article class="card business">
       <div class="card-top">
         <span class="card-label business">ビジネス</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">投資家<span class="t" data-t="chamath-palihapitiya" tabindex="0" role="button" aria-label="チャマスの説明を見る">チャマス</span>氏ら、アリゾナをAIデータセンター拠点に賭ける</div>
+      <div class="card-title-ja">Sunflower の AI メール アプリは、受信トレイを穏やかな場所にするように設計されています</div>
       <div class="card-source">TechCrunch AI</div>
-      <div class="card-body">億万長者の投資家Chamath Palihapitiyaと<span class="t" data-t="anita-verma-lallian" tabindex="0" role="button" aria-label="Anita Verma-Lallianの説明を見る">Anita Verma-Lallian</span>が、アリゾナ州が次のAIインフラの中心地になると見込み、数億ドル規模を投じています。米国各地では、電力の制約や地域住民の反対によってデータセンター開発が脅かされています。そうしたなかで立地の確保は投資の成否を分ける要素になっており、電力と土地を押さえられる地域をめぐる競争が激しくなっています。</div>
+      <div class="card-body">Sunflower は<span class="t" data-t="seed-round" tabindex="0" role="button" aria-label="シードの説明を見る">シード</span>資金として 420 万ドルを調達し、AI を使用して受信トレイをパーソナライズし、混乱を軽減し、自分の声でメールに応答できるようにします。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja"><span class="t" data-t="palantir" tabindex="0" role="button" aria-label="Palantirの説明を見る">Palantir</span>の卒業生はAIコーディングツールが見逃しているものに賭けて13億5000万ドルの<span class="t" data-t="valuation" tabindex="0" role="button" aria-label="評価額の説明を見る">評価額</span>に達した</div>
+      <div class="card-source">TechCrunch AI</div>
+      <div class="card-body"><span class="t" data-t="investment-capital" tabindex="0" role="button" aria-label="投資の説明を見る">投資</span>家が企業向けのAI主導のソフトウェア最新化に倍増する中、コンダクトの評価額は半年足らずで4.5倍に跳ね上がった。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">カール・ペイ氏は、AI<span class="t" data-t="wearable" tabindex="0" role="button" aria-label="ウェアラブルの説明を見る">ウェアラブル</span>分野では挑戦者以上になるつもりはないと語る</div>
+      <div class="card-source">TechCrunch AI</div>
+      <div class="card-body">ペイ氏は、<span class="t" data-t="nothing" tabindex="0" role="button" aria-label="Nothingの説明を見る">Nothing</span> はまだ AI ネイティブの企業ではないため、より迅速に移行することを望んでいると述べました。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">Xの元プロダクトチーフがFoilという信頼<span class="t" data-t="infrastructure" tabindex="0" role="button" aria-label="インフラの説明を見る">インフラ</span>のスタートアップを立ち上げる</div>
+      <div class="card-source">TechCrunch AI</div>
+      <div class="card-body">エージェントがデジタル ライフの流れにますます統合される中、新しいスタートアップは、企業が良い<span class="t" data-t="bot" tabindex="0" role="button" aria-label="ボットの説明を見る">ボット</span>と悪いボットを見分けるのを支援しようとしています。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">AI<span class="t" data-t="drug-discovery" tabindex="0" role="button" aria-label="創薬の説明を見る">創薬</span>スタートアップValkai、Sequoia、<span class="t" data-t="index-ventures" tabindex="0" role="button" aria-label="Indexの説明を見る">Index</span>、<span class="t" data-t="a16z" tabindex="0" role="button" aria-label="a16zの説明を見る">a16z</span>からの小切手を経て評価額15億ドルに到達</div>
+      <div class="card-source">TechCrunch AI</div>
+      <div class="card-body">29歳のヴィグネシュ・ラジェンドラン氏が経営する新興企業ヴァルカイは水曜日、設立約2年目の同社の価値を15億ドルとする<span class="t" data-t="series-b" tabindex="0" role="button" aria-label="シリーズBの説明を見る">シリーズB</span>ラウンドの<span class="t" data-t="funding-round" tabindex="0" role="button" aria-label="資金調達の説明を見る">資金調達</span>を発表した。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">AI スタートアップ企業がクリエイティブ アプリの「<span class="t" data-t="harness" tabindex="0" role="button" aria-label="ハーネスの説明を見る">ハーネス</span>」の構築に競い合っています</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body">Flora の新しい AI エージェントである Ivy は、<span class="t" data-t="chatbot" tabindex="0" role="button" aria-label="チャットボットの説明を見る">チャットボット</span>の<span class="t" data-t="prompt" tabindex="0" role="button" aria-label="プロンプトの説明を見る">プロンプト</span> ボックスを捨てて、<span class="t" data-t="photoshop" tabindex="0" role="button" aria-label="Photoshopの説明を見る">Photoshop</span> と <span class="t" data-t="figma" tabindex="0" role="button" aria-label="Figmaの説明を見る">Figma</span> に接続できるデジタル ホワイトボードを使用しました。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">Nvidia、ジェンセン・ファンスキャンダルによる財務的破綻の可能性について投資家に警告</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body">同社は遅れた<span class="t" data-t="earnings-report" tabindex="0" role="button" aria-label="決算の説明を見る">決算</span>報告の中で、政府の捜査と、フアン氏をCEOに復帰させる際のホワイトハウスの役割に関する新たな詳細を明らかにした。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja"><span class="t" data-t="openai" tabindex="0" role="button" aria-label="OpenAIの説明を見る">OpenAI</span> の「パワーユーザー」が水とエネルギーの使用量を増加させている</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body">新しいレポートでは、個々のクエリのリソースコストが明らかになりましたが、同社は全体的な水やエネルギーの使用量をまだ明らかにしていません。</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">エリック・シュミット氏、<span class="t" data-t="bankruptcy" tabindex="0" role="button" aria-label="破産の説明を見る">破産</span>寸前だったロケット会社を買収 - 現在、70億ドルの受注残を抱えている</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">「打ち上げ能力は依然として世界の宇宙経済を解放するための最大の制約です。」</div>
+    </article>
+    <article class="card business">
+      <div class="card-top">
+        <span class="card-label business">ビジネス</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">誇大広告のほとんどが AI に関するものであるため、<span class="t" data-t="y-combinator" tabindex="0" role="button" aria-label="YCの説明を見る">YC</span> は AI 以外のスタートアップをまだ受け入れていますか?</div>
+      <div class="card-source">Hacker News</div>
+      <div class="card-body">Hacker Newsで118ポイント獲得。コミュニティで注目を集めている話題。</div>
     </article>
     </div>
   </details>
   <details class="genre policy">
-    <summary><span class="genre-dot"></span>ポリシー<span class="cnt">1件</span></summary>
+    <summary><span class="genre-dot"></span>ポリシー<span class="cnt">4件</span></summary>
     <div class="genre-body">
     <article class="card policy">
       <div class="card-top">
         <span class="card-label policy">ポリシー</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">AmazonのAI端末「<span class="t" data-t="bee-eclipse" tabindex="0" role="button" aria-label="Bee Eclipseの説明を見る">Bee Eclipse</span>」、周囲の会話も4日間聞き続けた</div>
+      <div class="card-title-ja">Nvidiaは自社のビジネスの問題について新たな警告を多数発したところだ</div>
       <div class="card-source">TechCrunch AI</div>
-      <div class="card-body"><span class="t" data-t="techcrunch" tabindex="0" role="button" aria-label="TechCrunchの説明を見る">TechCrunch</span>の記者が、Amazonの常時稼働型AIデバイス「Bee Eclipse」を4日間使い、自分だけでなく周囲の人の会話までも聞き取られる実態を報告しました。小さなピンク色のこの端末は、会話を常に拾い続ける設計です。記者は、プライバシーを脅かすガジェットが次々に登場する、懸念すべき流れの延長線上にあると指摘しています。身に着けたAIが本人以外の会話まで記録してしまう問題は、同意をどう取るかという点で今後の論点になりそうです。</div>
+      <div class="card-body">Nvidia の公式 <span class="t" data-t="quarterly-report" tabindex="0" role="button" aria-label="10-Qの説明を見る">10-Q</span> は、輸出コンプライアンスから中国販売、<span class="t" data-t="neocloud" tabindex="0" role="button" aria-label="ネオクラウドの説明を見る">ネオクラウド</span>の問題に至るまで、同社のビジネス上の問題についての警告と告白で溢れていました。</div>
+    </article>
+    <article class="card policy">
+      <div class="card-top">
+        <span class="card-label policy">ポリシー</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">「ニューラレーゼ」を理解できるのはAIだけ、人間にとっては問題</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body">AI モデルが賢くなるにつれて、秘密の機械専用言語のリスクは高まるばかりです。</div>
+    </article>
+    <article class="card policy">
+      <div class="card-top">
+        <span class="card-label policy">ポリシー</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">AI スタートアップが中国の製造業支配を打破すべくロボットを活用</div>
+      <div class="card-source">Wired AI</div>
+      <div class="card-body">Black Forest Labs は、画像を生成する AI モデルの構築で名を馳せました。その技術を利用してロボットに動力を与え、ヨーロッパをかつての産業の栄光に戻すことができると同社は賭けている。</div>
+    </article>
+    <article class="card policy">
+      <div class="card-top">
+        <span class="card-label policy">ポリシー</span>
+        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
+      </div>
+      <div class="card-title-ja">ポリマーケットがユタ州を告訴、ギャンブル禁止は合衆国憲法修正第1条の言論権を侵害していると主張</div>
+      <div class="card-source">Ars Technica</div>
+      <div class="card-body">ポリマーケットはユタ州で取引停止を強制された後、言論違反を主張。</div>
     </article>
     </div>
   </details>
   <details class="genre tools">
-    <summary><span class="genre-dot"></span>ツール<span class="cnt">3件</span></summary>
+    <summary><span class="genre-dot"></span>ツール<span class="cnt">2件</span></summary>
     <div class="genre-body">
     <article class="card tools">
       <div class="card-top">
         <span class="card-label tools">ツール</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">Google、仕事を手伝う小さなAI助手「Gemini minis」を公開</div>
+      <div class="card-title-ja"><span class="t" data-t="muse" tabindex="0" role="button" aria-label="Museの説明を見る">Muse</span> が Adob​​e、HubSpot、その他のビジネス プラットフォームと統合されるようになりました</div>
       <div class="card-source">TechCrunch AI</div>
-      <div class="card-body">Googleが、仕事を手伝う小型のAIアシスタント群「Gemini minis」を公開しました。TechCrunchは、OpenAIの<span class="t" data-t="dots" tabindex="0" role="button" aria-label="Dotsの説明を見る">Dots</span>やMetaのMuseのような「かわいらしいAIヘルパー」に対するGoogle版だと位置づけています。主要各社がそろって親しみやすいキャラクター性を持つ<span class="t" data-t="ai-agent" tabindex="0" role="button" aria-label="AIエージェントの説明を見る">AIエージェント</span>を打ち出しており、AIアシスタントの競争軸が性能だけでなく「日常にどう溶け込むか」に広がっていることがうかがえます。日本での提供状況は元記事には書かれていません。日本での提供時期は、公式には発表されていません。</div>
+      <div class="card-body">Muse はすでに <span class="t" data-t="shopify" tabindex="0" role="button" aria-label="Shopifyの説明を見る">Shopify</span> や Slack など他の人気のあるビジネス アプリ数十と連携しており、今後は Adob​​e、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk にも接続する予定です。</div>
     </article>
     <article class="card tools">
       <div class="card-top">
         <span class="card-label tools">ツール</span>
         <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
       </div>
-      <div class="card-title-ja">MetaのAIアシスタント「Muse」が<span class="t" data-t="messenger" tabindex="0" role="button" aria-label="Messengerの説明を見る">Messenger</span>で使えるように</div>
+      <div class="card-title-ja">Nvidia の緊縮財政により <span class="t" data-t="nscale" tabindex="0" role="button" aria-label="Nscaleの説明を見る">Nscale</span> の Anthropic <span class="t" data-t="datacenter" tabindex="0" role="button" aria-label="データセンターの説明を見る">データセンター</span>が停止</div>
       <div class="card-source">TechCrunch AI</div>
-      <div class="card-body">MetaがAIアシスタント「Muse」をメッセージアプリのMessengerに展開しました。専用アプリをわざわざダウンロードしなくても、普段から使っているメッセージアプリの中でMuseを使えるようになります。GoogleがGemini minisを打ち出したのと同じタイミングでの拡大で、利用者がすでに慣れている場所にAIを置くことで、より多くの人に届けるねらいです。巨大なユーザー基盤を持つMetaならではの、配布力を生かした戦略といえます。日本での提供時期は、公式には発表されていません（Muse本体のアプリは日本で提供されていますが、Messenger内で使えるかは確認できませんでした）。</div>
-    </article>
-    <article class="card tools">
-      <div class="card-top">
-        <span class="card-label tools">ツール</span>
-        <div class="stars"><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div></div>
-      </div>
-      <div class="card-title-ja">Claude、同僚が作ったアーティファクトを探せる新ページ</div>
-      <div class="card-source">TechCrunch AI</div>
-      <div class="card-body">AnthropicがClaudeに新しい「explore」ページを追加し、同僚が作成したアーティファクトを見つけられるようにしました。あわせて、公開されているアーティファクトを厳選して紹介するページも公開します。アーティファクトはClaudeとの対話から生まれるアプリや文書などの成果物で、これを組織内で共有・再利用しやすくすることで、個人の道具だったClaudeをチームの共有資産に近づける動きです。日本での提供時期は、公式には確認できていません（報道では、<span class="t" data-t="beta-version" tabindex="0" role="button" aria-label="ベータ版の説明を見る">ベータ版</span>としてEUと英国を除く世界で提供されるとされています）。</div>
+      <div class="card-body">Nvidiaの緊縮財政時代はNscaleにも打撃を与えているようで、同社はAnthropicのために建設中のデータセンターの建設を中止すると発表した。</div>
     </article>
     </div>
   </details>
 
-<section class="sx"><h2 class="sx-h" id="script">台本（音声に合わせて流れます）</h2><p class="read-hint">台詞を押すと、そこから再生します。</p><div id="sxLines" data-script="podcast/script-2026-12-10.txt" data-times="podcast/times-2026-12-10.json"><p class="read-hint">読み込み中…</p></div></section>
+<section class="sx"><h2 class="sx-h" id="script">台本（音声に合わせて流れます）</h2><p class="read-hint">台詞を押すと、そこから再生します。</p><div id="sxLines" data-script="podcast/script-2026-12-11.txt" data-times="podcast/times-2026-12-11.json"><p class="read-hint">読み込み中…</p></div></section>
 <script>
 (function(){
   var C = {"play": "音声で聴く", "pause": "止める", "def": "1", "normal": ["1", "1×"], "remember": true, "key": "wk-speed", "keyboard": true, "names": {"ミカ": "イロハ", "いろは": "イロハ"}, "roles": {"てらこ先生": "teacher", "イロハ": "partner", "いろは": "partner", "ミカ": "partner"}};
@@ -631,10 +866,14 @@
 })();
 </script>
 
-  <p style="max-width:760px;margin:1.5rem auto 0;font-size:0.82rem;text-align:right;"><a href="ai-news-2026-12-10.html" style="color:var(--text-muted);">この号だけを開く（共有用リンク） →</a></p>
+  <p style="max-width:760px;margin:1.5rem auto 0;font-size:0.82rem;text-align:right;"><a href="ai-news-2026-12-11.html" style="color:var(--text-muted);">この号だけを開く（共有用リンク） →</a></p>
 
   <div class="section-label">AI奮闘日記</div>
   <div class="issue-grid">
+    <a class="issue" href="https://teracosensei.substack.com/p/aiai-c7b" target="_blank" rel="noopener">
+      <div class="d">AIで講座の資料を作る｜講座の準備を、AIに覚えさせた話</div>
+      <div class="m">第17回・2026/12/11・Substack で読む　毎回くり返していた作り方を手順書にして、別のAIに作らせて確かめた話</div>
+    </a>
     <a class="issue" href="https://teracosensei.substack.com/p/youtube" target="_blank" rel="noopener">
       <div class="d">YouTubeショートの再生数、毎週ノートに付けて分かったこと｜効くのは題の形より題材</div>
       <div class="m">第16回・2026/12/04・Substack で読む　11月9日から再生数を毎週ノートに付けてきました。「？」の題が効くと思ったら、本数が増えると逆に。効いていたのは、毎日の</div>
@@ -647,15 +886,15 @@
       <div class="d">AI音声の読み間違いを防ぐ｜台本を「かな」で書くようになった話</div>
       <div class="m">第14回・2026/11/20・Substack で読む　「右上」を「みぎじょう」、「三本目」を「なんぼんめ」。目で読む文と耳で聞く文を分けて、読み替えの表を育てている話</div>
     </a>
-    <a class="issue" href="https://teracosensei.substack.com/p/11" target="_blank" rel="noopener">
-      <div class="d">ショート動画と横動画はセットで出す｜1つのネタを縦・横・早見表にする、うちの発信の1週間</div>
-      <div class="m">第13回・2026/11/13・Substack で読む　入口の縦、くわしい横、保存する早見表。出してから気づいて直したことと、数字で確かめるようにした話</div>
-    </a>
   </div>
-  <p style="margin-top:1rem;font-size:0.85rem;"><a href="articles/" style="color:var(--accent);font-weight:600;">AI奮闘日記を全部見る（16回）→</a></p>
+  <p style="margin-top:1rem;font-size:0.85rem;"><a href="articles/" style="color:var(--accent);font-weight:600;">AI奮闘日記を全部見る（17回）→</a></p>
 
   <div class="section-label">これまでの号</div>
   <div class="issue-grid">
+    <a class="issue" href="ai-news-2026-12-10.html">
+      <div class="d">2026年12月10日（木）</div>
+      <div class="m">音声あり</div>
+    </a>
     <a class="issue" href="ai-news-2026-12-09.html">
       <div class="d">2026年12月9日（水）</div>
       <div class="m">音声あり</div>
@@ -684,12 +923,8 @@
       <div class="d">2026年12月3日（木）</div>
       <div class="m">音声あり</div>
     </a>
-    <a class="issue" href="ai-news-2026-12-02.html">
-      <div class="d">2026年12月2日（水）</div>
-      <div class="m">音声あり</div>
-    </a>
   </div>
-  <p style="margin-top:1rem;font-size:0.85rem;"><a href="archive.html" style="color:var(--accent);font-weight:600;">全 198 号の一覧を見る →</a></p>
+  <p style="margin-top:1rem;font-size:0.85rem;"><a href="archive.html" style="color:var(--accent);font-weight:600;">全 199 号の一覧を見る →</a></p>
 
   <div id="subscribe"></div>
   <div class="section-label">毎朝うけとる</div>
@@ -715,7 +950,7 @@
   <div class="footer-links"><a href="">トップ</a> ／ <a href="terms/">AI用語集</a> ／ <a href="articles/">AI奮闘日記</a> ／ <a href="archive.html">バックナンバー</a> ／ <a href="about.html">運営者情報・免責事項</a> ／ <a href="https://teraco-labo.com">TERACO.LABO</a></div>
   <div class="footer-brand">Teraco News by てらこ先生</div>
 </footer>
-<script type="application/json" id="glossary-data">{"a16z": {"n": "Andreessen Horowitz", "r": "アンドリーセン・ホロウィッツ", "s": "アメリカの大手ベンチャーキャピタルです。a16z（エーイチロクゼット）とも呼ばれます。", "u": "terms/a16z.html"}, "agentic-coding": {"n": "エージェント型コーディング", "r": "", "s": "AIが自分でファイルを読み書きし、テストを実行しながらプログラムを完成させる開発の進め方です。", "u": "terms/agentic-coding.html"}, "ai-2027": {"n": "AI 2027", "r": "エーアイ・ニーゼロニーナナ", "s": "AIがこれから数年でどう進化するかを細かく予想した報告書です。2030年までに深刻な事態が起こるシナリオを描きました。", "u": "terms/ai-2027.html"}, "ai-agent": {"n": "AIエージェント", "r": "エーアイエージェント", "s": "指示を受けて、自分で手順を考えながら複数の作業を実行してくれるAIのことです。「答える」から「やってくれる」への進化です。", "u": "terms/ai-agent.html"}, "ai-futures-project": {"n": "AI Futures Project", "r": "エーアイ・フューチャーズ・プロジェクト", "s": "AIが今後どう発展するかを研究する非営利のグループです。報告書「AI 2027」を出しました。", "u": "terms/ai-futures-project.html"}, "anita-verma-lallian": {"n": "Anita Verma-Lallian", "r": "アニタ・ヴァーマ＝ラリアン", "s": "Chamath Palihapitiyaとともに、アリゾナ州のAIデータセンター事業に投資している人物です。アリゾナが次のAI拠点になると見込んでいます。", "u": "terms/anita-verma-lallian.html"}, "anthropic": {"n": "Anthropic", "r": "アンソロピック", "s": "AIアシスタント「Claude」を開発するアメリカの企業です。AIの安全性を重視する方針を掲げています。", "u": "terms/anthropic.html"}, "bee-eclipse": {"n": "Bee Eclipse", "r": "ビー・イクリプス", "s": "Amazonの小さなピンク色のAI端末です。周りの会話をずっと聞き取り続けます。", "u": "terms/bee-eclipse.html"}, "beta-version": {"n": "ベータ版", "r": "ベータばん", "s": "正式に完成する前に、試しに公開されるバージョンです。使えますが、不具合があったり内容が変わったりすることがあります。", "u": "terms/beta-version.html"}, "chamath-palihapitiya": {"n": "Chamath Palihapitiya", "r": "チャマス・パリハピティヤ", "s": "米国の億万長者の投資家です。アリゾナ州がAIデータセンターの新しい拠点になると見込んで投資しています。", "u": "terms/chamath-palihapitiya.html"}, "citadel-securities": {"n": "Citadel Securities", "r": "シタデル・セキュリティーズ", "s": "米国の金融会社です。株などの取引や市場の調査を行っています。", "u": "terms/citadel-securities.html"}, "claude": {"n": "Claude", "r": "クロード", "s": "Anthropicが開発しているAIアシスタントです。長文の読解や文章作成、プログラミングに強みがあります。", "u": "terms/claude.html"}, "cyber-range": {"n": "サイバーレンジ", "r": "サイバーレンジ", "s": "コンピューターへの攻撃や防御を、本番を傷つけずに試せる練習用の環境です。射撃場（レンジ）のサイバー版のようなものです。", "u": "terms/cyber-range.html"}, "cybersecurity": {"n": "サイバーセキュリティ", "r": "サイバーセキュリティ", "s": "コンピューターやネットワークを、のっとりや情報の盗み出しから守ることです。", "u": "terms/cybersecurity.html"}, "daniel-kokotajlo": {"n": "Daniel Kokotajlo", "r": "ダニエル・ココタイロ", "s": "元OpenAIの研究者です。AIの未来を予測した報告書「AI 2027」の筆頭著者です。", "u": "terms/daniel-kokotajlo.html"}, "datacenter": {"n": "データセンター", "r": "データセンター", "s": "AIを動かすためのコンピュータを大量に設置した施設です。AI競争は電力と土地の競争でもあります。", "u": "terms/datacenter.html"}, "dots": {"n": "Dots", "r": "ドッツ", "s": "OpenAIが発表した、ずっと動き続けるAIの手伝い役です。一度目標を伝えると、裏側で作業を続けてくれます。", "u": "terms/dots.html"}, "dragos": {"n": "Dragos", "r": "ドラゴス", "s": "コンピューターへの攻撃から守る仕事をするセキュリティ企業です。イランが米国の水道事業者を狙った攻撃を調べました。", "u": "terms/dragos.html"}, "exploit": {"n": "エクスプロイト", "r": "エクスプロイト", "s": "ソフトの弱点を突いて、悪いことをするための方法や手順のことです。", "u": "terms/exploit.html"}, "foundation-model": {"n": "基盤モデル", "r": "きばんモデル", "s": "大量のデータで学習した、いろいろな用途に使える土台のAIです。これをもとに個別の用途向けのAIを作ります。", "u": "terms/foundation-model.html"}, "gemini-minis": {"n": "Gemini minis", "r": "ジェミニ・ミニズ", "s": "Googleが出した、仕事を手伝ってくれる小さなAIアシスタントです。かわいらしい見た目のお手伝い役として作られています。", "u": "terms/gemini-minis.html"}, "general-catalyst": {"n": "General Catalyst", "r": "ジェネラル・カタリスト", "s": "米国の大手投資会社です。成長しそうな会社にお金を出しています。", "u": "terms/general-catalyst.html"}, "generative-ai": {"n": "生成AI", "r": "", "s": "文章・画像・音声・動画などを新しく作り出せるAIの総称です。分類や予測をするだけだった従来のAIとの違いがここにあります。", "u": "terms/generative-ai.html"}, "hacker-news": {"n": "Hacker News", "r": "ハッカーニュース", "s": "技術者が集まる掲示板型のニュースサイトです。投票で話題の順位が決まります。", "u": "terms/hacker-news.html"}, "hercules": {"n": "Hercules", "r": "ハーキュリーズ", "s": "企業がAIで自社専用のアプリを作れるよう手伝うスタートアップです。開発者ツールのFigをAmazonに売った創業者が立ち上げました。", "u": "terms/hercules.html"}, "inference-cost": {"n": "推論コスト", "r": "", "s": "AIを動かすたびにかかる費用のことです。AIサービスの採算を左右する最も重要な数字です。", "u": "terms/inference-cost.html"}, "infrastructure": {"n": "インフラ", "r": "インフラ", "s": "物事を動かすための土台になる設備や仕組みのことです。AIの場合は、データセンターや電力、データを保存する仕組みなどを指します。", "u": "terms/infrastructure.html"}, "investment-capital": {"n": "出資", "r": "しゅっし", "s": "会社にお金を出して、その会社の持ち主の一人になることです。会社が成長すれば、出した側も得をします。", "u": "terms/investment-capital.html"}, "jevons-paradox": {"n": "ジェボンズのパラドックス", "r": "ジェボンズ", "s": "ものが効率よく安く使えるようになると、かえって使う量全体が増えるという考え方です。節約になるはずが、逆に消費が増えるので「パラドックス（逆説）」と呼ばれます。", "u": "terms/jevons-paradox.html"}, "kimi-k3-1": {"n": "Kimi K3.1", "r": "キミ ケースリーポイントワン", "s": "中国のMoonshot AIが出したAIモデルの新しい版です。速さを重視した版も一緒に出ています。", "u": "terms/kimi-k3-1.html"}, "malware": {"n": "マルウェア", "r": "マルウェア", "s": "パソコンやスマホに入り込んで、悪いことをするプログラムの総称です。ウイルスや情報を盗むプログラムなどが含まれます。", "u": "terms/malware.html"}, "messenger": {"n": "Messenger", "r": "メッセンジャー", "s": "Metaが提供するメッセージのやりとり用アプリです。友人や家族と文字で連絡を取るのに使われます。", "u": "terms/messenger.html"}, "meta-ai": {"n": "Meta", "r": "メタ", "s": "FacebookやInstagramを運営する企業で、AIモデル「Llama」を公開しています。", "u": "terms/meta-ai.html"}, "mit-tech-review": {"n": "MIT Technology Review", "r": "エムアイティー・テクノロジーレビュー", "s": "マサチューセッツ工科大学が発行する技術の専門誌です。", "u": "terms/mit-tech-review.html"}, "moonshot-ai": {"n": "Moonshot AI", "r": "ムーンショットエーアイ", "s": "中国の大手AI開発企業のひとつです。対話型AIや大規模モデルを手がけています。", "u": "terms/moonshot-ai.html"}, "muse": {"n": "Muse", "r": "ミューズ", "s": "Metaが出した、身の回りのことを代わりにやってくれるAIです。メールや予約、支払いまで扱おうとしています。", "u": "terms/muse.html"}, "mythos": {"n": "Mythos", "r": "ミトス", "s": "Anthropicが公開したAIモデルの名前です。Fableと同じタイミングで発表されました。", "u": "terms/mythos.html"}, "neural-network": {"n": "ニューラルネットワーク", "r": "ニューラルネットワーク", "s": "脳の神経細胞のつながりをまねた計算のしくみで、今のAIのほとんどがこれでできています。", "u": "terms/neural-network.html"}, "openai": {"n": "OpenAI", "r": "オープンエーアイ", "s": "ChatGPTを開発したアメリカのAI企業です。2022年のChatGPT公開が、今の生成AIブームの引き金になりました。", "u": "terms/openai.html"}, "ramp": {"n": "Ramp", "r": "ランプ", "s": "会社向けのカードや経費の管理サービスを提供している米国の会社です。たくさんの会社のお金の使い道のデータを持っています。", "u": "terms/ramp.html"}, "techcrunch": {"n": "TechCrunch", "r": "テッククランチ", "s": "スタートアップと技術業界を専門に扱うアメリカのニュースメディアです。", "u": "terms/techcrunch.html"}, "theta": {"n": "Theta", "r": "シータ", "s": "ほかのAIの中身である「重み」そのものを学習して作られたAIです。文章や画像ではなく、AI自体を材料に学んでいる点が珍しいです。", "u": "terms/theta.html"}, "training-data": {"n": "学習データ", "r": "", "s": "AIを訓練するために読み込ませる大量のデータのことです。AIの性能と偏りの両方を決める土台です。", "u": "terms/training-data.html"}, "turntag": {"n": "Turntag", "r": "ターンタグ", "s": "イランが米国の水道事業者へのハッキングに使った悪意あるプログラムです。AIで作られた可能性が高いとされています。", "u": "terms/turntag.html"}}</script>
+<script type="application/json" id="glossary-data">{"a16z": {"n": "Andreessen Horowitz", "r": "アンドリーセン・ホロウィッツ", "s": "アメリカの大手ベンチャーキャピタルです。a16z（エーイチロクゼット）とも呼ばれます。", "u": "terms/a16z.html"}, "ai-2027": {"n": "AI 2027", "r": "エーアイ・ニーゼロニーナナ", "s": "AIがこれから数年でどう進化するかを細かく予想した報告書です。2030年までに深刻な事態が起こるシナリオを描きました。", "u": "terms/ai-2027.html"}, "ai-agent": {"n": "AIエージェント", "r": "エーアイエージェント", "s": "指示を受けて、自分で手順を考えながら複数の作業を実行してくれるAIのことです。「答える」から「やってくれる」への進化です。", "u": "terms/ai-agent.html"}, "ai-futures-project": {"n": "AI Futures Project", "r": "エーアイ・フューチャーズ・プロジェクト", "s": "AIが今後どう発展するかを研究する非営利のグループです。報告書「AI 2027」を出しました。", "u": "terms/ai-futures-project.html"}, "anthropic": {"n": "Anthropic", "r": "アンソロピック", "s": "AIアシスタント「Claude」を開発するアメリカの企業です。AIの安全性を重視する方針を掲げています。", "u": "terms/anthropic.html"}, "bankruptcy": {"n": "破産", "r": "ハサン", "s": "会社がお金を返せなくなり、決められた手続きで整理することです。手続きを通じて会社の持ち物や借金の扱いが決まります。", "u": "terms/bankruptcy.html"}, "bot": {"n": "ボット", "r": "ボット", "s": "人の代わりに、決められた操作を自動でくり返すプログラムです。", "u": "terms/bot.html"}, "chatbot": {"n": "チャットボット", "r": "チャットボット", "s": "文字や声で話しかけると、会話の形で答えてくれるプログラムのことです。ChatGPTが代表例です。", "u": "terms/chatbot.html"}, "claude": {"n": "Claude", "r": "クロード", "s": "Anthropicが開発しているAIアシスタントです。長文の読解や文章作成、プログラミングに強みがあります。", "u": "terms/claude.html"}, "datacenter": {"n": "データセンター", "r": "データセンター", "s": "AIを動かすためのコンピュータを大量に設置した施設です。AI競争は電力と土地の競争でもあります。", "u": "terms/datacenter.html"}, "drug-discovery": {"n": "創薬", "r": "そうやく", "s": "新しい薬を見つけて作り出す研究開発のことです。候補の物質を探して、効き目や安全性を確かめていきます。", "u": "terms/drug-discovery.html"}, "earnings-report": {"n": "決算発表", "r": "ケッサンハッピョウ", "s": "会社が一定の期間にいくら売り上げ、いくら利益を出したかを公表することです。上場企業は定期的に発表する義務があります。", "u": "terms/earnings-report.html"}, "ev": {"n": "EV", "r": "イーブイ", "s": "ガソリンではなく、電池の電気でモーターを回して走る車です。", "u": "terms/ev.html"}, "figma": {"n": "Figma", "r": "フィグマ", "s": "アプリやWebサイトの画面をデザインするための道具を作っている会社です。ブラウザ上でみんなで同時に作業できます。", "u": "terms/figma.html"}, "funding-round": {"n": "資金調達ラウンド", "r": "", "s": "スタートアップが投資家からお金を集める段階のことです。シード、シリーズA、Bと進みます。", "u": "terms/funding-round.html"}, "gemini": {"n": "Gemini", "r": "ジェミニ", "s": "Googleが開発しているAIモデルです。文章・画像・音声・動画をまとめて扱えることを特徴としています。", "u": "terms/gemini.html"}, "google-ai-ultra": {"n": "Google AI Ultra", "r": "グーグル・エーアイ・ウルトラ", "s": "GoogleのAIを最も多く使える、いちばん高い有料プランです。新しい機能が先に使えることがあります。", "u": "terms/google-ai-ultra.html"}, "hacker-news": {"n": "Hacker News", "r": "ハッカーニュース", "s": "技術者が集まる掲示板型のニュースサイトです。投票で話題の順位が決まります。", "u": "terms/hacker-news.html"}, "hallucination": {"n": "ハルシネーション", "r": "ハルシネーション", "s": "AIが事実でないことを、もっともらしい口調で答えてしまう現象です。日本語では「幻覚」と訳されます。", "u": "terms/hallucination.html"}, "harness": {"n": "ハーネス", "r": "ハーネス", "s": "AIを実際の仕事で使えるようにするための、まわりの仕組みのことです。AIそのものではなく、AIに道具や手順を持たせる「装備」にあたります。", "u": "terms/harness.html"}, "index-ventures": {"n": "Index Ventures", "r": "インデックス・ベンチャーズ", "s": "成長が期待されるスタートアップにお金を出す投資会社です。今回はAI関連の新興企業に出資しました。", "u": "terms/index-ventures.html"}, "infrastructure": {"n": "インフラ", "r": "インフラ", "s": "物事を動かすための土台になる設備や仕組みのことです。AIの場合は、データセンターや電力、データを保存する仕組みなどを指します。", "u": "terms/infrastructure.html"}, "instinct": {"n": "Instinct", "r": "インスティンクト", "s": "個人向けのAIエージェントを提供している会社です。予定の調整などをAIに任せられます。", "u": "terms/instinct.html"}, "investment-capital": {"n": "出資", "r": "しゅっし", "s": "会社にお金を出して、その会社の持ち主の一人になることです。会社が成長すれば、出した側も得をします。", "u": "terms/investment-capital.html"}, "jensen-huang": {"n": "Jensen Huang", "r": "ジェンスン・フアン", "s": "AI用の半導体で圧倒的なシェアを持つNVIDIAの創業者・トップです。黒い革ジャンがトレードマークです。", "u": "terms/jensen-huang.html"}, "microsoft": {"n": "Microsoft", "r": "マイクロソフト", "s": "OpenAIに巨額の出資を行い、自社サービスにAIを組み込んでいる企業です。", "u": "terms/microsoft.html"}, "mit": {"n": "MIT", "r": "エムアイティー", "s": "アメリカにある、理系の分野で世界トップクラスの大学です。AIの研究でもよく名前が出ます。", "u": "terms/mit.html"}, "mit-tech-review": {"n": "MIT Technology Review", "r": "エムアイティー・テクノロジーレビュー", "s": "マサチューセッツ工科大学が発行する技術の専門誌です。", "u": "terms/mit-tech-review.html"}, "muse": {"n": "Muse", "r": "ミューズ", "s": "Metaが出した、身の回りのことを代わりにやってくれるAIです。メールや予約、支払いまで扱おうとしています。", "u": "terms/muse.html"}, "neocloud": {"n": "ネオクラウド", "r": "ネオクラウド", "s": "AI向けの計算機を大量に持ち、時間貸しする新しいタイプの事業者のことです。大手クラウドとは違い、AIの計算に絞ってサービスを提供します。", "u": "terms/neocloud.html"}, "nothing": {"n": "Nothing", "r": "ナッシング", "s": "スマートフォンなどを作っている新しい会社です。AIを中心にした新しい端末を準備しています。", "u": "terms/nothing.html"}, "nscale": {"n": "Nscale", "r": "エヌスケール", "s": "AIの計算処理をするための設備を提供する会社です。AI企業はここから計算能力を借りて、モデルの学習や運用を行います。", "u": "terms/nscale.html"}, "nvidia": {"n": "NVIDIA", "r": "エヌビディア", "s": "AI開発に不可欠なGPUを作っている半導体企業です。生成AIブームの最大の受益者と言われています。", "u": "terms/nvidia.html"}, "openai": {"n": "OpenAI", "r": "オープンエーアイ", "s": "ChatGPTを開発したアメリカのAI企業です。2022年のChatGPT公開が、今の生成AIブームの引き金になりました。", "u": "terms/openai.html"}, "palantir": {"n": "Palantir", "r": "パランティア", "s": "大量のデータを分析するソフトウェアを作るアメリカの会社です。病院の勤務表づくりにも使われています。", "u": "terms/palantir.html"}, "panos-panay": {"n": "Panos Panay", "r": "パノス・パネイ", "s": "Amazonで、AlexaやBeeなどの機器づくりを率いている人です。AI機器の未来について発言して注目されています。", "u": "terms/panos-panay.html"}, "photoshop": {"n": "Photoshop", "r": "フォトショップ", "s": "Adobeが作っている、写真を加工・編集するための定番ソフトです。プロの写真家やデザイナーが広く使っています。", "u": "terms/photoshop.html"}, "prompt": {"n": "プロンプト", "r": "プロンプト", "s": "AIに与える指示や質問の文章のことです。書き方しだいで返ってくる答えの質が大きく変わります。", "u": "terms/prompt.html"}, "quarterly-report": {"n": "四半期報告書", "r": "しはんきほうこくしょ", "s": "上場している会社が3か月ごとに出す、成績表のような書類です。売上やもうけ、会社の状況がまとめられています。", "u": "terms/quarterly-report.html"}, "seed-round": {"n": "シードラウンド", "r": "シードラウンド", "s": "会社をつくって間もない時期に、最初にまとまったお金を集めることです。", "u": "terms/seed-round.html"}, "series-b": {"n": "シリーズB", "r": "シリーズビー", "s": "会社が外部の投資家からお金を集める段階のうち、2回目のまとまった調達を指します。製品ができて、これから広げていく時期に行われます。", "u": "terms/series-b.html"}, "shopify": {"n": "Shopify", "r": "ショッピファイ", "s": "誰でもネットショップを開けるサービスを提供している会社です。お店のページづくりから販売までを手伝ってくれます。", "u": "terms/shopify.html"}, "valuation": {"n": "評価額", "r": "ひょうかがく", "s": "投資を受ける際に算定される企業の価値のことです。「10億ドルの評価額で調達」のように使われます。", "u": "terms/valuation.html"}, "wearable": {"n": "ウェアラブル", "r": "", "s": "身に着けて使う小さな機器のことです。腕時計型や指輪型があり、持ち歩かなくても常に一緒にいられるのが特徴です。", "u": "terms/wearable.html"}, "y-combinator": {"n": "Y Combinator", "r": "ワイコンビネーター", "s": "創業直後の企業を育てるアメリカの支援プログラムです。YCと略されます。", "u": "terms/y-combinator.html"}}</script>
 
 <script>
 (function(){
