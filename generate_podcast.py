@@ -326,13 +326,13 @@ def _run(coro):
 # RSS feed（Spotify / Apple Podcasts 対応フォーマット）
 # ---------------------------------------------------------------------------
 
-def _rfc2822(date_str: str) -> str:
-    """'YYYY-MM-DD' → RFC 2822 形式（Spotify の pubDate に必要）。"""
+def _rfc2822(date_str: str, offset_sec: int = 0) -> str:
+    """'YYYY-MM-DD' → RFC 2822 形式（Spotify の pubDate に必要）。offset_sec でずらせる（Xニュースは5分あと）。"""
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d")
         # 毎朝 JST 06:00 (= UTC 21:00 前日) に設定
         import calendar, time
-        ts = calendar.timegm(dt.timetuple()) + 21 * 3600  # UTC 21:00 前日 → 簡易
+        ts = calendar.timegm(dt.timetuple()) + 21 * 3600 + offset_sec  # UTC 21:00 前日 → 簡易
         return formatdate(ts, usegmt=True)
     except Exception:
         return formatdate(usegmt=True)
@@ -411,6 +411,16 @@ def _episode_description(ep: Dict) -> str:
         mail = site_theme.newsletter_links(monetize.load_config())["signup_url"]
         if mail:
             text += f" ／ 毎週土曜のまとめをメールで受け取る（無料）→ {mail}"
+    except Exception:
+        pass
+    # 2026-12-11 ElevenLabs の紹介（PR）。リンクのすぐ前に開示文（軍配チェック済み）
+    try:
+        import monetize
+        el = next((o for o in monetize.active_offers(monetize.load_config()) if o.get("id") == "elevenlabs"), None)
+        if el:
+            text += ("\n\n【PR】この番組の音声版は、ElevenLabs（イレブンラボ）という音声AIで作った、てらこ先生の声のクローンが読んでいます。"
+                     "てらこ先生は ElevenLabs の独立したアフィリエイト（個人で紹介に参加）で、この紹介リンクから有料プランに申し込まれると、紹介料を受け取ることがあります。"
+                     f"自分の声で読み上げを作ってみたい方はこちら → {el['url']}")
     except Exception:
         pass
     return text.replace("&", "&amp;").replace("<", "&lt;")
@@ -510,6 +520,29 @@ def update_feed(date: datetime, audio_file: Path) -> None:
         json.dumps(episodes, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
+    write_feed(episodes, date_str)
+
+
+
+X_EPISODES_FILE = PODCAST_DIR / "x_episodes.json"
+
+
+def _x_feed_episodes() -> List[Dict]:
+    """Xニュースの回（podcast/x_episodes.json）。中身のある回だけ。"""
+    try:
+        xs = json.loads(X_EPISODES_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    return [dict(e, kind="x") for e in xs if int(e.get("size") or 0) > 0 and int(e.get("duration") or 0) > 0]
+
+
+def _x_description(ep: Dict) -> str:
+    text = ep.get("description") or f"{ep.get('title', '')}。"
+    return text.replace("&", "&amp;").replace("<", "&lt;")
+
+
+def write_feed(episodes: List[Dict], date_str: str) -> None:
+    """feed.xml を書く（AIニュースの回＋Xニュースの回）。2026-12-11 に update_feed から切り出した。"""
     # ---- feed.xml に載せる回を選ぶ ----
     # Spotify は一度取り込んだ音声を、同じURLで中身を差し替えても取り直さない。
     # 朝はクラウドが edge-tts 版を作り、そのあと Mac が本人の声（Teraco Voice）に
@@ -517,23 +550,27 @@ def update_feed(date: datetime, audio_file: Path) -> None:
     # そこで「本人の声になった回」だけを載せる。ただし Mac が寝ていた日に配信が
     # 途切れないよう、日付が変わった回は声にかかわらず載せる（保険）。
     feed_episodes = _feed_ready(episodes, date_str)
+    # 2026-12-11〜 Xニュース（イロハさん1人・毎日）の回も同じ番組に載せる。台帳は podcast/x_episodes.json（episodes.json には混ぜない）
+    feed_episodes = sorted(feed_episodes + _x_feed_episodes(),
+                           key=lambda e: (e.get("date", ""), 1 if e.get("kind") == "x" else 0), reverse=True)
 
     # ---- feed.xml ----
     items_xml = ""
     for i, ep in enumerate(feed_episodes):
+        is_x      = ep.get("kind") == "x"
         ep_ep_num = ep.get("episode_num", len(feed_episodes) - i)
         dur_hms   = _hms(ep.get("duration", 0))
-        pub       = _rfc2822(ep.get("date", ""))
+        pub       = _rfc2822(ep.get("date", ""), 300 if is_x else 0)   # Xニュースは AIニュースの5分あと
+        desc      = _x_description(ep) if is_x else _episode_description(ep)
         items_xml += f"""
   <item>
     <title>{ep['title']}</title>
     <itunes:title>{ep['title']}</itunes:title>
-    <description>{_episode_description(ep)}</description>
-    <itunes:summary>{_episode_description(ep)}</itunes:summary>
+    <description>{desc}</description>
+    <itunes:summary>{desc}</itunes:summary>
     <author>{PODCAST_EMAIL}</author>
     <itunes:author>{PODCAST_AUTHOR}</itunes:author>
-    <itunes:episode>{ep_ep_num}</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
+{"" if is_x else f"    <itunes:episode>{ep_ep_num}</itunes:episode>\n"}    <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>{dur_hms}</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
     <enclosure url="{ep['url']}" length="{ep.get('size', 0)}" type="audio/mpeg"/>
@@ -577,7 +614,6 @@ def update_feed(date: datetime, audio_file: Path) -> None:
 
     (PODCAST_DIR / "feed.xml").write_text(feed_xml, encoding="utf-8")
     print(f"  ✓ RSS feed: {len(episodes)} episodes")
-
 
 # ---------------------------------------------------------------------------
 # Public entry point
