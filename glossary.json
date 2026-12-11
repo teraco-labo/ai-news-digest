@@ -17144,6 +17144,218 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "jeff-klingner",
+      "term": "Jeff Klingner",
+      "reading": "ジェフ・クリングナー",
+      "aliases": [],
+      "category": "人物",
+      "short": "Googleで14年間働いていたエンジニアです。会社のAIへの向き合い方に反対して、公の場で辞めると表明しました。",
+      "detail": "Googleが「AI兵器は作らない」という従来の立場を転換したことと、AI開発のペースが無謀であることを辞職の理由に挙げています。長く勤めた社員が公に抗議して辞める例として注目されました。大手AI企業の内部から安全性への懸念が表に出てきた一例として、開発競争をめぐる議論に影響を与えています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "pat-fallon",
+      "term": "Pat Fallon",
+      "reading": "パット・ファロン",
+      "aliases": [],
+      "category": "人物",
+      "short": "アメリカの共和党の議員です。NVIDIAのトップの非公開の証言を聞いたあと、強い不満を口にしました。",
+      "detail": "下院情報特別委員会でのJensen Huang氏の非公開証言のあと、「この仕事をしていて吐き気がする日がある」と発言しました。AIチップの中国への流出問題に対する議会の怒りを象徴する発言として報じられています。与党側の議員からも厳しい声が出ていることは、NVIDIAへの規制圧力の強さを示しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "house-intelligence-committee",
+      "term": "下院情報特別委員会",
+      "reading": "",
+      "aliases": [
+        "House Intel Committee",
+        "House Intelligence Committee"
+      ],
+      "category": "規制",
+      "short": "アメリカの議会の中で、国の情報活動や安全保障を扱う委員会です。秘密の情報を扱うため、話し合いが非公開になることがあります。",
+      "detail": "情報機関の活動を監視する役割を持ち、機密に関わる証言は非公開の場で聞き取ります。今回はNVIDIAのJensen Huang CEOがAIチップの流出問題について非公開で証言しました。AIチップが国家安全保障の問題として扱われていることを示す場でもあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "classified-testimony",
+      "term": "非公開証言",
+      "reading": "",
+      "aliases": [
+        "機密証言",
+        "closed-door testimony"
+      ],
+      "category": "規制",
+      "short": "一般には公開されない場所で、議員に向けて話をすることです。秘密に関わる内容を扱うときに行われます。",
+      "detail": "国家安全保障などに関わる情報を含むため、報道陣や一般の傍聴を入れずに行われます。中身は公表されないため、出席した議員の発言などから様子が伝わることが多くなります。今回のNVIDIAの証言では、終了後に議員から強い不満の声が上がりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "outright-sale",
+      "term": "売り切り（販売モデル）",
+      "reading": "ウリキリ",
+      "aliases": [
+        "outright sale"
+      ],
+      "category": "ビジネス",
+      "short": "商品を売ったら、その後どう使われるかには関わらない売り方です。買った側が自由に使えます。",
+      "detail": "NVIDIAは一部の顧客に対して、先端AIシステムを売り切りで販売するのをやめると議会で説明しました。売ったあとも関わる形にすることで、顧客の運用をかつてない水準で監督できるようになります。AIチップの流出を防ぐための手段として、ビジネスモデルそのものが変わりつつあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "austerity",
+      "term": "緊縮",
+      "reading": "キンシュク",
+      "aliases": [
+        "austerity"
+      ],
+      "category": "ビジネス",
+      "short": "お金の使い方を引き締めて、出費をおさえることです。会社や国が支出を減らすときに使われます。",
+      "detail": "今回の記事では、NVIDIAの「緊縮の時代」がNscaleなどの取引先に影響していると報じられています。Nscaleは、Anthropic向けのデータセンターの建設を停止すると明らかにしました。大手企業の引き締めが、取引先の事業計画にまで波及する例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "kyc",
+      "term": "KYC",
+      "reading": "ケーワイシー",
+      "aliases": [
+        "Know Your Customer",
+        "本人確認"
+      ],
+      "category": "規制",
+      "short": "サービスを使う人が誰なのかを、事業者が確かめる手続きです。銀行で口座を作るときの本人確認がその代表です。",
+      "detail": "金融の分野では、不正やマネーロンダリングを防ぐために広く義務づけられています。今回、米下院の法案ではオープンウェイトのAIモデルにKYCを課すことが議論されています。導入されれば、誰でも自由にモデルを入手できる今の仕組みが大きく変わる可能性があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "black-forest-labs",
+      "term": "Black Forest Labs",
+      "reading": "ブラック・フォレスト・ラボ",
+      "aliases": [],
+      "category": "企業",
+      "short": "文章などから画像を作るAIで名を上げた会社です。いまはその技術をロボットに生かそうとしています。",
+      "detail": "画像生成モデルで培った技術を、ロボットを動かす仕組みに応用する事業に賭けています。中国が強い製造業での優位を切り崩し、欧州をかつての工業大国の地位に戻すことを目標に掲げています。画像生成から物理世界のロボットへと領域を広げる例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "flora",
+      "term": "Flora",
+      "reading": "フローラ",
+      "aliases": [],
+      "category": "企業",
+      "short": "画像やデザインなど、ものづくりの作業向けのAIを作るスタートアップです。新しいAIの助手「Ivy」を発表しました。",
+      "detail": "クリエイティブ系アプリをAIから操るための仕組み作りを競うスタートアップの一つです。新しいエージェント「Ivy」は、チャット欄ではなくデジタルのホワイトボードで作業する設計を採りました。PhotoshopやFigmaとつながる点が特徴です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ivy",
+      "term": "Ivy",
+      "reading": "アイビー",
+      "aliases": [],
+      "category": "使い方",
+      "short": "Floraが作ったAIの助手です。文字を打ち込む欄ではなく、ホワイトボードのような画面で使います。",
+      "detail": "従来のチャットボット型のプロンプト入力欄をやめ、デジタルのホワイトボード上で作業するAIエージェントです。PhotoshopやFigmaと連携できます。文章で指示する形から、視覚的な作業空間でAIと協働する形への変化を示す製品です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "conduct",
+      "term": "Conduct",
+      "reading": "コンダクト",
+      "aliases": [],
+      "category": "企業",
+      "short": "会社で長く使われてきた古いソフトを、AIで新しく作り直す手伝いをする会社です。Palantirで働いていた人たちが関わっています。",
+      "detail": "評価額は13億5000万ドルに達し、半年足らずで4.5倍に跳ね上がりました。AIコーディングツールでは手が届きにくい、企業向けのソフトウェア刷新に焦点を当てています。投資家がこの分野に資金を集中させていることを示す例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "software-modernization",
+      "term": "モダナイゼーション",
+      "reading": "モダナイゼーション",
+      "aliases": [
+        "システム刷新",
+        "modernization"
+      ],
+      "category": "ビジネス",
+      "short": "古くなったコンピューターの仕組みを、今の技術で作り直すことです。会社の大事なシステムほど、作り直しは大がかりになります。",
+      "detail": "大企業では、何十年も前に作られたシステムが今も業務を支えていることがあります。単にコードを書き換えるだけでなく、業務の流れや他のシステムとのつながりまで含めて移し替える必要があります。AIを使ってこの作業を効率化する事業に、投資家の関心が集まっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "neuralese",
+      "term": "Neuralese",
+      "reading": "ニューラリーズ",
+      "aliases": [
+        "ニューラリーズ"
+      ],
+      "category": "安全性",
+      "short": "AI同士だけが理解できて、人間には読めない言葉のことです。AIが賢くなるほど、こうした言葉が使われる心配が増えています。",
+      "detail": "人間には意味が分からない、機械だけの秘密の言語を指す言葉です。AIのやりとりや考えの過程が人間に読めなくなると、問題のある動きを見つけるのが難しくなります。AIの安全性を確保するうえでの新しい論点として議論されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gemini-notebook",
+      "term": "Gemini Notebook",
+      "reading": "ジェミニ・ノートブック",
+      "aliases": [],
+      "category": "使い方",
+      "short": "Googleが提供する、Geminiを使った機能の一つです。新しい仕組みで、間違った答えを大きく減らしたとしています。",
+      "detail": "Googleはモデルの改良によって、ハルシネーションを93%減らせるとしています。回答の速さと質も上がるとうたっています。誤った回答の少なさは、AIを仕事で信頼して使えるかどうかを左右する重要な要素です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gemini-in-chrome",
+      "term": "Gemini in Chrome",
+      "reading": "ジェミニ・イン・クローム",
+      "aliases": [],
+      "category": "使い方",
+      "short": "ブラウザのChromeの中で使えるGoogleのAIです。見ているページを離れずにAIに頼みごとができます。",
+      "detail": "今回の更新で、保存しておいた「スキル」を自動で適用できるようになりました。Geminiとの対話でスキルを作ったり、参照ファイルを添えたりすることもできます。ブラウザ上の作業をAIに任せる流れを後押しする機能です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gemini-chrome-skills",
+      "term": "スキル（Gemini in Chrome）",
+      "reading": "",
+      "aliases": [
+        "AI skills"
+      ],
+      "category": "使い方",
+      "short": "AIへのお願いの仕方を保存しておき、何度も使えるようにしたものです。毎回同じ指示を書かずに済みます。",
+      "detail": "Gemini in Chromeでは、保存したスキルを自動で適用できるようになりました。Geminiと会話しながらスキルを作ったり、指示と一緒に参照ファイルを付けたりできます。決まった作業を繰り返しAIに任せるときの手間を減らす仕組みです。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
