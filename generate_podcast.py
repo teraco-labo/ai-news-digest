@@ -562,6 +562,8 @@ def write_feed(episodes: List[Dict], date_str: str) -> None:
         dur_hms   = _hms(ep.get("duration", 0))
         pub       = _rfc2822(ep.get("date", ""), 300 if is_x else 0)   # Xニュースは AIニュースの5分あと
         desc      = _x_description(ep) if is_x else _episode_description(ep)
+        # Xニュースの回には話数を付けない。GitHub の Python 3.11 は f-string の {} の中に \n を書けないので、先に作っておく（2026-12-13）
+        ep_num_xml = "" if is_x else f"    <itunes:episode>{ep_ep_num}</itunes:episode>\n"
         items_xml += f"""
   <item>
     <title>{ep['title']}</title>
@@ -570,7 +572,7 @@ def write_feed(episodes: List[Dict], date_str: str) -> None:
     <itunes:summary>{desc}</itunes:summary>
     <author>{PODCAST_EMAIL}</author>
     <itunes:author>{PODCAST_AUTHOR}</itunes:author>
-{"" if is_x else f"    <itunes:episode>{ep_ep_num}</itunes:episode>\n"}    <itunes:episodeType>full</itunes:episodeType>
+{ep_num_xml}    <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>{dur_hms}</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
     <enclosure url="{ep['url']}" length="{ep.get('size', 0)}" type="audio/mpeg"/>
