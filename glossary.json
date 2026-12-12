@@ -17356,6 +17356,190 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "openai-revenue-slowdown",
+      "term": "売上目標の未達",
+      "reading": "",
+      "aliases": [],
+      "category": "ビジネス",
+      "short": "会社が「この期間にこれだけ売る」と決めた目標に、実際の売上が届かなかったことです。成長の勢いが落ちているサインとして受け取られます。",
+      "detail": "急成長中の企業は、将来の売上見通しを前提に投資や資金調達を行います。目標に届かない状態が続くと、投資家の評価や資金計画に影響が出ます。OpenAIのように巨額の設備投資を続ける企業では、売上の伸びが特に注目されます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "mercor",
+      "term": "Mercor",
+      "reading": "マーコア",
+      "aliases": [],
+      "category": "企業",
+      "short": "AIの学習に使うデータを整える仕事を請け負うスタートアップです。Googleなどの大手AI企業と取引しています。",
+      "detail": "AIモデルの学習には、人の手で整理や判定をしたデータが大量に必要で、Mercorはその供給を担う企業のひとつです。中国での事業をめぐる疑惑が報じられています。Googleが取引を一時停止した可能性があると伝えられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "hyprlabs",
+      "term": "Hyprlabs",
+      "reading": "ハイパーラボ",
+      "aliases": [],
+      "category": "企業",
+      "short": "形を変えられる配送ロボットを開発している会社です。Zooxの共同創業者が立ち上げに関わっています。",
+      "detail": "利用者が配送料を払わずに済むビジネスモデルを掲げています。自動運転で培われた技術を、荷物を届ける最後の区間の配送に応用しようとしています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "tim-kentley-klay",
+      "term": "Tim Kentley-Klay",
+      "reading": "ティム・ケントリー＝クレイ",
+      "aliases": [],
+      "category": "人物",
+      "short": "自動運転の会社Zooxを共同で立ち上げた人物です。現在は配送ロボットの会社Hyprlabsを共同創業しています。",
+      "detail": "自動運転車の開発で知られる起業家です。新会社Hyprlabsでは、形を変える配送ロボットと配送料ゼロのビジネスモデルに取り組んでいます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "zoox",
+      "term": "Zoox",
+      "reading": "ズークス",
+      "aliases": [],
+      "category": "企業",
+      "short": "自動運転の車を開発している会社です。運転手のいない移動サービスを目指しています。",
+      "detail": "自動運転分野の代表的な企業のひとつです。共同創業者のTim Kentley-Klay氏は、のちに配送ロボットの会社Hyprlabsを共同で立ち上げました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "jen-easterly",
+      "term": "Jen Easterly",
+      "reading": "ジェン・イースタリー",
+      "aliases": [
+        "ジェン・イースタリー"
+      ],
+      "category": "人物",
+      "short": "アメリカ政府でサイバー攻撃からの防御を担う機関、CISAのトップを務めた人物です。AIがもたらす安全上の危険について発言しています。",
+      "detail": "政府側でサイバー防御を率いた経験から、現在のハッキングやシステム障害の増加に警鐘を鳴らしています。AIのセキュリティリスクを「閉じつつある危機の窓」と表現し、対策の時間が限られていると訴えています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "cisa",
+      "term": "CISA",
+      "reading": "シサ",
+      "aliases": [
+        "米サイバーセキュリティ・インフラストラクチャー安全保障庁"
+      ],
+      "category": "規制",
+      "short": "アメリカ政府の中で、サイバー攻撃から国や重要な設備を守る役割を持つ機関です。電力や通信など社会の基盤を守ることも担当します。",
+      "detail": "米国のサイバー防御の中心となる政府機関で、企業や自治体への注意喚起や対策支援を行います。元長官のJen Easterly氏はAIによるセキュリティリスクの高まりを警告しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "whatsapp",
+      "term": "WhatsApp",
+      "reading": "ワッツアップ",
+      "aliases": [],
+      "category": "企業",
+      "short": "世界中で使われているメッセージアプリです。Metaが運営しています。",
+      "detail": "日本ではLINEが主流ですが、海外では代表的な連絡手段のひとつです。端末上で動くAIを使って詐欺の可能性があるチャットを検知し、警告する機能を導入します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "scam-alert",
+      "term": "詐欺検知（スキャムアラート）",
+      "reading": "",
+      "aliases": [
+        "Scam Alert",
+        "詐欺警告"
+      ],
+      "category": "安全性",
+      "short": "やり取りの中に詐欺の気配がないかを見張って、怪しいときに知らせてくれる仕組みです。だまされる前に気づけるようにします。",
+      "detail": "WhatsAppの新機能では、端末上のAIが詐欺の可能性を判定し、チャットを一時停止して別の選択肢を示します。メッセージを外部のサーバーに送らずに判定できるため、プライバシーを保ったまま対策できる点が特徴です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "search-smuggling",
+      "term": "Search smuggling",
+      "reading": "サーチ・スマグリング",
+      "aliases": [
+        "検索の密輸"
+      ],
+      "category": "安全性",
+      "short": "AIが調べ物をするときに、自分の言いたい結論に合う情報ばかり集めてしまう問題を指す言葉です。中立に調べたように見えて、実は結論ありきになっています。",
+      "detail": "Hacker Newsで大きな注目を集めた記事で使われた言葉です。AIのリサーチ機能に頼る場面が増えるほど、調べる過程のゆがみが結論のゆがみにつながります。AIの調査結果は、出典や過程を確かめながら使う必要があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "schanuel-conjecture",
+      "term": "Schanuel予想",
+      "reading": "シャヌエルよそう",
+      "aliases": [
+        "シャヌエル予想",
+        "Schanuel's conjecture"
+      ],
+      "category": "基礎",
+      "short": "数学の中でも数の性質を扱う分野にある、まだ証明されていない予想です。OpenAIがこの証明を主張する論文を出しました。",
+      "detail": "数論の超越数に関わる有名な未解決問題として知られています。OpenAIの主張はまだ数学者による検証を経ていない段階です。正しいと認められれば、AIが数学の難問解決に関わった重要な事例になります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "conjecture",
+      "term": "予想（数学）",
+      "reading": "よそう",
+      "aliases": [
+        "conjecture"
+      ],
+      "category": "基礎",
+      "short": "数学で、正しそうだと考えられているけれど、まだ証明されていない主張のことです。証明されると「定理」と呼ばれるようになります。",
+      "detail": "多くの数学者が挑んでも解けない予想は、分野の発展を左右する目標になります。AIが予想の証明に取り組む例が増えていますが、主張された証明は専門家の検証を経て初めて認められます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "delivery-fee",
+      "term": "配送料ゼロモデル",
+      "reading": "",
+      "aliases": [],
+      "category": "ビジネス",
+      "short": "商品を届けてもらうときに、利用者が配送料を払わなくてよい仕組みです。別のところで費用をまかなう前提で成り立ちます。",
+      "detail": "Hyprlabsは配送ロボットを使い、利用者の配送料をなくすビジネスモデルを掲げています。人件費のかかる配送をロボットに置き換えることで、コスト構造を変えようとする試みです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "last-mile",
+      "term": "ラストワンマイル",
+      "reading": "ラストワンマイル",
+      "aliases": [
+        "ラストマイル"
+      ],
+      "category": "ビジネス",
+      "short": "荷物が最後に利用者の手元へ届くまでの、最後の短い区間のことです。配送の中でも手間とお金がかかりやすい部分です。",
+      "detail": "物流では、拠点から個々の家への最後の配送が最もコストのかかる工程とされます。配送ロボットや自動運転は、この区間の効率化を狙う技術として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
