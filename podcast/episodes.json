@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "2026年12月14日（月）のAIニュース",
+    "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-14.mp3",
+    "guid": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-14.mp3",
+    "size": 2810558,
+    "duration": 280,
+    "episode_num": 160
+  },
+  {
     "date": "2026-12-13",
     "title": "2026年12月13日（日）のAIニュース",
     "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-13.mp3",
@@ -529,14 +538,5 @@
     "size": 6607718,
     "duration": 660,
     "episode_num": 101
-  },
-  {
-    "date": "2026-10-15",
-    "title": "2026年10月15日（木）のAIニュース",
-    "url": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-15.mp3",
-    "guid": "https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-15.mp3",
-    "size": 6828452,
-    "duration": 682,
-    "episode_num": 100
   }
 ]
