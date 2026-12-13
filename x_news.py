@@ -94,9 +94,9 @@ def write_script(date: str, out: Path, log) -> bool:
     prompt = PROMPT.format(date_ja=_date_ja(date), material=material(xs), lo=1250, hi=1400)
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "CLAUDE_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
     exe = shutil.which("claude") or str(Path.home() / ".npm-global/bin/claude")
-    for attempt in range(3):   # 2026-12-11 1回目に中身があふれて失敗することがあった
+    for attempt in range(2):   # 2026-12-11 1回目に中身があふれて失敗することがあった。2026-12-13 MCP を読まない形にしたので2回まで
         r = subprocess.run([exe, "-p", "--output-format", "text",
-                            "--tools", "WebSearch", "WebFetch", "--allowedTools", "WebSearch", "WebFetch"],
+                            "--tools", "WebSearch", "WebFetch", "--allowedTools", "WebSearch", "WebFetch", "--strict-mcp-config"],
                            input=prompt, capture_output=True, text=True, timeout=1800, env=env, cwd=str(AMBER_OUT.parent))
         lines = [l.strip() for l in r.stdout.splitlines() if l.strip().startswith("[イロハ]")]
         if sum(len(l) for l in lines) > 600:
