@@ -1,19 +1,19 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "tier": "creator",
- "used": 25975,
+ "used": 30607,
  "limit": 263065,
  "reset": "2027-01-02",
- "days_left": 22,
- "available": 233090,
- "planned_base": 104250,
- "planned_final": 104250,
+ "days_left": 19,
+ "available": 228458,
+ "planned_base": 91320,
+ "planned_final": 91320,
  "state": "ゆとりあり",
  "counts": {
-  "ai_news": 21,
-  "x_news": 21,
+  "ai_news": 18,
+  "x_news": 18,
   "sumaho_news": 6,
-  "yt_set": 15,
+  "yt_set": 13,
   "reading": 3
  },
  "targets": {
