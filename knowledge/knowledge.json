@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
     {
       "id": "20260826-33a3d0",
@@ -4403,6 +4403,31 @@
         "title": "Renoiseの管理画面を一度も開かずに、Museと話しているだけで45秒のアニメ動画ができちゃったって話",
         "ref": "https://tetumemo.substack.com/p/renoisemuse45#2",
         "published": "2026-12-11"
+      },
+      "visibility": "private",
+      "trial": {
+        "status": "",
+        "note": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "20261215-3de4f6",
+      "date": "2026-12-15",
+      "title": "（知見なし）",
+      "summary": "有料教材2冊の値上げ日と販売部数のお知らせだけのメールでした。今後の判断に使える新しいやり方は含まれていません。",
+      "takeaways": [],
+      "apply": [],
+      "tags": [
+        "対象外"
+      ],
+      "confidence": "fact",
+      "source": {
+        "type": "email",
+        "name": "イケハヤ",
+        "title": "AI動画編集の教科書、1,480円は今日までです（明日から2,980円）",
+        "ref": "gmail:1a271edd77ec8d71",
+        "published": "2026-12-14"
       },
       "visibility": "private",
       "trial": {
