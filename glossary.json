@@ -17614,6 +17614,185 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "skydive",
+      "term": "Skydive",
+      "reading": "スカイダイブ",
+      "aliases": [],
+      "category": "使い方",
+      "short": "OpenAIが出した、声でパソコンを操作できる道具です。話しかけるだけで、AIが操作を代わりに進めてくれます。",
+      "detail": "OpenAIのモデルに直接話しかけてコンピュータを操作する仕組みで、操作の速さを売りにしています。Hacker Newsでも数百ポイントを集めるなど、開発者の注目度が高い製品です。キーボードやマウスを使わずにAIへ作業を任せる「コンピュータ操作」の実用化を示す例として位置づけられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gemini-agent",
+      "term": "Gemini Agent",
+      "reading": "ジェミニ・エージェント",
+      "aliases": [
+        "Geminiエージェント"
+      ],
+      "category": "モデル",
+      "short": "GoogleがGeminiアプリで提供を始めた、無料のAIアシスタントです。スマホやパソコンをまたいで、ひと続きの会話の中で手伝ってくれます。",
+      "detail": "モバイル・ウェブ・macOS・Windowsで1本の連続したチャットに常駐し、ユーザーが頼む前に先回りして声をかけてくるのが特徴です。最初の提供地域は米国・カナダ・オーストラリア・韓国です。MetaのMuseやInstinctと競合する製品で、従来の「聞かれたら答える」チャットボットからの転換を象徴するものと受け止められています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "live-rewind",
+      "term": "Live Rewind",
+      "reading": "ライブ・リワインド",
+      "aliases": [],
+      "category": "使い方",
+      "short": "Appleが音声まわりのAI機能の一つとして準備している機能です。最新のソフト更新には入らず、提供が先送りになりました。",
+      "detail": "AppleのAudio Intelligenceと呼ばれる音声系AI機能群に含まれます。Siri Recapとともに、最新のソフトウェアアップデートでは搭載が見送られました。Appleは改良を続けているとしており、提供時期は示されていません。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "computer-use",
+      "term": "コンピュータ操作（computer use）",
+      "reading": "コンピュータソウサ",
+      "aliases": [
+        "computer use",
+        "コンピュータユース"
+      ],
+      "category": "使い方",
+      "short": "AIが人の代わりにパソコンを動かすことです。画面を見ながら、人がするような操作を進めます。",
+      "detail": "AIエージェントの代表的な使い道の一つで、OpenAIのSkydiveのように声で指示して操作させる製品も出てきました。実用化の鍵は操作の速さと正確さです。人が画面の前で手を動かす作業をどこまでAIに任せられるかが、業務効率化の焦点になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "post-training",
+      "term": "ポストトレーニング（事後学習）",
+      "reading": "ポストトレーニング",
+      "aliases": [
+        "post-training",
+        "事後学習"
+      ],
+      "category": "基礎",
+      "short": "いったん作り終えたAIを、目的に合わせてさらに仕上げる作業です。基本の勉強を終えたあとの「専門の仕込み」にあたります。",
+      "detail": "大量のデータで行う事前学習のあとに行う工程で、ファインチューニングや強化学習などが含まれます。モデルの性格や得意分野はこの段階で大きく変わります。Gradのように、開発者がこの工程を手元で扱える道具も登場しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "grad",
+      "term": "Grad",
+      "reading": "グラッド",
+      "aliases": [],
+      "category": "使い方",
+      "short": "開発者向けに公開された、AIの仕上げ作業をまとめて行うための道具一式です。誰でも中身を見て使えるオープンソースです。",
+      "detail": "ポストトレーニング（事後学習）のための技術スタックとして、Hacker Newsで公開されました。学習済みのモデルを自分の用途に合わせて調整したい開発者向けです。大手のサービスに頼らず、手元でモデルを仕上げる選択肢の一つになります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "tech-stack",
+      "term": "技術スタック",
+      "reading": "ギジュツスタック",
+      "aliases": [
+        "スタック",
+        "stack"
+      ],
+      "category": "基礎",
+      "short": "ある仕組みを動かすために組み合わせて使う道具や部品のひとそろいです。積み重ねて使うので「スタック（積み重ね）」と呼びます。",
+      "detail": "「ポストトレーニング・スタック」のように、特定の作業に必要なソフトウェア一式を指して使われます。個別の道具を自分で組み合わせる手間を省けるのが利点です。どのスタックを選ぶかで、開発のしやすさや将来の乗り換えやすさが変わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-clone",
+      "term": "AIクローン",
+      "reading": "エーアイクローン",
+      "aliases": [
+        "AI clone"
+      ],
+      "category": "使い方",
+      "short": "特定の人の考え方や話し方をまねて受け答えするAIです。本人の代わりに質問に答えます。",
+      "detail": "医師にインタビューしてその人のAIクローンを作り、製薬会社の市場調査に使わせるスタートアップが相次いでいます。医師には時給500ドルが支払われる例もあります。本人に毎回聞くより安く速く調査できる点が売りで、専門家の知見を複製して売る新しいビジネスとして注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "proactive-ai",
+      "term": "プロアクティブAI（先回り型AI）",
+      "reading": "プロアクティブエーアイ",
+      "aliases": [
+        "先回り型AI",
+        "proactive"
+      ],
+      "category": "基礎",
+      "short": "頼まれる前に、自分から声をかけて手伝おうとするAIです。聞かれたら答えるだけの従来型とは逆の動き方です。",
+      "detail": "GoogleのGemini Agentは、ユーザーが尋ねる前に「肩をたたく」ように知らせてくる点が特徴とされています。チャットボットが受け身の道具から、能動的に動くアシスタントへ変わりつつあることを表す言葉です。便利さと引き換えに、どこまで踏み込ませるかの線引きが課題になります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "forbidden-clothes",
+      "term": "Forbidden Clothes",
+      "reading": "フォービドゥン・クローズ",
+      "aliases": [],
+      "category": "企業",
+      "short": "極右系の衣料ブランドです。差別的な主張を広めていることがWiredの報道で指摘されました。",
+      "detail": "MAGA支持者を揶揄するAI生成動画で拡散しているアカウントを運営していたことが分かりました。動画は右派・左派の双方からシェアされていました。発信元の素性を知らないまま拡散が進む、AIスロップの危うさを示す事例として報じられています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "antisemitism",
+      "term": "反ユダヤ主義",
+      "reading": "ハンユダヤシュギ",
+      "aliases": [
+        "antisemitism",
+        "反ユダヤ的"
+      ],
+      "category": "規制",
+      "short": "ユダヤ人に対する差別や敵意のことです。歴史的に深刻な迫害につながってきた考え方です。",
+      "detail": "Wiredは、話題のAI動画アカウントの運営元を反ユダヤ主義的な衣料品店だと報じました。AIで大量に作られた動画が、こうした差別的な主張を持つ団体の資金源や影響力の手段になりうる点が問題視されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "deepseek-v4-1-flash",
+      "term": "DeepSeek V4.1 Flash",
+      "reading": "ディープシーク ブイヨンテンイチ フラッシュ",
+      "aliases": [
+        "DeepSeek v4.1 Flash 1214"
+      ],
+      "category": "モデル",
+      "short": "DeepSeekが出しているAIモデルの一つです。開発者の間で使い心地が話題になっています。",
+      "detail": "「DeepSeek V4.1 Flash 1214」を1時間使った体験記がHacker Newsで注目を集めました。公式発表ではなく、利用者による初期の評価です。DeepSeekの新版は出るたびに欧米のモデルと比べられ、実力の見極めが進みます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "prescription",
+      "term": "処方",
+      "reading": "ショホウ",
+      "aliases": [
+        "処方する"
+      ],
+      "category": "基礎",
+      "short": "医師が患者に合う薬を決めて出すことです。どの薬をどれだけ使うかを指示します。",
+      "detail": "製薬会社は、医師がなぜその薬を処方するのかを知るため、毎年数十億ドルを市場調査として医師に払っています。この調査を医師本人ではなくAIクローンへの質問で置き換えようとするスタートアップが出てきています。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
