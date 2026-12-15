@@ -17793,6 +17793,197 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "cma",
+      "term": "CMA",
+      "reading": "シーエムエー",
+      "aliases": [
+        "英国競争・市場庁",
+        "Competition and Markets Authority"
+      ],
+      "category": "規制",
+      "short": "イギリスで、企業どうしの競争が公正かどうかを見張っている役所です。大きな会社がライバルを不当に締め出していないかを調べます。",
+      "detail": "今回はMetaがWhatsApp上で他社のAIエージェントをブロックした件を調べています。調査が続いているあいだ、他社のエージェントを受け入れるようMetaに命じました。AIの入口になる大手プラットフォームに、競争当局がどこまで介入するかを示す例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "neuralwatt",
+      "term": "Neuralwatt",
+      "reading": "ニューラルワット",
+      "aliases": [],
+      "category": "企業",
+      "short": "データセンターの電気の使い方を工夫するソフトを作っている会社です。同じ電気で、より多くのAIの処理をこなせるようにすることを目指しています。",
+      "detail": "電力を増やさずに、今あるデータセンターの推論能力を2倍にできると主張しています。AIの電力不足は発電所や送電網の整備に時間がかかるため、ソフトウェアで解決できればすぐに効く対策になります。実際の効果は、今後の導入事例で確かめる必要があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "kara",
+      "term": "Kara",
+      "reading": "カラ",
+      "aliases": [],
+      "category": "企業",
+      "short": "人工的に作ったダイヤモンドを使って、AIのチップを冷やす技術を開発している会社です。820万ドルの資金を集めました。",
+      "detail": "AIチップは性能が上がるほど熱を多く出すため、冷却が業界の大きなボトルネックになっています。Karaは熱をよく伝えるダイヤモンドを冷却に使う方法で、この課題に取り組んでいます。冷却の効率はデータセンターの性能と電気代に直接関わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "lab-grown-diamond",
+      "term": "人工ダイヤモンド",
+      "reading": "",
+      "aliases": [
+        "ラボグロウンダイヤモンド",
+        "lab-grown diamond"
+      ],
+      "category": "インフラ",
+      "short": "工場や研究室で人の手で作ったダイヤモンドです。宝石だけでなく、工業用の素材としても使われます。",
+      "detail": "Karaは、人工ダイヤモンドをAIチップの冷却に使う技術を開発しています。AIチップの冷却は業界でもとくに難しく、お金のかかる課題とされており、新しい素材を使った解決策が求められています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "pulkit-agrawal",
+      "term": "Pulkit Agrawal",
+      "reading": "プルキット・アグラワル",
+      "aliases": [],
+      "category": "人物",
+      "short": "アメリカのMITでロボットの研究室を率いている研究者です。ロボットの会社も一緒に立ち上げています。",
+      "detail": "MIT CSAILのImprobable AI Labの所長で、Eka Roboticsの共同創業者です。ロボットは計画を立てる力はついたが、計画どおりに速く正確に体を動かすことがまだできていないと論じています。作業ごとにロボット自身の体で練習させることが必要だと主張しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "improbable-ai-lab",
+      "term": "Improbable AI Lab",
+      "reading": "インプロバブル・エーアイ・ラボ",
+      "aliases": [],
+      "category": "企業",
+      "short": "MITにある、ロボットとAIを研究している研究室です。Pulkit Agrawal氏が率いています。",
+      "detail": "MITのCSAILに属しています。所長のAgrawal氏は、ロボットが計画を実際の動きにする力の弱さを、次に解くべき課題として挙げています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "mit-csail",
+      "term": "MIT CSAIL",
+      "reading": "エムアイティー・シーセイル",
+      "aliases": [
+        "MITコンピュータ科学・人工知能研究所"
+      ],
+      "category": "企業",
+      "short": "アメリカのMITにある、コンピューターとAIの大きな研究所です。ロボットなどの研究室がたくさん入っています。",
+      "detail": "Improbable AI Labもこの研究所に属しています。AIやロボットの最先端の研究成果が多く生まれる場所で、ここの研究者の発言は業界の方向性を知る手がかりになります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "remaining-performance-obligations",
+      "term": "残存履行義務",
+      "reading": "ざんぞんりこうぎむ",
+      "aliases": [
+        "RPO",
+        "Remaining Performance Obligations"
+      ],
+      "category": "ビジネス",
+      "short": "すでに契約は結んだものの、まだ売上として数えていないお金の合計です。将来入ってくる予定の売上の目安になります。",
+      "detail": "Oracleの残存履行義務からは、AI向けの設備投資と実際の売上のあいだにまだ大きな差があることが読み取れると、TechCrunchは指摘しています。数字が大きいほど将来の売上の見込みは厚くなりますが、実際にいつ売上になるかは別の問題です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "widget",
+      "term": "ウィジェット",
+      "reading": "ウィジェット",
+      "aliases": [
+        "widget"
+      ],
+      "category": "使い方",
+      "short": "スマホのホーム画面などに置ける、小さな部品のようなアプリです。開かなくても情報を見たり、簡単な操作をしたりできます。",
+      "detail": "Claudeでは、iOSとAndroid向けのウィジェットを自分で作れるようになりました。アプリストアに申請せずに端末の上で動かせるため、会話で自分専用の小さな道具を作るような使い方ができます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "mini-app",
+      "term": "ミニアプリ",
+      "reading": "ミニアプリ",
+      "aliases": [
+        "mini-app"
+      ],
+      "category": "使い方",
+      "short": "ひとつの用事に絞った、小さなアプリです。大きなアプリやサービスの中で動くことが多いです。",
+      "detail": "TechCrunchは、Claudeで作れるウィジェットを「端末上で動き、アプリストアに申請しなくていいミニアプリ」と説明しています。AIが道具そのものを作る使い方が広がっていることを示しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bottleneck",
+      "term": "ボトルネック",
+      "reading": "ボトルネック",
+      "aliases": [
+        "bottleneck"
+      ],
+      "category": "基礎",
+      "short": "全体の進みを遅くしている、いちばん狭いところのことです。瓶の細い首から中身が少しずつしか出ないことにたとえた言葉です。",
+      "detail": "AI業界では、チップの冷却がとくに解決しにくく、お金のかかるボトルネックのひとつと言われています。ここを解消できれば全体の性能や効率がまとめて上がるため、投資が集まりやすい分野です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-bears",
+      "term": "弱気派（ベア）",
+      "reading": "ベア",
+      "aliases": [
+        "AI bears",
+        "ベア派"
+      ],
+      "category": "ビジネス",
+      "short": "株価や市場がこれから下がると考えている投資家のことです。熊が前足を振り下ろす姿にたとえた言葉です。",
+      "detail": "今回の記事では、AIへの巨額投資は回収できないと見る人たちを指しています。Oracleが資金は2030年まで確保済みだと強調したのは、こうした見方への反論と受け止められています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "interim-measures",
+      "term": "暫定措置",
+      "reading": "ざんていそち",
+      "aliases": [],
+      "category": "規制",
+      "short": "最終的な結論が出るまでのあいだ、仮に守らせるルールのことです。調査中に状況がさらに悪くなるのを防ぐために使われます。",
+      "detail": "CMAは、WhatsAppをめぐる調査が続いているあいだ、Metaに他社のAIエージェントを受け入れるよう命じました。結論を待つあいだに競争相手が締め出されて手遅れになるのを防ぐための措置です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "pivot",
+      "term": "ピボット",
+      "reading": "ピボット",
+      "aliases": [
+        "事業転換",
+        "pivot"
+      ],
+      "category": "ビジネス",
+      "short": "会社が事業の方向を大きく切り替えることです。バスケットボールで片足を軸に向きを変える動きが語源です。",
+      "detail": "Perplexityは企業向けAIにピボットし、それがうまくいっているとTechCrunchは伝えています。スタートアップでは、最初の事業から稼げる分野へ軸を移すことはよくあり、評価額の伸びにつながることもあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
