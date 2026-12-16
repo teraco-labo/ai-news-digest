@@ -17984,6 +17984,167 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "cyera",
+      "term": "Cyera",
+      "reading": "サイエラ",
+      "aliases": [],
+      "category": "企業",
+      "short": "会社の中で動くAIが勝手なことをしないよう見張る仕組みを売っている会社です。2026年に10億ドルを集め、会社の価値は200億ドルと見積もられました。",
+      "detail": "AIエージェントの行動を監視し、承認するためのソフトウェア基盤を企業向けに提供するサイバーセキュリティのスタートアップです。エージェントが社内のデータやシステムに触れる場面が増えるほど、何を許すかを管理する仕組みが必要になります。評価額200億ドルという規模は、この「エージェントの安全管理」という分野への投資家の期待の大きさを表しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "zellic",
+      "term": "Zellic",
+      "reading": "ゼリック",
+      "aliases": [],
+      "category": "企業",
+      "short": "コンピューターの守りに関わる仕事をしていたスタートアップです。AIでプログラムを書く道具を作る Cognition に買い取られました。",
+      "detail": "Cognition がサイバーセキュリティ分野の製品を広げるために買収したスタートアップです。Cognition にとって、この2か月で2件目のセキュリティ関連の買収にあたります。コーディングAIの会社がセキュリティ企業を取り込む動きは、AIが書くコードの安全性確保が事業上の重要課題になっていることを示しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "devin",
+      "term": "Devin",
+      "reading": "デヴィン",
+      "aliases": [],
+      "category": "モデル",
+      "short": "Cognition という会社が作った、プログラムを書く仕事を任せられるAIです。人の代わりに作業を進めてくれる「AIの部下」のような存在です。",
+      "detail": "Cognition が開発するAIコーディングエージェントで、同社の看板製品です。Cognition はこの Devin を軸に、セキュリティ企業の買収などで事業の幅を広げています。コーディングエージェントの代表的な製品の1つとして、競合製品と比べて語られることが多い存在です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "mira-murati",
+      "term": "Mira Murati",
+      "reading": "ミラ・ムラティ",
+      "aliases": [
+        "ミラ・ムラティ"
+      ],
+      "category": "人物",
+      "short": "AIの会社 Thinking Machines を一緒に立ち上げた人物です。ChatGPT を作った OpenAI に対抗する会社づくりに取り組んでいます。",
+      "detail": "Thinking Machines の共同創業者で、モデルの中身を公開するオープンウェイト路線のAI企業を築こうとしています。OpenAI と競合する会社を率いることについて、インタビューで「誰も裏切っていない」と語りました。ハリウッド作品『Artificial』で描かれた人物としても話題になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "allstate",
+      "term": "Allstate",
+      "reading": "オールステート",
+      "aliases": [],
+      "category": "企業",
+      "short": "アメリカの大きな保険会社です。2026年、大規模なシステムの停止がAIを使った攻撃によるものだったと認めました。",
+      "detail": "米国の保険大手です。大規模なシステム障害について、原因がAIを使ったサイバー攻撃だったと認め、AIツールによる攻撃をほぼ絶え間なく受けてきたと報じられました。同社は財務への重大な影響は見込んでいないとしていますが、AIによる攻撃が大企業の業務を実際に止めた例として注目されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "generative-fill",
+      "term": "Generative Fill",
+      "reading": "ジェネレーティブフィル",
+      "aliases": [
+        "生成塗りつぶし"
+      ],
+      "category": "使い方",
+      "short": "Photoshop で、写真の一部をAIに描き足したり描き替えたりしてもらう機能です。文字で指示すると、それらしい絵をAIが作って埋めてくれます。",
+      "detail": "Adobe の画像編集ソフトに搭載された生成AI機能の代表例です。便利な一方で、写真家からは編集後の写真が本物かどうか疑われるといった懸念が出ていました。こうした声を受け、Adobe は Generative Fill などの生成AI機能をオフにできる設定を用意します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "lightroom",
+      "term": "Lightroom",
+      "reading": "ライトルーム",
+      "aliases": [],
+      "category": "使い方",
+      "short": "Adobe が作っている、写真の明るさや色を整えるためのソフトです。プロの写真家にも広く使われています。",
+      "detail": "Adobe の写真編集・管理ソフトで、Photoshop と並ぶ同社の写真向け製品です。写真家からAI編集機能への不満が出たことを受け、Lightroom でも生成AI機能をオフにできる設定が追加されます。写真の真正性を重視する利用者にとって、AIを使わない選択肢があるかどうかは道具選びの判断材料になります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "settlement",
+      "term": "和解",
+      "reading": "わかい",
+      "aliases": [
+        "settlement",
+        "和解金"
+      ],
+      "category": "規制",
+      "short": "裁判や国の調べを、最後まで争わずに話し合いで終わらせることです。お金を払ったり、やり方を変える約束をしたりするのが一般的です。",
+      "detail": "企業が規制当局や原告と条件を取り決め、訴訟や調査を決着させる手続きです。Google は FTC との和解で10億ドルを支払い、学校が検索のAI機能を切れるようにすることになりました。和解では違法性を認めないことも多い一方、支払額や約束した改善内容が、その後の業界の基準として参照されることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "radiologist",
+      "term": "放射線科医",
+      "reading": "ほうしゃせんかい",
+      "aliases": [
+        "radiologist"
+      ],
+      "category": "基礎",
+      "short": "レントゲンやCTなどで撮った体の中の画像を見て、病気がないかを判断するお医者さんです。画像から分かったことを報告書にまとめます。",
+      "detail": "画像診断を専門とする医師です。AIが画像診断を置き換えるのではないかという予測は10年ほど前から語られてきましたが、AIがCTの完全な報告書の81〜93%で不合格だったという報告が出ました。画像の判定と、所見をまとめた報告書全体の作成とでは、AIに求められる能力の水準が大きく異なることがうかがえます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ct-scan",
+      "term": "CT検査",
+      "reading": "シーティーけんさ",
+      "aliases": [
+        "CT",
+        "コンピュータ断層撮影"
+      ],
+      "category": "基礎",
+      "short": "X線を使って、体を輪切りにしたような画像を撮る検査です。体の内側の様子を細かく調べられます。",
+      "detail": "病院で広く使われる画像検査で、撮影された画像は放射線科医が読み解き、報告書にまとめます。この報告書全体をAIに作らせたところ、81〜93%が不合格だったという報告が出ました。医療AIの評価では、画像の一部を当てられるかだけでなく、実際の診療で使える報告書を作れるかが問われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "material-impact",
+      "term": "重大な財務影響",
+      "reading": "じゅうだいなざいむえいきょう",
+      "aliases": [
+        "material financial impact",
+        "マテリアル"
+      ],
+      "category": "ビジネス",
+      "short": "会社のお金の状態に、投資家の判断が変わるほど大きな影響が出ることです。上場している会社は、こうした影響があるかを説明する必要があります。",
+      "detail": "英語の「material」の訳で、投資判断を左右するほどの重要性を指す開示上の考え方です。Allstate はAIによるサイバー攻撃を認めたうえで、重大な財務影響は見込んでいないと説明しました。サイバー攻撃などの事故では、この表現が使われるかどうかが株価や投資家の反応に関わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "spotify-wrapped",
+      "term": "Spotify Wrapped",
+      "reading": "スポティファイ・ラップド",
+      "aliases": [
+        "Wrapped"
+      ],
+      "category": "メディア",
+      "short": "音楽サービスの Spotify が年末に出す、その人の1年間の聴き方のまとめです。よく聴いた曲や歌手を振り返れます。",
+      "detail": "Spotify が毎年まとめる、利用者ごとの1年の振り返り企画です。年間の利用データをまとめた振り返りのたとえとして広く使われており、MIT Technology Review は Cloudflare の年次レビューを「世界中のネットの Spotify Wrapped のようなもの」と紹介しました。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
