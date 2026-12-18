@@ -18297,6 +18297,116 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "gemini-helium",
+      "term": "Gemini Helium",
+      "reading": "ジェミニ ヘリウム",
+      "aliases": [
+        "Helium"
+      ],
+      "category": "モデル",
+      "short": "Googleが出した新しいAIモデルです。約1か月前に出たGemini 4 Hydrogenに代わるものとして公開されました。",
+      "detail": "Ars Technicaによると、Gemini Heliumは前のHydrogenより性能が高く、使うトークン数も少なくて済みます。トークン数が減れば、APIで使うときの費用や待ち時間を抑えやすくなります。Hydrogenから1か月ほどで置き換わったことから、Googleがモデルを非常に速いペースで更新していることが分かります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gpt-live",
+      "term": "GPT-Live-1.2",
+      "reading": "ジーピーティー ライブ",
+      "aliases": [
+        "GPT‑Live"
+      ],
+      "category": "モデル",
+      "short": "OpenAIの、リアルタイムで会話するためのAIモデルです。映像を見ながら、同時に話したり聞いたりできます。",
+      "detail": "Hacker Newsでは「全二重（フルデュプレックス）の映像対応」として話題になりました。ChatGPTに加わったライブ映像チャットでは、スマートフォンのカメラに映したものをもとに答えます。会話が途切れずに進むので、人と話す感覚に近い使い方ができます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "full-duplex",
+      "term": "全二重（フルデュプレックス）",
+      "reading": "ぜんにじゅう",
+      "aliases": [
+        "フルデュプレックス",
+        "full-duplex"
+      ],
+      "category": "基礎",
+      "short": "送ることと受け取ることを同時にできる通信のしかたです。電話のように、お互いが同時に話せる状態を指します。",
+      "detail": "AIとの会話では、ユーザーが話している途中でもAIが聞き取りや反応を続けられることを意味します。トランシーバーのように順番に話す「半二重」に比べ、割り込みや相づちができ、自然なやり取りになります。リアルタイムで会話するAIを比べるときの大事なポイントです。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "blacklist",
+      "term": "ブラックリスト（禁輸対象）",
+      "reading": "ブラックリスト",
+      "aliases": [
+        "禁輸対象地域",
+        "blacklisted territories"
+      ],
+      "category": "規制",
+      "short": "取引をしてはいけない相手や地域をまとめた一覧です。ここに載ると、決められた品物を売ったり送ったりできなくなります。",
+      "detail": "AIチップのキルスイッチ案では、チップがブラックリストの地域に入ったら使えなくすることが想定されています。先端半導体の輸出規制は、この種の一覧をもとに運用されます。どの国や地域が載るかで、企業が売れる先が大きく変わります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "methane",
+      "term": "メタン",
+      "reading": "メタン",
+      "aliases": [
+        "methane"
+      ],
+      "category": "インフラ",
+      "short": "天然ガスの主な成分になっている気体です。地球を温める力がとても強い温室効果ガスでもあります。",
+      "detail": "MIT Technology Reviewは、データセンター向けに導入が進むガスエンジンが、メタンの排出を大きく増やしかねないと報じています。AI企業向けの大規模データセンターの電源として、こうしたエンジンが計画されています。AIインフラが気候に与える影響を考えるうえで、二酸化炭素と並ぶ重要な指標です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "gas-engine",
+      "term": "ガスエンジン",
+      "reading": "ガスエンジン",
+      "aliases": [],
+      "category": "インフラ",
+      "short": "ガスを燃やして動かすエンジンです。発電機を回して電気を作るのにも使われます。",
+      "detail": "大規模データセンターの開発者の一部は、AI向けの電力を確保するためにガスエンジンの導入を計画しています。MIT Technology Reviewによると、ここで使われるタイプのエンジンはメタンの排出を大きく増やすおそれがあります。電源を素早く確保したいという事情と、環境への負担がぶつかる例です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "duolingo",
+      "term": "Duolingo",
+      "reading": "デュオリンゴ",
+      "aliases": [],
+      "category": "企業",
+      "short": "世界中で使われている語学学習アプリと、それを作っている会社です。ゲームのような感覚で外国語を学べます。",
+      "detail": "Duolingoは「AIファースト」を掲げ、AIの活用を一気に進めました。その一方で、必ず遊ばなければならないゲームが増え、熱心な利用者から誤りや時間の無駄を指摘する声が出ています。それでも1日あたりの利用者数は増え続けており、AI化の評価が分かれる例になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "real-time-ai-model",
+      "term": "リアルタイムAIモデル",
+      "reading": "リアルタイムエーアイモデル",
+      "aliases": [
+        "real-time AI model"
+      ],
+      "category": "基礎",
+      "short": "相手の話や動きにすぐ反応して答えるAIです。待たされることなく、会話するようにやり取りできます。",
+      "detail": "Thinking Machinesは、予告していたリアルタイムAIモデルを限定プレビューとして公開しました。同じ日にOpenAIもChatGPTでライブ映像チャットを始めています。応答の速さと自然さが、音声や映像を使うAIの競争で重要な点になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
