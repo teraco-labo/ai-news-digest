@@ -30,6 +30,35 @@
   </itunes:category>
   
   <item>
+    <title>2026年12月19日（土）のAIニュース</title>
+    <itunes:title>2026年12月19日（土）のAIニュース</itunes:title>
+    <description>2026年12月19日（土）のAIニュース。
+
+今日の3行まとめ
+① ChatGPTにライブ映像チャットが加わり、カメラに映したものを見ながら答えられるようになりました。
+② GoogleはGemini Heliumを公開し、1か月前に出たばかりのGemini 4 Hydrogenを置き換えます。
+③ AnthropicはClaudeが立てた生物学の仮説を検証する研究に、最大1億ドルを出す制度を始めました。
+
+この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-19.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
+    <itunes:summary>2026年12月19日（土）のAIニュース。
+
+今日の3行まとめ
+① ChatGPTにライブ映像チャットが加わり、カメラに映したものを見ながら答えられるようになりました。
+② GoogleはGemini Heliumを公開し、1か月前に出たばかりのGemini 4 Hydrogenを置き換えます。
+③ AnthropicはClaudeが立てた生物学の仮説を検証する研究に、最大1億ドルを出す制度を始めました。
+
+この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-19.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
+    <author>fujisaki@teraco-labo.com</author>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>165</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>4:24</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-19.mp3" length="2644158" type="audio/mpeg"/>
+    <pubDate>Sat, 19 Dec 2026 21:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-19.mp3</guid>
+  </item>
+  <item>
     <title>2026年12月18日（金）のXニュース</title>
     <itunes:title>2026年12月18日（金）のXニュース</itunes:title>
     <description>2026年12月18日（金）のXニュース。AIの発信者が X に書いたことから、AIに詳しくない方にも役立つ話題を、公式の情報で確かめてアシスタントのイロハがお伝えします（約3分）。てらこ先生のAIニュース（記事版は専門用語ぜんぶ解説つき）→ https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-18.html</description>
@@ -1765,35 +1794,6 @@
     <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-23.mp3" length="5789040" type="audio/mpeg"/>
     <pubDate>Fri, 23 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-23.mp3</guid>
-  </item>
-  <item>
-    <title>2026年10月22日（木）のAIニュース</title>
-    <itunes:title>2026年10月22日（木）のAIニュース</itunes:title>
-    <description>2026年10月22日（木）のAIニュース。
-
-今日の3行まとめ
-① Anthropicが、50人以上の死者が出うるAIモデルを止められるという安全法案を提案しました。ただし実際には、政府による差し止めに裁判官の許可を求める内容です。
-② 同社は11月のIPOを控えてインフラへの支出が膨らむ一方、競合と見られ始めたクラウド各社から計算資源を十分に確保できずにいると報じられています。
-③ AIが見つけたとされるPHPの重大な脆弱性「PHP2Shell」が見つかり、数百万のサイトに緊急パッチが必要になっています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-22.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月22日（木）のAIニュース。
-
-今日の3行まとめ
-① Anthropicが、50人以上の死者が出うるAIモデルを止められるという安全法案を提案しました。ただし実際には、政府による差し止めに裁判官の許可を求める内容です。
-② 同社は11月のIPOを控えてインフラへの支出が膨らむ一方、競合と見られ始めたクラウド各社から計算資源を十分に確保できずにいると報じられています。
-③ AIが見つけたとされるPHPの重大な脆弱性「PHP2Shell」が見つかり、数百万のサイトに緊急パッチが必要になっています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-22.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>107</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>9:12</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-22.mp3" length="5529383" type="audio/mpeg"/>
-    <pubDate>Thu, 22 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-22.mp3</guid>
   </item>
   <item>
     <title>2026年10月20日（火）のAIニュース</title>

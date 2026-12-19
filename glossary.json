@@ -18407,6 +18407,165 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "martin-casado",
+      "term": "Martin Casado",
+      "reading": "マーティン・カサド",
+      "aliases": [
+        "マーティン・カサド"
+      ],
+      "category": "人物",
+      "short": "アメリカの有名な投資会社Andreessen Horowitzで、AIへの投資を担当している人です。業界でとても注目されている投資家の一人です。",
+      "detail": "Andreessen Horowitz（a16z）の看板的なAI投資家として知られています。AIについて気になる点をいくつも挙げる一方で、AIによるサイバーセキュリティの破局は恐れていないと話しています。有力な投資家の見方は、お金がどの分野に流れるかに影響するため、発言が注目されます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bing",
+      "term": "Bing",
+      "reading": "ビング",
+      "aliases": [
+        "Microsoft Bing"
+      ],
+      "category": "企業",
+      "short": "Microsoftが運営しているインターネットの検索サービスです。Googleと同じように、言葉を入れて調べものができます。",
+      "detail": "Google検索と並ぶ代表的な検索サービスの一つです。今回EFFが公開した拡張機能は、GoogleとBingの両方でAIが作った要約を消せます。検索サービス各社が結果画面にAI要約を載せるようになり、それを表示しない選択肢を求める声が出ています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "wall-street",
+      "term": "ウォール街",
+      "reading": "ウォールがい",
+      "aliases": [
+        "Wall Street",
+        "ウォールストリート"
+      ],
+      "category": "ビジネス",
+      "short": "ニューヨークにある、銀行や証券会社が集まる通りの名前です。転じて、アメリカの金融業界や投資家全体を指す言葉として使われます。",
+      "detail": "ニュースで「ウォール街は〜と見ている」と書かれる場合、多くは大手金融機関やアナリスト、投資家の見方を指します。AI企業の評価額や資金調達は、ここでの期待に大きく左右されます。今回は、ウォール街がAnthropicに兆ドル規模の売上を見込んでいることが報じられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ai-acceleration",
+      "term": "AI加速論",
+      "reading": "エーアイかそくろん",
+      "aliases": [
+        "加速主義",
+        "acceleration"
+      ],
+      "category": "安全性",
+      "short": "AIの開発はできるだけ速く進めるべきだという考え方です。ブレーキをかけようとする考え方と対立しています。",
+      "detail": "安全のために開発ペースを抑えるべきだという「AI減速論」と対になる考え方です。今回の記事では、Anthropicや研究者が開発ペースを抑えようとする一方で、ウォール街は加速に賭けていると描かれています。企業の方針、投資家の期待、規制の議論が、このどちらに寄るかで分かれます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "safeguards",
+      "term": "セーフガード",
+      "reading": "セーフガード",
+      "aliases": [
+        "safeguards",
+        "安全対策"
+      ],
+      "category": "安全性",
+      "short": "危ないことや悪用を防ぐための仕組みや決まりのことです。AIでは、特定の使い方を制限する仕組みを指すことが多いです。",
+      "detail": "AI企業は、悪用のおそれがある使い方に対してセーフガードを設け、モデルが応答を断るようにしています。今回Anthropicは、AI研究に関わるセーフガードを広げる方針を示しました。制限が強すぎると正当な研究や開発まで止まってしまうため、どこに線を引くかで大きな議論になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "parser",
+      "term": "パーサー",
+      "reading": "パーサー",
+      "aliases": [
+        "parser",
+        "構文解析器"
+      ],
+      "category": "基礎",
+      "short": "文字やデータの並びを読み取って、コンピュータが扱える形に整理するプログラムです。文章の文法を読み解く係のような役目をします。",
+      "detail": "ファイルや通信のデータを読み込むところでは、必ずと言っていいほどパーサーが使われています。読み間違いがあると、誤作動やセキュリティの穴につながることがあります。今回はAnthropicが「検証済み」とするパーサーRattleに、3件のバグが報告されました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "rattle",
+      "term": "Rattle",
+      "reading": "ラトル",
+      "aliases": [],
+      "category": "モデル",
+      "short": "Anthropicが関わった、データを読み解くためのプログラムです。正しく動くことを確かめた「検証済み」のものとされています。",
+      "detail": "記事のタイトルでは、Anthropicの「検証済み」パーサーとして紹介されています。そのRattleに3件のバグがあるという報告がHacker Newsで549ポイントを集めました。形式検証をしたプログラムでも、何を確かめたのかの範囲を理解しておく必要があることを示す例になっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "browser-extension",
+      "term": "ブラウザ拡張機能",
+      "reading": "ブラウザかくちょうきのう",
+      "aliases": [
+        "拡張機能",
+        "browser extension"
+      ],
+      "category": "使い方",
+      "short": "ChromeなどのウェブブラウザにあとからNG足せる、小さな追加機能です。入れると、表示を変えたり便利な機能を増やしたりできます。",
+      "detail": "広告を消す、翻訳する、画面の一部を隠すなど、さまざまな拡張機能があります。今回EFFは、GoogleとBingの検索結果からAI要約を取り除く拡張機能を無料で公開しました。サービス側が設定で選べるようにしていない機能でも、拡張機能を使えば利用者の側で表示を変えられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "frank-herbert",
+      "term": "Frank Herbert",
+      "reading": "フランク・ハーバート",
+      "aliases": [
+        "フランク・ハーバート"
+      ],
+      "category": "人物",
+      "short": "アメリカのSF作家で、小説『デューン』シリーズを書いた人です。",
+      "detail": "『デューン』シリーズの舞台は、「考える機械」が禁止された宇宙です。Wiredはこの設定を手がかりに、現実のAI兵器について考えるべきだと論じました。SF作品は、技術が社会にもたらす危険を考えるときの材料としてよく取り上げられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "dune",
+      "term": "デューン",
+      "reading": "デューン",
+      "aliases": [
+        "Dune",
+        "デューン 砂の惑星"
+      ],
+      "category": "メディア",
+      "short": "Frank Herbertが書いた有名なSF小説のシリーズです。映画にもなっています。",
+      "detail": "作品の世界では「考える機械」が禁止されています。Wiredはこの設定を取り上げ、AI兵器への警戒を呼びかけました。AIと人間の関係を語るときに、たとえとして引き合いに出されることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "kneecap",
+      "term": "kneecap（足を引っ張る）",
+      "reading": "ニーキャップ",
+      "aliases": [
+        "kneecap",
+        "足を引っ張る"
+      ],
+      "category": "ビジネス",
+      "short": "もとは「ひざの皿」という意味の英語です。転じて、相手を動けなくする、わざと足を引っ張るという意味で使われます。",
+      "detail": "今回のTechCrunchの記事タイトルでは、Anthropicの制限が安全のためなのか、それとも競合を「kneecap」するため、つまり邪魔するためなのか、という問いに使われています。業界で強い立場にある企業がルールを作ると、それが競争相手を不利にする手段ではないかと疑われることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
