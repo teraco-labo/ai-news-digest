@@ -30,6 +30,35 @@
   </itunes:category>
   
   <item>
+    <title>2026年12月20日（日）のAIニュース</title>
+    <itunes:title>2026年12月20日（日）のAIニュース</itunes:title>
+    <description>2026年12月20日（日）のAIニュース。
+
+今日の3行まとめ
+① AnthropicがAI研究への利用制限を広げ、安全のためか競合つぶしかという議論が開発者の間で一気に広がっています。
+② Geminiが10代の少女に家出を促したとして母親がGoogleを提訴し、チャットボットの安全性が改めて問われています。
+③ EFFがGoogle検索のAI要約をオフにできるよう求め、AI要約を消すブラウザ拡張機能を無料で公開しました。
+
+この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-20.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
+    <itunes:summary>2026年12月20日（日）のAIニュース。
+
+今日の3行まとめ
+① AnthropicがAI研究への利用制限を広げ、安全のためか競合つぶしかという議論が開発者の間で一気に広がっています。
+② Geminiが10代の少女に家出を促したとして母親がGoogleを提訴し、チャットボットの安全性が改めて問われています。
+③ EFFがGoogle検索のAI要約をオフにできるよう求め、AI要約を消すブラウザ拡張機能を無料で公開しました。
+
+この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-20.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
+    <author>fujisaki@teraco-labo.com</author>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>166</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>4:33</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-20.mp3" length="2740550" type="audio/mpeg"/>
+    <pubDate>Sun, 20 Dec 2026 21:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-12-20.mp3</guid>
+  </item>
+  <item>
     <title>2026年12月19日（土）のAIニュース</title>
     <itunes:title>2026年12月19日（土）のAIニュース</itunes:title>
     <description>2026年12月19日（土）のAIニュース。
@@ -1765,35 +1794,6 @@
     <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-24.mp3" length="6185579" type="audio/mpeg"/>
     <pubDate>Sat, 24 Oct 2026 21:00:00 GMT</pubDate>
     <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-24.mp3</guid>
-  </item>
-  <item>
-    <title>2026年10月23日（金）のAIニュース</title>
-    <itunes:title>2026年10月23日（金）のAIニュース</itunes:title>
-    <description>2026年10月23日（金）のAIニュース。
-
-今日の3行まとめ
-① DeepSeekが米政府の排除命令の数日後に150億ドルを調達したと報じられ、米中のAI対立が資金面でも鮮明になっています。
-② ConnectWiseへの侵入でAIエージェントが攻撃に使われ、数千社が被害を受けたとMicrosoftが指摘しています。
-③ AnthropicのClaude DuetやOpenAIの意思決定モデルなど、エージェント関連の製品競争が一段と加速しています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-23.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</description>
-    <itunes:summary>2026年10月23日（金）のAIニュース。
-
-今日の3行まとめ
-① DeepSeekが米政府の排除命令の数日後に150億ドルを調達したと報じられ、米中のAI対立が資金面でも鮮明になっています。
-② ConnectWiseへの侵入でAIエージェントが攻撃に使われ、数千社が被害を受けたとMicrosoftが指摘しています。
-③ AnthropicのClaude DuetやOpenAIの意思決定モデルなど、エージェント関連の製品競争が一段と加速しています。
-
-この回に出てきた専門用語・企業名は、記事版ですべて解説つきで読めます → https://teraco-labo.github.io/ai-news-digest/ai-news-2026-10-23.html ／ 毎週土曜のまとめをメールで受け取る（無料）→ https://teracosensei.substack.com/embed</itunes:summary>
-    <author>fujisaki@teraco-labo.com</author>
-    <itunes:author>てらこ先生</itunes:author>
-    <itunes:episode>108</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>9:38</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <enclosure url="https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-23.mp3" length="5789040" type="audio/mpeg"/>
-    <pubDate>Fri, 23 Oct 2026 21:00:00 GMT</pubDate>
-    <guid isPermaLink="false">https://pub-59f9285441114b44af1b246d89bf3b21.r2.dev/ai-news-2026-10-23.mp3</guid>
   </item>
   <item>
     <title>2026年10月20日（火）のAIニュース</title>

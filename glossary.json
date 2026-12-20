@@ -18566,6 +18566,194 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "bsd-conjecture",
+      "term": "Birch and Swinnerton-Dyer予想",
+      "reading": "バーチ・スウィナートンダイアーヨソウ",
+      "aliases": [
+        "BSD予想",
+        "バーチ・スウィナートン＝ダイアー予想"
+      ],
+      "category": "基礎",
+      "short": "楕円曲線という種類の式について、答えになる点がどのくらいあるかを予想した数学の大きな問題です。正しいかどうかは長いあいだ確かめられていません。",
+      "detail": "数学者のBryan BirchとPeter Swinnerton-Dyerが提唱した整数論の予想で、ミレニアム懸賞問題の一つです。楕円曲線の上にある有理数の点がどれほど豊富かを、曲線から作られる関数の性質と結びつけています。予想には複数の主張が含まれ、そのうち点の豊富さ（ランク）に関わる部分が「ランク予想」と呼ばれます。AIがこの種の難問に取り組んだこと自体が、研究の進め方の変化を示しています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "elliptic-curve",
+      "term": "楕円曲線",
+      "reading": "ダエンキョクセン",
+      "aliases": [
+        "elliptic curve",
+        "EC"
+      ],
+      "category": "基礎",
+      "short": "数学で使われる特別な形の曲線です。名前に「楕円」と付きますが、形は楕円ではありません。",
+      "detail": "整数論の中心的な研究対象で、BSD予想もこの楕円曲線についての予想です。曲線の上にある点どうしを「足す」ことができる、という独特の性質を持ちます。この性質は暗号技術にも使われていて、身近な通信の安全を支えています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "rational-number-field",
+      "term": "ℚ（有理数全体）",
+      "reading": "キュー",
+      "aliases": [
+        "Q",
+        "有理数体"
+      ],
+      "category": "基礎",
+      "short": "分数で表せる数をすべて集めたものを表す記号です。「ℚ上の」と言うと、分数の範囲で考えることを意味します。",
+      "detail": "数学では、どの範囲の数で考えるかによって問題の難しさが大きく変わります。「ℚ上の楕円曲線」は、係数や点の座標を分数の範囲で考える楕円曲線のことです。BSD予想は、主にこの設定で語られる問題です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "elliptic-curve-rank",
+      "term": "ランク（楕円曲線の）",
+      "reading": "ランク",
+      "aliases": [
+        "階数",
+        "rank"
+      ],
+      "category": "基礎",
+      "short": "楕円曲線の上に、分数で表せる点がどのくらいたくさんあるかを示す数です。数が大きいほど点が豊富にあることを意味します。",
+      "detail": "楕円曲線の上の有理数の点が、いくつの基本的な点から作り出せるかを表す値です。BSD予想の「ランク予想」は、この値を曲線から作られる関数の性質から読み取れる、と主張しています。今回OpenAIが証明したと発表したのはこの部分です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "timothee-chalamet",
+      "term": "Timothée Chalamet",
+      "reading": "ティモシー・シャラメ",
+      "aliases": [
+        "ティモシー・シャラメ"
+      ],
+      "category": "人物",
+      "short": "米国の人気俳優です。コメディ番組SNLの司会を4回務めています。",
+      "detail": "若い世代に強い影響力を持つ映画スターです。SNLの司会の締めくくりでAI業界にガードレールを求めたことで、AI規制の話題が大衆文化の場にも広がりました。著名人の発言は世論やロビー活動の流れに影響することがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "f-bomb",
+      "term": "F-bomb",
+      "reading": "エフボム",
+      "aliases": [
+        "Fワード"
+      ],
+      "category": "メディア",
+      "short": "英語でいちばん強い部類の汚い言葉を口にすることです。テレビでは通常、放送されない言葉です。",
+      "detail": "Fで始まる罵り言葉を婉曲に言う表現で、「F-bombを落とす」のように使います。生放送で発せられるとニュースになるほどのことです。今回は、発言の本気度や感情の強さを伝える要素として報じられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "westworld",
+      "term": "Westworld",
+      "reading": "ウエストワールド",
+      "aliases": [
+        "ウエストワールド"
+      ],
+      "category": "メディア",
+      "short": "人間そっくりのロボットがいるテーマパークを描いた米国のドラマです。AIが心を持つかどうかを問う作品として知られます。",
+      "detail": "テーマパークの来場者と、本物の人間のように振る舞うロボットの関係を描いたSF作品です。AIの自律性や意識をめぐる議論で、よく引き合いに出されます。Martin Casadoは、この作品に着想を得た仮想世界を作っていると報じられました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "persistent-world",
+      "term": "パーシステントワールド",
+      "reading": "パーシステントワールド",
+      "aliases": [
+        "persistent world",
+        "永続的な仮想世界"
+      ],
+      "category": "基礎",
+      "short": "誰も見ていないときも動き続ける仮想の世界のことです。電源を切ってもリセットされず、出来事が積み重なっていきます。",
+      "detail": "もとはオンラインゲームの用語で、利用者がログアウトしても世界の時間や状態が進み続ける仕組みを指します。AIの登場人物を住まわせると、その世界の中で人物たちが自律的に行動し、関係を育てられます。AIの長期的な振る舞いを試す場としても関心を集めています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "weird-science",
+      "term": "Weird Science",
+      "reading": "ウィアード・サイエンス",
+      "aliases": [
+        "ときめきサイエンス"
+      ],
+      "category": "メディア",
+      "short": "高校生がコンピューターで理想の人物を作り出してしまう、1980年代の米国のコメディ映画です。",
+      "detail": "コンピューターが現実に思いがけない変化を起こす、という筋立ての作品です。Martin Casadoが自宅をAIに任せて作り変えていく様子を、この映画になぞらえて表現したものと読み取れます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "faa-smart-system",
+      "term": "SMART system（FAA）",
+      "reading": "スマートシステム",
+      "aliases": [
+        "SMARTシステム"
+      ],
+      "category": "安全性",
+      "short": "米国の航空管制の現場に入ったAIツールです。現場の管制官から、導入が急すぎるという声が上がっています。",
+      "detail": "米連邦航空局（FAA）が航空管制業務に導入したAIツールです。現役の管制官が内部告発で「拙速な組み込み」を批判し、同僚が混乱していると訴えました。安全が最優先される現場にAIを入れるときの進め方が問われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "candy-crush",
+      "term": "Candy Crush",
+      "reading": "キャンディークラッシュ",
+      "aliases": [
+        "キャンディークラッシュ"
+      ],
+      "category": "メディア",
+      "short": "同じ色のお菓子をそろえて消していく、スマホの人気パズルゲームです。",
+      "detail": "OpenAIのSkydiveが、iPhoneでこのゲームを自分で操作してプレイしてみせたと報じられました。画面を見て判断し、指の操作を再現するエージェントの能力を示す例として取り上げられています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "doc-martens",
+      "term": "Doc Martens",
+      "reading": "ドクターマーチン",
+      "aliases": [
+        "Dr. Martens",
+        "ドクターマーチン"
+      ],
+      "category": "企業",
+      "short": "ブーツなどで有名な靴のブランドです。",
+      "detail": "Wiredの記者が試した際、Skydiveはこのブランドの靴について値段交渉を行い、20ドルの値引きを得ました。AIエージェントが買い物の交渉まで代わりに行える例として紹介されています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "desktop-agent",
+      "term": "デスクトップエージェント",
+      "reading": "デスクトップエージェント",
+      "aliases": [
+        "desktop agent"
+      ],
+      "category": "使い方",
+      "short": "パソコンやスマホの画面を見ながら、人の代わりにアプリを操作してくれるAIです。",
+      "detail": "チャットで答えるだけでなく、クリックや入力などの操作を自分で行い、作業を最後までこなすタイプのAIエージェントです。OpenAIのSkydiveはその一例で、ゲームやメッセージの返信、買い物の交渉まで行いました。便利な一方で、誤った操作や勝手な行動をどう防ぐかが課題になります。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
