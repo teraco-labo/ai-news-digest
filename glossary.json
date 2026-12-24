@@ -19313,6 +19313,188 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "things-app",
+      "term": "Things",
+      "reading": "シングス",
+      "aliases": [
+        "Things 3"
+      ],
+      "category": "使い方",
+      "short": "やることを書き出して整理するためのアプリです。iPhoneやMacなど、Appleの製品で使えます。",
+      "detail": "ドイツのCultured Codeが開発しています。やることをプロジェクトごとにまとめ、予定日を付けて管理できます。ChatGPTやClaudeに対応したことで、AIとの会話から項目を作ったり整理したりできるようになりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "louis-hyman",
+      "term": "Louis Hyman",
+      "reading": "ルイス・ハイマン",
+      "aliases": [
+        "ルイス・ハイマン"
+      ],
+      "category": "人物",
+      "short": "米国のジョンズ・ホプキンス大学で歴史を教える教授です。AIをテーマにした大きな会議の準備にClaudeを使いました。",
+      "detail": "働き方や経済の歴史を研究しています。MIT Technology Reviewの記事では、海辺で家族と過ごす間にClaudeが会議の準備を進めていた例として登場します。会議は最終的に1,600人を超える規模になりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "johns-hopkins-university",
+      "term": "ジョンズ・ホプキンス大学",
+      "reading": "",
+      "aliases": [
+        "Johns Hopkins University"
+      ],
+      "category": "基礎",
+      "short": "米国メリーランド州にある有名な私立大学です。特に医学や公衆衛生の研究で世界的に知られています。",
+      "detail": "1876年に設立され、研究を重視する大学の先駆けとされています。医学だけでなく、歴史学や国際関係などの分野でも知られます。AIと社会の関わりを扱うニュースでも、所属する研究者がしばしば登場します。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "future-shock",
+      "term": "フューチャーショック",
+      "reading": "",
+      "aliases": [
+        "future shock",
+        "未来の衝撃"
+      ],
+      "category": "基礎",
+      "short": "世の中の変化が速すぎて、心がついていけなくなる状態のことです。強い戸惑いや疲れを感じることを指します。",
+      "detail": "米国の未来学者アルビン・トフラーが、1970年の著書『未来の衝撃』で広めた言葉です。短い期間に大きすぎる変化が起きると、人や社会が適応できなくなると論じました。AIの急速な普及への戸惑いを説明する言葉として、改めて使われています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "encyclical",
+      "term": "回勅",
+      "reading": "かいちょく",
+      "aliases": [
+        "encyclical"
+      ],
+      "category": "規制",
+      "short": "ローマ教皇が、大切な問題についての考えを世界に示す公式の手紙です。カトリック教会の文書の中でも、特に重みがあります。",
+      "detail": "信仰の問題だけでなく、労働や環境などの社会問題も扱われてきました。教皇レオ14世は、AIの危険性を回勅の題材に取り上げました。法律のような強制力はありませんが、世界の信者や政策の議論に影響を与えることがあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "silicon-valley",
+      "term": "シリコンバレー",
+      "reading": "",
+      "aliases": [
+        "Silicon Valley"
+      ],
+      "category": "ビジネス",
+      "short": "米国カリフォルニア州にある、IT企業が集まる地域の呼び名です。GoogleやAppleなどの本社があります。",
+      "detail": "名前は、半導体の材料であるシリコンに由来します。新しい会社に資金を出す投資会社も多く、起業の中心地になっています。地名としてだけでなく、米国のテック業界全体を指す言葉としても使われます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "tech-bro",
+      "term": "テックブロ",
+      "reading": "",
+      "aliases": [
+        "tech bro",
+        "tech bros"
+      ],
+      "category": "メディア",
+      "short": "米国のIT業界で働く、自信満々な男性たちを指すくだけた言葉です。からかいや皮肉を込めて使われることが多いです。",
+      "detail": "「bro」は「兄弟」を意味するbrotherを縮めた言葉で、仲間への呼びかけにも使われます。技術で何でも解決できると考える姿勢や、業界の閉鎖的な文化を批判する文脈でよく登場します。記事で見かけたときは、中立的な呼び名ではない点に注意が必要です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "meme",
+      "term": "ミーム",
+      "reading": "",
+      "aliases": [
+        "meme",
+        "インターネットミーム"
+      ],
+      "category": "メディア",
+      "short": "ネット上で多くの人がまねをしながら広めていく、面白い画像や動画のことです。元のネタを少しずつ変えて楽しみます。",
+      "detail": "もとは生物学者リチャード・ドーキンスが、文化が人から人へ伝わる単位を表すために作った言葉です。AIで画像や動画を手軽に作れるようになり、ミームの作り方も変わりました。楽しまれる一方で、本物と見分けにくい内容が広まる心配もあります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "m5-ultra",
+      "term": "M5 Ultra",
+      "reading": "エムファイブ・ウルトラ",
+      "aliases": [],
+      "category": "インフラ",
+      "short": "Appleが自社のパソコン向けに設計したチップの名前です。「Ultra」は、シリーズの中でも特に性能が高いものに付きます。",
+      "detail": "Appleのチップは、計算を担う部分と画像処理を担う部分が同じメモリを共有する作りになっています。そのため、メモリを多く積めば大きなAIモデルを手元で動かしやすくなります。今回の投稿では、256GBのRAMを備えた構成が話題になりました。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "ask-hn",
+      "term": "Ask HN",
+      "reading": "アスク・エイチエヌ",
+      "aliases": [],
+      "category": "メディア",
+      "short": "Hacker Newsという掲示板で、利用者がみんなに質問するときに付ける見出しです。答えはコメント欄に集まります。",
+      "detail": "HNはHacker Newsの略です。ニュース記事の紹介とは違い、利用者自身の疑問や相談が投稿されます。技術者の本音や実体験が集まりやすい一方、個人の意見が中心なので、事実は別に確かめる必要があります。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "lease",
+      "term": "リース",
+      "reading": "",
+      "aliases": [
+        "lease"
+      ],
+      "category": "ビジネス",
+      "short": "機械や車などを、決まった期間、料金を払って借りる契約のことです。買うよりも最初に払うお金を抑えられます。",
+      "detail": "一般にレンタルよりも契約期間が長く、途中で解約しにくい特徴があります。高価なコンピュータを導入するときの選択肢の一つです。AIの分野では、月額のクラウドサービスを使う場合と、機材を借りて手元で動かす場合の費用がよく比べられます。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "shadow-company",
+      "term": "シャドーカンパニー",
+      "reading": "",
+      "aliases": [
+        "shadow company",
+        "影の会社"
+      ],
+      "category": "ビジネス",
+      "short": "直訳すると「影の会社」という意味の言葉です。今回は、AnthropicのAIエージェントの集まりを指す表現として見出しに使われました。",
+      "detail": "決まった定義のある専門用語ではなく、文脈によって意味が変わります。今回の見出しでは、AIエージェントの集まりを会社に見立てています。具体的な仕組みや規模は、配信された情報からは確認できていません。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "skeptical",
+      "term": "懐疑的",
+      "reading": "かいぎてき",
+      "aliases": [
+        "skeptical"
+      ],
+      "category": "基礎",
+      "short": "本当かどうかを疑い、簡単には信じない様子のことです。「反対」とは違い、まだ納得していない状態を表します。",
+      "detail": "AIのニュースでは、技術の効果や安全性に慎重な人々の態度を表すときによく使われます。Wiredの記事は、AI生成の画像や動画に懐疑的だった人々が、いまでは楽しむようになったと伝えています。世の中の受け止め方の変化を読むうえで、よく出てくる言葉です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
