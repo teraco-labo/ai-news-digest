@@ -545,6 +545,7 @@ def update_index_html(date: datetime):
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="/ai-news-digest/favicon.png">
   <meta http-equiv="refresh" content="0; url={latest_file}">
   <title>世界一わかりやすいAIニュース</title>
 </head>
