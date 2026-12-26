@@ -19558,6 +19558,95 @@
       "related": [],
       "status": "published",
       "auto": true
+    },
+    {
+      "slug": "pace-quitting",
+      "term": "ペースクイット",
+      "reading": "ペースクイット",
+      "aliases": [
+        "pace-quitting",
+        "ペース・クイッティング"
+      ],
+      "category": "安全性",
+      "short": "AIの開発が速すぎて安全対策が追いつかないと心配した研究者が、仕事を辞めることです。怒って投げ出す「レイジクイット」をもじった言葉です。",
+      "detail": "TechCrunchが2026年のAI業界を振り返る記事で使った表現です。待遇への不満ではなく、開発の速度に対する懸念が離職の理由になっている点に特徴があります。内情を知る研究者の離職は、規制を求める声を強める要因にもなっています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "rage-quitting",
+      "term": "レイジクイット",
+      "reading": "レイジクイット",
+      "aliases": [
+        "rage-quitting",
+        "rage quit"
+      ],
+      "category": "メディア",
+      "short": "腹を立てて、その場で急にやめてしまうことを表す英語の俗語です。もともとは、ゲームで負けた人が怒って途中で抜ける様子を指して広まりました。",
+      "detail": "rageは「激しい怒り」、quitは「やめる」という意味です。現在はゲームに限らず、仕事やSNSを感情的にやめる場面でも使われます。AI業界の「ペースクイット」は、この言葉をもとにした表現です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "attractor-state",
+      "term": "アトラクター",
+      "reading": "アトラクター",
+      "aliases": [
+        "アトラクター状態",
+        "attractor",
+        "attractor state"
+      ],
+      "category": "基礎",
+      "short": "いろいろな状態から始めても、最後に引き寄せられて落ち着く先のことです。お椀のどこにビー玉を置いても、底に転がっていく様子に似ています。",
+      "detail": "もともとは、時間とともに変化する仕組みを扱う数学や物理の用語です。AIの分野では、会話を長く続けたモデルの応答が、特定の話題や口調に偏っていく現象を説明するときに使われます。望ましくない状態に引き寄せられる場合は、安全性の問題になります。そのため、1回の回答だけでなく長い会話を通じた確認が大切です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "intelligence-index",
+      "term": "Intelligence Index",
+      "reading": "インテリジェンス・インデックス",
+      "aliases": [
+        "Artificial Analysis Intelligence Index"
+      ],
+      "category": "評価",
+      "short": "AIの賢さを、ひとつの点数にまとめて比べられるようにした指標です。AIの性能を調べている会社Artificial Analysisが公開しています。",
+      "detail": "複数のテストの結果をまとめて点数にするため、多くのモデルを横並びで比較しやすいのが利点です。新しいモデルが出たときに、性能の位置づけを示す数字としてよく引用されます。ただし、総合点が高くても特定の仕事に最も向いているとは限りません。費用や速度とあわせて見ることが大切です。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "mobile-os",
+      "term": "モバイルOS",
+      "reading": "モバイルオーエス",
+      "aliases": [
+        "mobile OS",
+        "スマホOS"
+      ],
+      "category": "基礎",
+      "short": "スマートフォンやタブレットを動かす土台となるソフトです。iPhoneのiOSや、GoogleのAndroidが代表例です。",
+      "detail": "アプリの起動、通信、カメラの制御など、端末の基本的な働きを受け持っています。ここに欠陥があると端末全体が危険にさらされるため、開発元は定期的に修正を配布します。AIによって欠陥の発見が速くなり、更新のあり方にも変化が出ています。",
+      "related": [],
+      "status": "published",
+      "auto": true
+    },
+    {
+      "slug": "bologna-slang",
+      "term": "bologna",
+      "reading": "バローニー",
+      "aliases": [
+        "baloney"
+      ],
+      "category": "メディア",
+      "short": "英語の俗語で「でたらめ」「ばかげた話」という意味です。もともとはソーセージの一種を指す言葉です。",
+      "detail": "イタリアの都市ボローニャに由来するソーセージの名前で、「でたらめ」の意味ではbaloneyともつづります。ニュースの見出しで使われると、うわさや主張を強く否定する、くだけた響きになります。直訳すると意味が通らないため、英語の記事を読むときに注意したい表現です。",
+      "related": [],
+      "status": "published",
+      "auto": true
     }
   ]
 }
