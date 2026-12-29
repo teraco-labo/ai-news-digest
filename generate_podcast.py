@@ -542,7 +542,7 @@ def _x_description(ep: Dict) -> str:
 
 
 def write_feed(episodes: List[Dict], date_str: str) -> None:
-    """feed.xml を書く（AIニュースの回＋Xニュースの回）。2026-12-11 に update_feed から切り出した。"""
+    """feed.xml を書く（AIニュースの回だけ）。2026-12-11 に update_feed から切り出した。"""
     # ---- feed.xml に載せる回を選ぶ ----
     # Spotify は一度取り込んだ音声を、同じURLで中身を差し替えても取り直さない。
     # 朝はクラウドが edge-tts 版を作り、そのあと Mac が本人の声（Teraco Voice）に
@@ -550,9 +550,8 @@ def write_feed(episodes: List[Dict], date_str: str) -> None:
     # そこで「本人の声になった回」だけを載せる。ただし Mac が寝ていた日に配信が
     # 途切れないよう、日付が変わった回は声にかかわらず載せる（保険）。
     feed_episodes = _feed_ready(episodes, date_str)
-    # 2026-12-11〜 Xニュース（イロハさん1人・毎日）の回も同じ番組に載せる。台帳は podcast/x_episodes.json（episodes.json には混ぜない）
-    feed_episodes = sorted(feed_episodes + _x_feed_episodes(),
-                           key=lambda e: (e.get("date", ""), 1 if e.get("kind") == "x" else 0), reverse=True)
+    # Xニュースは載せない（2026-12-29 藤崎さんの依頼。本人用のつもりだったものが公開になっていた）。
+    # 音声と台帳 podcast/x_episodes.json は残してある。また載せるときは藤崎さんに聞いてから _x_feed_episodes() を足す
 
     # ---- feed.xml ----
     items_xml = ""
