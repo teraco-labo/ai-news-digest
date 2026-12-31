@@ -117,5 +117,12 @@
   "published": "2026-12-25",
   "description": "4月に始めた毎朝のAIニュースから、4日でやめたメールまで。AIと作った発信の仕組みを、年末に棚おろしした話",
   "where": "Substack"
+ },
+ {
+  "title": "ElevenLabsの文字数が足りない？｜台本の長さを、残りの枠から決める仕組み",
+  "url": "https://teracosensei.substack.com/p/elevenlabs",
+  "published": "2027-01-01",
+  "description": "お金を足さずに、AIの声をひと月の枠に収める。増やす前に数えて、減らす順番を先に決めた話",
+  "where": "Substack"
  }
 ]
